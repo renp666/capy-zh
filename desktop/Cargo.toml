@@ -1,0 +1,23 @@
+[package]
+name = "capy-zh"
+version = "0.1.0"
+edition = "2021"
+description = "Capy 桌面端简体中文补丁：启动器 + CDP 注入器（零第三方依赖）"
+license = "MIT"
+build = "build.rs"
+
+[lib]
+name = "capy_zh"
+path = "src/lib.rs"
+
+[[bin]]
+name = "capy-zh"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "abort"
