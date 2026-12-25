@@ -598,19 +598,24 @@ fn dump_verify_and_restore_against_mock() {
 fn stop_kills_injector_process() {
     let dir = temp_dir("stop");
     let server = MockServer::start();
-    let mut child = Command::new("cmd")
-        .args(["/C", "ping", "-n", "30", "127.0.0.1"])
+    server.add_target("P1", "capy://app/");
+    let bin = env!("CARGO_BIN_EXE_capy-zh");
+    let mut child = Command::new(bin)
+        .args(["run", "--no-launch", "--port", &server.port.to_string(), "--idle", "30"])
+        .env("LOCALAPPDATA", &dir)
         .stdin(Stdio::null())
         .stdout(Stdio::null())
         .stderr(Stdio::null())
         .spawn()
         .unwrap();
-    let state_path = dir.join("state.json");
-    let state = json::obj(vec![
-        ("pid", Json::Num(child.id() as f64)),
-        ("port", Json::Num(server.port as f64)),
-    ]);
-    fs::write(&state_path, state.stringify()).unwrap();
+    let state_path = dir.join("capy-zh").join("state.json");
+    assert!(
+        wait_until(|| state_path.exists(), Duration::from_secs(5)),
+        "injector did not write its state file"
+    );
+    let st = injector::read_state(&state_path).unwrap();
+    assert_eq!(st.pid, child.id());
+    assert_eq!(st.port, server.port);
     let logger = Logger::new(None, false);
     let res = injector::stop_running(&state_path, None, &logger);
     assert!(res.injector_stopped);
@@ -627,7 +632,33 @@ fn stop_kills_injector_process() {
     if !exited {
         let _ = child.kill();
     }
-    assert!(exited, "dummy injector process was not killed");
+    assert!(exited, "injector process was not killed by --stop");
+    let _ = fs::remove_dir_all(&dir);
+}
+
+#[test]
+fn stop_ignores_stale_state_with_foreign_pid() {
+    let dir = temp_dir("stalepid");
+    let server = MockServer::start();
+    let mut child = Command::new("cmd")
+        .args(["/C", "ping", "-n", "30", "127.0.0.1"])
+        .stdin(Stdio::null())
+        .stdout(Stdio::null())
+        .stderr(Stdio::null())
+        .spawn()
+        .unwrap();
+    let state_path = dir.join("state.json");
+    let state = json::obj(vec![
+        ("pid", Json::Num(child.id() as f64)),
+        ("port", Json::Num(server.port as f64)),
+    ]);
+    fs::write(&state_path, state.stringify()).unwrap();
+    let logger = Logger::new(None, false);
+    let res = injector::stop_running(&state_path, None, &logger);
+    assert!(!res.injector_stopped, "must not kill a process that is not capy-zh.exe");
+    assert!(!state_path.exists());
+    let _ = child.kill();
+    let _ = child.wait();
     let _ = fs::remove_dir_all(&dir);
 }
 

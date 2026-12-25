@@ -143,7 +143,7 @@ capy-zh --version | --help
 - 重定向后的快捷方式目标为 `capy-zh.exe`，参数 `run --hidden --force`，图标仍用 `Capy.exe,0`，名称不变。
 - 原目标（目标路径、参数、图标、工作目录、描述、窗口样式）备份在 `%LOCALAPPDATA%\capy-zh\shortcut-backup.json`；`uninstall` 按备份逐个还原并删除备份文件。
 - 自启快捷方式位于 `%APPDATA%\Microsoft\Windows\Start Menu\Programs\Startup\capy-zh.lnk`，参数 `run --hidden --force --autostart`，最小化启动。
-- 日志：`%LOCALAPPDATA%\capy-zh\logs\capy-zh.log`；状态：`%LOCALAPPDATA%\capy-zh\state.json`（pid、端口、Capy pid）。
+- 日志：`%LOCALAPPDATA%\capy-zh\logs\capy-zh.log`；状态：`%LOCALAPPDATA%\capy-zh\state.json`（pid、端口、Capy pid）。`--stop` 只会终止镜像名为 `capy-zh.exe` 的进程，避免陈旧 pid 被系统复用时误杀其他程序。
 - 卸载只需运行 `capy-zh uninstall` 后删除 `capy-zh.exe`；Capy 安装目录从未被修改，无需还原。
 
 ## 测试
@@ -154,12 +154,24 @@ cargo test
 ```
 
 - **单元测试（48 个）**：参数解析、端口选择与占用跳过、WebSocket 帧编解码（掩码 / 126 / 127 / 分片 / 超长拒绝 / RFC6455 accept key）、JSON 解析与转义、HTTP 响应解析（Content-Length / chunked / EOF）、目标发现与 `ws://` 地址校验、词典打包（扁平 schema 与新 schema）、快捷方式备份/还原（Mock 与真实 PowerShell `.lnk` 往返）、进程/端口解析、状态文件。
-- **mock CDP 端到端测试（7 个，`tests/e2e.rs`）**：内置最小 HTTP + WebSocket 模拟 CDP 服务器，真实走完注入、热重载、新目标发现、断线重连、词典损坏回退与恢复、不可达自动退出、`--dump` / `--verify` / `--stop`、以及直接运行编译出的 `capy-zh.exe` 子命令。
+- **mock CDP 端到端测试（8 个，`tests/e2e.rs`）**：内置最小 HTTP + WebSocket 模拟 CDP 服务器，真实走完注入、热重载、新目标发现、断线重连、词典损坏回退与恢复、不可达自动退出、`--dump` / `--verify` / `--stop`（含真实 `capy-zh.exe` 注入进程被 `--stop` 终止、以及不误杀非 `capy-zh.exe` 的陈旧 pid）、以及直接运行编译出的 `capy-zh.exe` 子命令。
 - **真实 Capy 0.13.2 验证**：见下方“验证记录”。
 
 ### 验证记录
 
-（待真实 Capy 端到端验证后填写）
+2026-12-25 在本机 Capy 桌面端（安装目录 `D:\02AgentSoft\Capy`，实际运行版本 0.13.3 / Electron 45.3.3）做了真机端到端验证：
+
+1. `capy-zh.exe run --force --idle 10 -- --no-sandbox`：自动关闭正在运行的 Capy（无调试端口），从 9229 起选端口，以 `--remote-debugging-address=127.0.0.1 --remote-debugging-port=9229` 启动，校验端口归属 `Capy.exe`，注入循环启动并附着到页面 `capy://app/captain/...`。
+2. `capy-zh.exe --verify`：
+   ```text
+   [OK] capy://app/captain/jam_01MANBQS0YK6RCG6QA0SDNA5YB  词典 4808 条 / 规则 72 条 / 版本 0.1.0 / 统计 {"text":66,"attr":95,"title":0,"ruleChecks":6265}
+        页面文本: 通知 capy内部中文补丁 队长 capy内部中文补丁 CAPY-3 的 Rust 桌面端已通过 48 个单测 + 7 个 mock CDP 端到端测试（零依赖单文件 capy-zh.exe，约 0.9 MB，已内嵌 4,677 条词条 + ...
+   自检结果: 1 个页面，1 个已注入（端口 9229）
+   ```
+3. 页面截图确认界面已中文化（侧栏“队长 / 线程 / 1 小时前 / 查看最新”、底部“40.2M 令牌 / 高”、输入框占位等），页面正文 3101 个汉字、596 个英文 token（主要是用户内容、模型名、广告与代码）。截图见 Captain artifacts `renders/CAPY-3/capy-zh-verify.png`。
+4. `capy-zh.exe --dump --out ...`：导出 39 条未翻译英文串（如 `2 running`、`Close pane`、`Copy message`、`Hide crew threads`、`Expand pane`、`Collapse activity details`、`Message` 占位等），已交给 Captain artifacts `handoffs/CAPY-3/dom-strings.json` 供词典补词。
+5. 运行期间 CAPY-2 更新了 `dict/zh-CN.json`，日志显示热重载生效：`pack changed -> 4808 entries, 72 rules` → `reloaded ... -> {"size":4808,"rules":72,"reverted":true}`。
+6. 验证后已执行 `--stop` 清理状态文件；测试实例关闭后 Capy 已恢复正常运行（主进程 `"D:\02AgentSoft\Capy\Capy.exe"`，无调试端口监听，无 `capy-zh.exe` 残留）。
 
 ## 已知限制
 

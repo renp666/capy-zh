@@ -526,11 +526,17 @@ pub struct StopResult {
     pub port: Option<u16>,
 }
 
+fn is_capy_zh_process(pid: u32) -> bool {
+    app::process_image_path(pid)
+        .and_then(|p| p.file_name().map(|n| n.to_string_lossy().eq_ignore_ascii_case("capy-zh.exe")))
+        .unwrap_or(false)
+}
+
 pub fn stop_running(state_path: &Path, port_override: Option<u16>, logger: &Logger) -> StopResult {
     let state = read_state(state_path);
     let mut injector_stopped = false;
     if let Some(st) = &state {
-        if st.pid != std::process::id() && app::pid_alive(st.pid) {
+        if st.pid != std::process::id() && is_capy_zh_process(st.pid) && app::pid_alive(st.pid) {
             app::kill_pid_tree(st.pid);
             injector_stopped = true;
             logger.log(&format!("stopped injector pid {}", st.pid));

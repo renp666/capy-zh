@@ -82,67 +82,66 @@ fn cmd_run(opts: RunOpts) -> Result<u8, String> {
         win::hide_console();
     }
     win::install_ctrl_handler();
-    let app_path = resolve_app(opts.app.as_deref())?;
-    let app_name = app_path
-        .file_name()
-        .map(|s| s.to_string_lossy().into_owned())
-        .unwrap_or_else(|| "Capy.exe".to_string());
     let data = data_dir();
     let log_path = data.join("logs").join("capy-zh.log");
     let state_path = data.join("state.json");
     let logger = Logger::new(Some(log_path.clone()), !opts.hidden);
-    logger.log(&format!(
-        "capy-zh {} run: app={} port_start={}",
-        VERSION,
-        app_path.display(),
-        opts.port
-    ));
 
     let mut port = opts.port;
     let mut app_pid: Option<u32> = None;
     let mut launched_child: Option<std::process::Child> = None;
 
-    if let Some(existing) = app::detect_running_cdp_port(&app_name) {
-        logger.log(&format!(
-            "检测到已运行的 {} 已开启调试端口 {}，直接接管",
-            app_name, existing
-        ));
-        port = existing;
-    } else {
-        let pids = app::running_pids_by_name(&app_name);
-        if !pids.is_empty() {
-            if opts.no_launch {
-                return Err(format!("{} 正在运行但未开启调试端口；--no-launch 模式下无法接管", app_name));
-            }
-            let confirmed = if opts.force {
-                true
-            } else if io::stdin().is_terminal() {
-                print!(
-                    "{} 正在运行但未开启调试端口。需要关闭后重新以调试模式启动，是否继续？[y/N] ",
-                    app_name
-                );
-                let _ = io::stdout().flush();
-                let mut line = String::new();
-                let _ = io::stdin().lock().read_line(&mut line);
-                matches!(line.trim().to_ascii_lowercase().as_str(), "y" | "yes")
-            } else {
-                false
-            };
-            if !confirmed {
-                return Err(format!(
-                    "{} 正在运行但未开启调试端口；请先退出 Capy，或加 --force 自动关闭后重启",
-                    app_name
-                ));
-            }
-            logger.log(&format!("正在关闭正在运行的 {} ...", app_name));
-            app::close_capy(&app_name)?;
-            sleep_ms(500);
+    if opts.no_launch {
+        logger.log(&format!("capy-zh {} run --no-launch: port={}", VERSION, port));
+        if !app::is_cdp_port(port) {
+            return Err(format!("127.0.0.1:{} 上没有可用的 CDP 端点", port));
         }
-        if opts.no_launch {
-            if !app::is_cdp_port(port) {
-                return Err(format!("127.0.0.1:{} 上没有可用的 CDP 端点", port));
-            }
+    } else {
+        let app_path = resolve_app(opts.app.as_deref())?;
+        let app_name = app_path
+            .file_name()
+            .map(|s| s.to_string_lossy().into_owned())
+            .unwrap_or_else(|| "Capy.exe".to_string());
+        logger.log(&format!(
+            "capy-zh {} run: app={} port_start={}",
+            VERSION,
+            app_path.display(),
+            opts.port
+        ));
+
+        if let Some(existing) = app::detect_running_cdp_port(&app_name) {
+            logger.log(&format!(
+                "检测到已运行的 {} 已开启调试端口 {}，直接接管",
+                app_name, existing
+            ));
+            port = existing;
         } else {
+            let pids = app::running_pids_by_name(&app_name);
+            if !pids.is_empty() {
+                let confirmed = if opts.force {
+                    true
+                } else if io::stdin().is_terminal() {
+                    print!(
+                        "{} 正在运行但未开启调试端口。需要关闭后重新以调试模式启动，是否继续？[y/N] ",
+                        app_name
+                    );
+                    let _ = io::stdout().flush();
+                    let mut line = String::new();
+                    let _ = io::stdin().lock().read_line(&mut line);
+                    matches!(line.trim().to_ascii_lowercase().as_str(), "y" | "yes")
+                } else {
+                    false
+                };
+                if !confirmed {
+                    return Err(format!(
+                        "{} 正在运行但未开启调试端口；请先退出 Capy，或加 --force 自动关闭后重启",
+                        app_name
+                    ));
+                }
+                logger.log(&format!("正在关闭正在运行的 {} ...", app_name));
+                app::close_capy(&app_name)?;
+                sleep_ms(500);
+            }
             let free = app::find_free_port(port, 50).ok_or_else(|| format!("从 {} 起找不到空闲调试端口", port))?;
             if free != port {
                 logger.log(&format!("端口 {} 被占用，改用 {}", port, free));
