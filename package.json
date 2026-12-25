@@ -1,0 +1,20 @@
+{
+  "name": "capy-zh",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Capy 简体中文补丁：零依赖翻译引擎、合并词典、Web 用户脚本/扩展与共用构建产物",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "merge": "node tools/merge-dicts.mjs",
+    "lint": "node tools/lint-dict.mjs",
+    "build": "node tools/build.mjs",
+    "build:check": "node tools/build.mjs --check",
+    "extract": "node tools/extract-strings.mjs",
+    "test": "node --test tests/",
+    "check": "npm run lint && npm run build:check && npm test"
+  }
+}

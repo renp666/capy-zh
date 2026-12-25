@@ -1,0 +1,378 @@
+{
+  "version": "2026.12.25",
+  "total": 62,
+  "rejected": [
+    {
+      "key": "Claude Fable 5",
+      "value": "克劳德寓言5",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude Fable 5.1",
+      "value": "克劳德寓言5.1",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude Fable 5.2",
+      "value": "克劳德寓言5.2",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude Haiku 4.5",
+      "value": "克劳德俳句 4.5",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude Haiku 5.5",
+      "value": "克劳德俳句 5.5",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude Mythos 5.1",
+      "value": "克劳德神话5.1",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude Mythos 5.2",
+      "value": "克劳德神话5.2",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude plan",
+      "value": "克劳德计划",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude plan usage and OIDC cloud access",
+      "value": "Claude 计划使用和 OIDC 云访问",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude seat fork summary",
+      "value": "克劳德座叉总结",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude seat keep-warm",
+      "value": "克劳德座椅保暖",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude Sonnet 4.6",
+      "value": "克劳德十四行诗 4.6",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude Sonnet 5",
+      "value": "克劳德十四行诗 5",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Claude Sonnet 5.5",
+      "value": "克劳德十四行诗 5.5",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "DeepSeek V4 Pro",
+      "value": "DeepSeek V4 专业版",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Gemini 3.6 Flash",
+      "value": "Gemini3.6Flash",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Gemini 3.7 Flash",
+      "value": "Gemini3.7Flash",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Gemini 3.8 Flash",
+      "value": "Gemini3.8Flash",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Gemini 4 Argon",
+      "value": "Gemini 4 氩",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Gemini 4 Carbon",
+      "value": "Gemini 4 碳纤维",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Gemini 4 Hydrogen",
+      "value": "Gemini 4 氢",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Gemini 4 Neon",
+      "value": "Gemini 4 霓虹灯",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GLM Coding Plan",
+      "value": "GLM 编码计划",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-5.3 Codex",
+      "value": "GPT-5.3 法典",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-5.4 Mini",
+      "value": "GPT-5.4迷你型",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-5.5 Pro",
+      "value": "GPT-5.5专业版",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-5.6 Cyber",
+      "value": "GPT-5.6 网络",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-5.6 Luna",
+      "value": "GPT-5.6 露娜",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-5.6 Sol",
+      "value": "GPT-5.6溶胶",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-5.6 Terra",
+      "value": "GPT-5.6 泰拉",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-6 Astra",
+      "value": "GPT-6 阿斯特拉",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-6 Cyber",
+      "value": "GPT-6 网络",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-6 Luna",
+      "value": "GPT-6 露娜",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-6 Sol",
+      "value": "GPT-6溶胶",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-6.1 Sol",
+      "value": "GPT-6.1 溶胶",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-6.1 Terra",
+      "value": "GPT-6.1 泰拉",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-6.2 Astra",
+      "value": "GPT-6.2 阿斯特拉",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-6.2 Sol",
+      "value": "GPT-6.2溶胶",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "GPT-6.3 Astra",
+      "value": "GPT-6.3 阿斯特拉",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Grok 4.5",
+      "value": "格罗克4.5",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Grok 4.6",
+      "value": "格洛克4.6",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Grok 4.7",
+      "value": "格洛克4.7",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Hy4 Flash",
+      "value": "Hy4Flash",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Hy4 Preview",
+      "value": "Hy4 预览",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Install Claude Code",
+      "value": "安装克劳德代码",
+      "source": "hans",
+      "reason": "translated model name"
+    },
+    {
+      "key": "Kimi Code",
+      "value": "基米密码",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Kimi K3",
+      "value": "基米 K3",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Kimi K3.1 Pro",
+      "value": "基米 K3.1 Pro",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "MiniMax M3",
+      "value": "迷你最大 M3",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "MiniMax M3.1 Flash",
+      "value": "MiniMax M3.1 闪光灯",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "MiniMax M4",
+      "value": "迷你最大 M4",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "p2-025 Momentic: Linear integration row titled …",
+      "value": "p2-025 Momentic：Linear 积分行标题为……",
+      "source": "hans",
+      "reason": "fixture identifier"
+    },
+    {
+      "key": "p2-025 Momentic: Linear integration row titled by a UUID.",
+      "value": "p2-025 Momentic：以 UUID 为标题的 Linear 积分行。",
+      "source": "hans",
+      "reason": "fixture identifier"
+    },
+    {
+      "key": "p2-028 web telemetry gap was the 10-03 ClickHou…",
+      "value": "p2-028 网络遥测差距是 10-03 ClickHou…",
+      "source": "hans",
+      "reason": "fixture identifier"
+    },
+    {
+      "key": "p2-028 web telemetry gap was the 10-03 ClickHouse disk-full outage.",
+      "value": "p2-028 Web 遥测间隙是 10-03 ClickHouse 磁盘完全中断。",
+      "source": "hans",
+      "reason": "fixture identifier"
+    },
+    {
+      "key": "p2-030 PRs in covered repos outside the project vanish from PR views.",
+      "value": "p2-030 项目外覆盖回购中的 PR 从 PR 视图中消失。",
+      "source": "hans",
+      "reason": "fixture identifier"
+    },
+    {
+      "key": "p2-030 PRs in covered repos outside the project…",
+      "value": "p2-030 项目外覆盖回购中的 PR…",
+      "source": "hans",
+      "reason": "fixture identifier"
+    },
+    {
+      "key": "p2-039 XMTP: Saul's Captain hands a deleted bra…",
+      "value": "p2-039 XMTP：扫罗队长递上删除的胸罩……",
+      "source": "hans",
+      "reason": "fixture identifier"
+    },
+    {
+      "key": "p2-039 XMTP: Saul's Captain hands a deleted branch to every crew thread.",
+      "value": "p2-039 XMTP：Saul 的队长将已删除的分支交给每个团队线程。",
+      "source": "hans",
+      "reason": "fixture identifier"
+    },
+    {
+      "key": "Prune dead stacking tokens",
+      "value": "修剪死堆叠令牌",
+      "source": "hans",
+      "reason": "fixture thread title"
+    },
+    {
+      "key": "Qwen3.8 Flash",
+      "value": "Qwen3.8Flash",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    },
+    {
+      "key": "Qwen4 Max",
+      "value": "Qwen4最大",
+      "source": "hans",
+      "reason": "model name should stay in English"
+    }
+  ]
+}

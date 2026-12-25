@@ -1,0 +1,76 @@
+{
+  "version": "2026.12.25",
+  "sources": {
+    "electron-zh-runtime": {
+      "repo": "https://github.com/momozhiren/electron-zh-runtime",
+      "commit": "9139797b231dfe45d9bc8416bccd05f98536818c",
+      "license": "MIT",
+      "entries": 1981,
+      "usable": 1970,
+      "identities": 11
+    },
+    "Capy-Hans": {
+      "repo": "https://github.com/gesl990/Capy-Hans",
+      "commit": "3d643e564ef963c6f63e3d936eb3009400a3a7c4",
+      "license": "MIT",
+      "entries": 4123,
+      "usable": 4105,
+      "identities": 18
+    }
+  },
+  "stats": {
+    "ezrEntries": 1981,
+    "hansEntries": 4123,
+    "ezrUsable": 1970,
+    "hansUsable": 4105,
+    "ezrIdentities": 11,
+    "hansIdentities": 18,
+    "overlap": 1338,
+    "conflicts": 662,
+    "conflictChosenEzr": 610,
+    "conflictChosenHans": 52,
+    "normalized": 788,
+    "overridesApplied": 369,
+    "overridesAdded": 8,
+    "rejected": 62,
+    "finalExact": 4849,
+    "extraAdded": 177
+  },
+  "patterns": {
+    "total": 72,
+    "fromEzr": 30,
+    "fromHans": 42,
+    "skippedHans": [
+      "date formatting rules (Dec 23, 10:27 PM / Nov 24 – Dec 23 / Dec 2025) need JS date logic",
+      "Sort by ..., ascending|descending (split into two templates; ezr already provides them)",
+      "compose() for 'A, B' phrases (engine handles composition natively)",
+      "Edit shortcut for / Actions for (ezr already provides them)",
+      "Everyone at / Email a receipt / Threads from / mentioned you / Filter to / Use paid / New thread in (ezr already provides them)"
+    ]
+  },
+  "glossary": {
+    "Thread": "线程",
+    "Captain": "队长",
+    "Drive": "云盘",
+    "Subagent": "子代理",
+    "Automation": "自动化",
+    "Worktree": "工作树",
+    "Agent": "智能体",
+    "Issue": "议题",
+    "Pull request": "拉取请求",
+    "Skill": "技能",
+    "Plugin": "插件",
+    "Device": "设备",
+    "Machine": "机器",
+    "Crew": "团队",
+    "Session": "会话",
+    "Token": "令牌",
+    "Credit": "点数",
+    "Review": "评审",
+    "Repository": "代码仓库",
+    "Project": "项目",
+    "Workspace": "工作区",
+    "Model": "模型",
+    "Branch": "分支"
+  }
+}

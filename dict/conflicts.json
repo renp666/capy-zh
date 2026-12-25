@@ -1,0 +1,5302 @@
+{
+  "version": "2026.12.25",
+  "total": 662,
+  "conflicts": [
+    {
+      "key": ", / for commands, @ for context",
+      "ezr": "，/ 打开命令，@ 添加上下文",
+      "hans": "，/ 唤起命令，@ 引用上下文",
+      "chosen": "，/ 打开命令，@ 添加上下文",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "10 more to unlock",
+      "ezr": "还需 10 个即可解锁",
+      "hans": "还需 10 个解锁",
+      "chosen": "还需 10 个即可解锁",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "10 qualified referrals permanently unlock 1% of referred customers' subscription and credit-purchase cash collected",
+      "ezr": "累计 10 个有效推荐后，永久解锁被推荐客户订阅与额度消费金额的 1%",
+      "hans": "10 位有效推荐可永久解锁被推荐客户订阅与点数购买实付金额的 1%",
+      "chosen": "累计 10 个有效推荐后，永久解锁被推荐客户订阅与点数购买实付金额的 1%",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "404 Page not found",
+      "ezr": "404 页面不存在",
+      "hans": "404 找不到页面",
+      "chosen": "404 页面不存在",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "A note after time away",
+      "ezr": "久未使用后的提醒",
+      "hans": "离开一段时间后的笔记",
+      "chosen": "久未使用后的提醒",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "A personal switch; the organization's filters still apply",
+      "ezr": "个人开关；组织的筛选条件仍然生效",
+      "hans": "个人开关；组织筛选仍然生效",
+      "chosen": "个人开关；组织的筛选条件仍然生效",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "A referee qualifies after their first full-price payment",
+      "ezr": "被推荐人完成首次全价付款即算有效",
+      "hans": "被推荐人完成首次原价支付后即符合条件",
+      "chosen": "被推荐人完成首次全价付款即算有效",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "A second factor on top of every other sign-in",
+      "ezr": "在每次登录之上再加一道验证",
+      "hans": "在所有其他登录方式之上再加一层验证",
+      "chosen": "在每次登录之上再加一道验证",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "A second step after a password or email-code sign-in, and a passkey sign-in covers both steps",
+      "ezr": "密码或邮箱验证码登录后的第二步；使用通行密钥登录则可一次完成两步",
+      "hans": "密码或邮箱验证码登录后的第二步；使用通行密钥时两步合一",
+      "chosen": "密码或邮箱验证码登录后的第二步；使用通行密钥登录则可一次完成两步",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "A token Capy sends as a header on every request",
+      "ezr": "Capy 在每次请求中以请求头发送的令牌",
+      "hans": "Capy 令牌作为每个请求的标头发送",
+      "chosen": "Capy 在每次请求中以请求头发送的令牌",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "A verified email from your GitHub account, defaults to a private address",
+      "ezr": "来自 GitHub 账号的已验证邮箱，默认使用私密地址",
+      "hans": "使用 GitHub 账号中已验证的邮箱，默认用隐私地址",
+      "chosen": "来自 GitHub 账号的已验证邮箱，默认使用私密地址",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Access request waiting, not typing",
+      "ezr": "有待处理的访问请求，且未在输入",
+      "hans": "有访问请求等待且未输入文字时",
+      "chosen": "有待处理的访问请求，且未在输入",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Access updated",
+      "ezr": "访问权限已更新",
+      "hans": "访问已更新",
+      "chosen": "访问权限已更新",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Action required",
+      "ezr": "需要操作",
+      "hans": "需要采取行动",
+      "chosen": "需要操作",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Activity totals",
+      "ezr": "活动总计",
+      "hans": "活动汇总",
+      "chosen": "活动总计",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Actor",
+      "ezr": "操作人",
+      "hans": "操作者",
+      "chosen": "操作人",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Actual size",
+      "ezr": "实际大小",
+      "hans": "实际尺寸",
+      "chosen": "实际大小",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Add a passkey to turn this on",
+      "ezr": "添加通行密钥后可开启",
+      "hans": "添加通行密钥才能开启",
+      "chosen": "添加通行密钥后可开启",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Add Captain",
+      "ezr": "添加 Captain",
+      "hans": "添加队长",
+      "chosen": "添加队长",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Add MCP server",
+      "ezr": "添加 MCP 服务器",
+      "hans": "添加MCP服务器",
+      "chosen": "添加 MCP 服务器",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Add one here, or create one from an issue's label picker",
+      "ezr": "在这里添加，或在某个问题的标签选择器中创建",
+      "hans": "在此添加，或在议题的标签选择器中创建",
+      "chosen": "在此添加，或在议题的标签选择器中创建",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Add to chat",
+      "ezr": "加入对话",
+      "hans": "添加到聊天",
+      "chosen": "加入对话",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Add your own",
+      "ezr": "添加你自己的",
+      "hans": "添加自己的",
+      "chosen": "添加你自己的",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Added from Explore",
+      "ezr": "已从 Explore 添加",
+      "hans": "从探索中添加",
+      "chosen": "已从 Explore 添加",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Adds an Open in Capy button to pull requests Capy opens",
+      "ezr": "在 Capy 发起的拉取请求上添加「在 Capy 中打开」按钮",
+      "hans": "在 Capy 创建的拉取请求上添加「在 Capy 中打开」按钮",
+      "chosen": "在 Capy 发起的拉取请求上添加「在 Capy 中打开」按钮",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Advanced colors",
+      "ezr": "高级颜色",
+      "hans": "高级配色",
+      "chosen": "高级颜色",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Agent",
+      "ezr": "代理",
+      "hans": "智能体",
+      "chosen": "智能体",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Agent access",
+      "ezr": "代理访问权限",
+      "hans": "智能体接入",
+      "chosen": "智能体访问权限",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Agent config",
+      "ezr": "代理配置",
+      "hans": "智能体配置",
+      "chosen": "智能体配置",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Agent hours",
+      "ezr": "代理小时",
+      "hans": "智能体小时",
+      "chosen": "智能体时长",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Agent hours by weekday and hour",
+      "ezr": "按星期与小时统计的代理时长",
+      "hans": "按星期与小时统计的智能体时长",
+      "chosen": "按星期与小时统计的智能体时长",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Agent settings",
+      "ezr": "代理设置",
+      "hans": "智能体设置",
+      "chosen": "智能体设置",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "All machines",
+      "ezr": "全部机器",
+      "hans": "所有机器",
+      "chosen": "全部机器",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "All marketing email",
+      "ezr": "全部营销邮件",
+      "hans": "所有营销电子邮件",
+      "chosen": "全部营销邮件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "All plugins",
+      "ezr": "全部插件",
+      "hans": "所有插件",
+      "chosen": "全部插件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "All projects",
+      "ezr": "全部项目",
+      "hans": "所有项目",
+      "chosen": "全部项目",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "All repositories",
+      "ezr": "全部仓库",
+      "hans": "所有存储库",
+      "chosen": "全部代码仓库",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "All roles",
+      "ezr": "全部角色",
+      "hans": "所有角色",
+      "chosen": "全部角色",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "All skills",
+      "ezr": "全部技能",
+      "hans": "所有技能",
+      "chosen": "全部技能",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "All threads",
+      "ezr": "全部线程",
+      "hans": "所有对话",
+      "chosen": "全部线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Allow access above to find sessions",
+      "ezr": "授予上方权限后才能查找会话",
+      "hans": "请先在上方授权访问，才能查找会话",
+      "chosen": "授予上方权限后才能查找会话",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Allow custom keys under zero data retention models only",
+      "ezr": "仅在零数据保留模型下允许使用自定义密钥",
+      "hans": "在「仅零数据保留模型」下允许使用自定义密钥",
+      "chosen": "仅在零数据保留模型下允许使用自定义密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Allow private work",
+      "ezr": "允许私有工作",
+      "hans": "允许私有内容",
+      "chosen": "允许私有工作",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Allow subscriptions under zero data retention models only",
+      "ezr": "仅在零数据保留模型下允许使用订阅",
+      "hans": "在「仅零数据保留模型」下允许使用订阅",
+      "chosen": "仅在零数据保留模型下允许使用订阅",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Also listens on",
+      "ezr": "同时监听",
+      "hans": "还收听",
+      "chosen": "同时监听",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Any vendor that trusts a custom OIDC provider",
+      "ezr": "任何信任自定义 OIDC 提供方的服务商",
+      "hans": "任何信任自定义 OIDC 提供方的供应商",
+      "chosen": "任何信任自定义 OIDC 提供方的服务商",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Apply a design engineer's approach to UI polish, component details, and when and how to animate",
+      "ezr": "用设计工程师的方式打磨界面、组件细节以及动画的时机与方式",
+      "hans": "用设计工程师的思路打磨界面、组件细节，以及何时与如何做动效",
+      "chosen": "用设计工程师的方式打磨界面、组件细节以及动画的时机与方式",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Apply credits",
+      "ezr": "使用额度",
+      "hans": "使用点数",
+      "chosen": "使用点数",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Archive idle threads",
+      "ezr": "归档闲置线程",
+      "hans": "归档闲置对话",
+      "chosen": "归档闲置线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Archive thread",
+      "ezr": "归档线程",
+      "hans": "归档对话",
+      "chosen": "归档线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Ask anything",
+      "ezr": "问点什么",
+      "hans": "随便问点什么",
+      "chosen": "问点什么",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Ask before Capy credits",
+      "ezr": "使用 Capy 额度前询问",
+      "hans": "使用 Capy 点数前询问",
+      "chosen": "使用 Capy 点数前询问",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Ask each thread",
+      "ezr": "每个线程询问",
+      "hans": "询问每个对话",
+      "chosen": "询问每个线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Ask in each thread",
+      "ezr": "在每个线程中询问",
+      "hans": "在每个对话中询问",
+      "chosen": "在每个线程中询问",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Ask to sign in when a thread needs it",
+      "ezr": "线程需要时再请求登录",
+      "hans": "当对话需要时要求登录",
+      "chosen": "线程需要时再请求登录",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Attach files",
+      "ezr": "添加附件",
+      "hans": "附加文件",
+      "chosen": "添加附件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Authentication headers",
+      "ezr": "认证头",
+      "hans": "身份验证标头",
+      "chosen": "认证头",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Auto-reload receipts",
+      "ezr": "自动充值收据",
+      "hans": "自动重新加载收据",
+      "chosen": "自动充值收据",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Automate this skill",
+      "ezr": "把这个技能变成自动化",
+      "hans": "自动化此技能",
+      "chosen": "把这个技能变成自动化",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Automatic reviews on your pull requests",
+      "ezr": "对你的拉取请求自动评审",
+      "hans": "对你拉取请求的自动评审",
+      "chosen": "对你的拉取请求自动评审",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Automation not found",
+      "ezr": "找不到该自动化",
+      "hans": "未找到自动化",
+      "chosen": "找不到该自动化",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Available after a full-price payment in any organization you belong to",
+      "ezr": "在你所属的任一组织完成全价付款后可用",
+      "hans": "在你所属的任一组织完成原价支付后可用",
+      "chosen": "在你所属的任一组织完成全价付款后可用",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Available in every project, or only in one",
+      "ezr": "在所有项目可用，或仅限一个项目",
+      "hans": "适用于每个项目，或仅适用于一个项目",
+      "chosen": "在所有项目可用，或仅限一个项目",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Available once two-step verification is on",
+      "ezr": "开启两步验证后可用",
+      "hans": "两步验证开启后可用",
+      "chosen": "开启两步验证后可用",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Available to",
+      "ezr": "适用于",
+      "hans": "可用范围",
+      "chosen": "可用范围",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Back",
+      "ezr": "返回",
+      "hans": "后退",
+      "chosen": "返回",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Back to API",
+      "ezr": "返回 API",
+      "hans": "返回API",
+      "chosen": "返回 API",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Back to archive",
+      "ezr": "返回归档",
+      "hans": "返回存档",
+      "chosen": "返回归档",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Back to opening tab",
+      "ezr": "回到起始标签页",
+      "hans": "回到来源标签页",
+      "chosen": "回到来源标签页",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Base branch",
+      "ezr": "基础分支",
+      "hans": "基地支部",
+      "chosen": "基础分支",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Base URL",
+      "ezr": "基础地址",
+      "hans": "基本网址",
+      "chosen": "基础 URL",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Billed by Capy",
+      "ezr": "由 Capy 计费",
+      "hans": "Capy 计费",
+      "chosen": "由 Capy 计费",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Billing activity",
+      "ezr": "账单明细",
+      "hans": "账单记录",
+      "chosen": "账单明细",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Blocked by",
+      "ezr": "被阻塞于",
+      "hans": "被阻止",
+      "chosen": "被以下阻塞",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Blue/orange is the accessible alternative for red-green color blindness",
+      "ezr": "蓝／橙配色适合红绿色盲用户",
+      "hans": "蓝/橙是红绿色盲可用的替代配色",
+      "chosen": "蓝／橙配色适合红绿色盲用户",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Branch pushed",
+      "ezr": "分支已推送",
+      "hans": "分支被推",
+      "chosen": "分支已推送",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Breadcrumb",
+      "ezr": "路径导航",
+      "hans": "面包屑导航",
+      "chosen": "路径导航",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Bring sessions from other coding agents into Capy",
+      "ezr": "把其他编程代理的会话导入 Capy",
+      "hans": "把其他编程智能体的会话导入 Capy",
+      "chosen": "把其他编程智能体的会话导入 Capy",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Browser preview or its annotation stage focused",
+      "ezr": "浏览器预览或其标注区域聚焦时",
+      "hans": "浏览器预览或其标注层获得焦点时",
+      "chosen": "浏览器预览或其标注区域聚焦时",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "By cost",
+      "ezr": "按成本",
+      "hans": "按费用",
+      "chosen": "按费用",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Cancel keep awake",
+      "ezr": "取消保持唤醒",
+      "hans": "取消保持清醒",
+      "chosen": "取消保持唤醒",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Captain only",
+      "ezr": "仅 Captain",
+      "hans": "仅船长",
+      "chosen": "仅队长",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Captain options",
+      "ezr": "Captain 选项",
+      "hans": "船长选项",
+      "chosen": "队长选项",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Captain settings",
+      "ezr": "Captain 设置",
+      "hans": "队长设置",
+      "chosen": "队长设置",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Captain thread open, outside dialogs",
+      "ezr": "Captain 线程打开，且不在对话框中",
+      "hans": "船长对话已打开，且不在对话框中时",
+      "chosen": "队长线程已打开，且不在对话框中时",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Captains",
+      "ezr": "Captain",
+      "hans": "船长",
+      "chosen": "队长",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Capy auto routes review for you",
+      "ezr": "Capy 会自动为你分配评审等级",
+      "hans": "由 Capy 自动选择评审档位",
+      "chosen": "Capy 会自动为你分配评审等级",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Capy browser",
+      "ezr": "Capy 浏览器",
+      "hans": "卡皮浏览器",
+      "chosen": "Capy 浏览器",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Capy credits",
+      "ezr": "Capy 额度",
+      "hans": "Capy 点数",
+      "chosen": "Capy 点数",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Capy links like pull requests stay in the app; outside a thread, the system browser opens",
+      "ezr": "拉取请求等 Capy 链接在应用内打开；线程之外则用系统浏览器",
+      "hans": "拉取请求等 Capy 内部链接留在应用里；对话之外改用系统浏览器",
+      "chosen": "拉取请求等 Capy 链接在应用内打开；线程之外则用系统浏览器",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Capy moved the workspace to cloud",
+      "ezr": "Capy 已把工作区迁移到云端",
+      "hans": "Capy 将工作空间移至云端",
+      "chosen": "Capy 已把工作区迁移到云端",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Capy sees each name and description, and opens a skill when a task matches",
+      "ezr": "Capy 会读取每个名称和描述，任务匹配时加载对应技能",
+      "hans": "Capy 会看到每个名称与描述，任务匹配时打开对应技能",
+      "chosen": "Capy 会读取每个名称和描述，任务匹配时加载对应技能",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Change assignees",
+      "ezr": "更改受理人",
+      "hans": "更改负责人",
+      "chosen": "更改负责人",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Changes apply across your devices",
+      "ezr": "改动会同步到你的所有设备",
+      "hans": "改动会应用到你的所有设备",
+      "chosen": "改动会同步到你的所有设备",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Changes requested",
+      "ezr": "已请求修改",
+      "hans": "要求更改",
+      "chosen": "已请求修改",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Chat",
+      "ezr": "对话",
+      "hans": "聊天",
+      "chosen": "对话",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Chat text size",
+      "ezr": "对话字号",
+      "hans": "聊天字号",
+      "chosen": "对话字号",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Check completed",
+      "ezr": "检查已完成",
+      "hans": "检查完成",
+      "chosen": "检查已完成",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Check your email",
+      "ezr": "请查收邮件",
+      "hans": "查收邮件",
+      "chosen": "请查收邮件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Choose a plan or purchase credits to run cloud machines",
+      "ezr": "选择套餐或购买额度以运行云机器",
+      "hans": "选择套餐或购买点数以运行云端机器",
+      "chosen": "选择套餐或购买点数以运行云机器",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Choose the review tier for each pull request; higher tiers cost more per round",
+      "ezr": "为每个拉取请求选择评审等级；等级越高每轮消耗越多",
+      "hans": "为每个拉取请求选择评审档位；档位越高每轮费用越高",
+      "chosen": "为每个拉取请求选择评审等级；等级越高每轮消耗越多",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Choose which pages show in the sidebar",
+      "ezr": "选择侧边栏显示哪些页面",
+      "hans": "选择侧边栏中显示哪些页面",
+      "chosen": "选择侧边栏中显示哪些页面",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Clear filters",
+      "ezr": "清除筛选",
+      "hans": "清除过滤器",
+      "chosen": "清除筛选",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Client secret",
+      "ezr": "客户端密钥",
+      "hans": "客户秘密",
+      "chosen": "客户端密钥",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Closed issues leave counts and sit in folded sections at the bottom",
+      "ezr": "已关闭的问题不计入统计，收在底部的折叠区",
+      "hans": "已关闭的议题不再计数，收在底部的折叠区里",
+      "chosen": "已关闭的议题不再计数，收在底部的折叠区里",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Cloud",
+      "ezr": "云",
+      "hans": "云端",
+      "chosen": "云端",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Cloud credentials",
+      "ezr": "云凭据",
+      "hans": "云端凭据",
+      "chosen": "云端凭据",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Cloud machine couldn't start",
+      "ezr": "云机器无法启动",
+      "hans": "云机无法启动",
+      "chosen": "云机器无法启动",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Clouds",
+      "ezr": "云服务",
+      "hans": "云平台",
+      "chosen": "云平台",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Color theme",
+      "ezr": "配色主题",
+      "hans": "色彩主题",
+      "chosen": "配色主题",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Comment on selected text",
+      "ezr": "对选中文本评论",
+      "hans": "对选中文字发表评论",
+      "chosen": "对选中文本评论",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Compacting the conversation",
+      "ezr": "正在压缩对话",
+      "hans": "正在压缩对话上下文",
+      "chosen": "正在压缩对话",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Compare from",
+      "ezr": "比较起点",
+      "hans": "比较自",
+      "chosen": "比较起点",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Compare to",
+      "ezr": "比较终点",
+      "hans": "比较",
+      "chosen": "比较终点",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Composer focused",
+      "ezr": "输入框聚焦时",
+      "hans": "输入框获得焦点时",
+      "chosen": "输入框聚焦时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Composer or thread body focused",
+      "ezr": "输入框或线程正文聚焦时",
+      "hans": "输入框或对话正文获得焦点时",
+      "chosen": "输入框或线程正文聚焦时",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Concurrent subagents",
+      "ezr": "并发子代理",
+      "hans": "并发子智能体",
+      "chosen": "并发子代理",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Conflict updates wake threads active within this many days",
+      "ezr": "仅唤醒在此天数内有活动的线程",
+      "hans": "冲突更新会唤醒在此天数内活跃过的对话",
+      "chosen": "仅唤醒在此天数内有活动的线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Connect Paper",
+      "ezr": "连接 Paper",
+      "hans": "连接纸",
+      "chosen": "连接 Paper",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Connect Slack",
+      "ezr": "连接 Slack",
+      "hans": "连接松弛",
+      "chosen": "连接 Slack",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Connect Tailscale",
+      "ezr": "连接 Tailscale",
+      "hans": "连接尾秤",
+      "chosen": "连接 Tailscale",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Connect your GitHub account to control reviews on your own pull requests",
+      "ezr": "连接 GitHub 账号以控制自己拉取请求的评审",
+      "hans": "连接 GitHub 账号以控制对你自己的拉取请求的评审",
+      "chosen": "连接 GitHub 账号以控制自己拉取请求的评审",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Copy discovery URL",
+      "ezr": "复制发现地址",
+      "hans": "复制发现 URL",
+      "chosen": "复制发现 URL",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Copy issuer URL",
+      "ezr": "复制签发方地址",
+      "hans": "复制签发者 URL",
+      "chosen": "复制签发方 URL",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Copy JWKS URL",
+      "ezr": "复制 JWKS 地址",
+      "hans": "复制 JWKS URL",
+      "chosen": "复制 JWKS URL",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Copy tab URL",
+      "ezr": "复制标签页地址",
+      "hans": "复制标签页链接",
+      "chosen": "复制标签页链接",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Copy thread link",
+      "ezr": "复制线程链接",
+      "hans": "复制对话链接",
+      "chosen": "复制线程链接",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Copy to Drive",
+      "ezr": "复制到 Drive",
+      "hans": "复制到云盘",
+      "chosen": "复制到云盘",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Copy URL",
+      "ezr": "复制地址",
+      "hans": "复制链接",
+      "chosen": "复制链接",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Could not link the GitHub installation",
+      "ezr": "无法关联 GitHub 安装",
+      "hans": "无法链接 GitHub 安装",
+      "chosen": "无法关联 GitHub 安装",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Could not load cloud credentials",
+      "ezr": "无法加载云凭据",
+      "hans": "无法加载云端凭据",
+      "chosen": "无法加载云凭据",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Could not load this pull request",
+      "ezr": "无法加载这个拉取请求",
+      "hans": "无法加载此拉取请求",
+      "chosen": "无法加载这个拉取请求",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Could not update the repositories",
+      "ezr": "无法更新仓库",
+      "hans": "无法更新存储库",
+      "chosen": "无法更新代码仓库",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Counts as",
+      "ezr": "计为",
+      "hans": "计入为",
+      "chosen": "计为",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Create service user",
+      "ezr": "创建服务用户",
+      "hans": "创建服务账号",
+      "chosen": "创建服务用户",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Created by",
+      "ezr": "创建人",
+      "hans": "创建者：",
+      "chosen": "创建者",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Credentials that act as you or a service user",
+      "ezr": "以你或服务用户身份行事的凭据",
+      "hans": "以你或服务账号身份行事的凭据",
+      "chosen": "以你或服务用户身份行事的凭据",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Credit offers",
+      "ezr": "额度优惠",
+      "hans": "信用优惠",
+      "chosen": "点数优惠",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Credits added",
+      "ezr": "额度已到账",
+      "hans": "点数已到账",
+      "chosen": "点数已添加",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Crew usage unavailable",
+      "ezr": "团队用量不可用",
+      "hans": "船员使用不可用",
+      "chosen": "团队用量不可用",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Custom date",
+      "ezr": "自定义日期",
+      "hans": "定制日期",
+      "chosen": "自定义日期",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Custom image or gif for home dashboard",
+      "ezr": "为主页仪表盘使用自定义图片或 GIF",
+      "hans": "首页仪表盘的自定义图片或动图",
+      "chosen": "为主页仪表盘使用自定义图片或 GIF",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Custom range",
+      "ezr": "自定义范围",
+      "hans": "定制范围",
+      "chosen": "自定义范围",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Custom sound",
+      "ezr": "自定义声音",
+      "hans": "自定义提示音",
+      "chosen": "自定义提示音",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Delegate issues to Capy from Linear",
+      "ezr": "在 Linear 中把问题交给 Capy",
+      "hans": "在 Linear 中把议题交给 Capy",
+      "chosen": "在 Linear 中把议题交给 Capy",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Delete thread",
+      "ezr": "删除线程",
+      "hans": "删除对话",
+      "chosen": "删除线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Design files the agent can read and edit, shown live in the thread",
+      "ezr": "代理可读取和编辑的设计文件，在线程中实时显示",
+      "hans": "智能体可读写并能实时显示在对话中的设计文件",
+      "chosen": "智能体可读取和编辑的设计文件，在线程中实时显示",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Desktop",
+      "ezr": "桌面版",
+      "hans": "桌面端",
+      "chosen": "桌面端",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Desktop app",
+      "ezr": "桌面版",
+      "hans": "桌面应用",
+      "chosen": "桌面应用",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Desktop app applies to this device only, link your Slack account to get direct messages",
+      "ezr": "桌面版仅对这台设备生效；关联 Slack 账号可接收私信通知",
+      "hans": "桌面端仅限本机；关联 Slack 账号可接收私信",
+      "chosen": "桌面应用仅对这台设备生效；关联 Slack 账号可接收私信通知",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Device access",
+      "ezr": "设备访问权限",
+      "hans": "设备访问",
+      "chosen": "设备访问权限",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Device offline, handed off to cloud",
+      "ezr": "设备离线，已移交到云端",
+      "hans": "设备离线，移交给云端",
+      "chosen": "设备离线，已移交到云端",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Diff viewer focused",
+      "ezr": "差异查看器聚焦时",
+      "hans": "差异查看器获得焦点时",
+      "chosen": "差异查看器聚焦时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Disconnect account",
+      "ezr": "断开账号",
+      "hans": "断开帐户连接",
+      "chosen": "断开账号连接",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Discovery URL",
+      "ezr": "发现地址",
+      "hans": "发现 URL",
+      "chosen": "发现 URL",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Done",
+      "ezr": "已完成",
+      "hans": "完成",
+      "chosen": "完成",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Drafts stay unpublished until you ask for a ready pull request",
+      "ezr": "草稿在你要求转为可评审之前不会发布",
+      "hans": "草稿在你要求转为正式拉取请求前不会发布",
+      "chosen": "草稿在你要求转为可评审之前不会发布",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Drive is full",
+      "ezr": "Drive 已满",
+      "hans": "云盘已满",
+      "chosen": "云盘已满",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Drive unavailable",
+      "ezr": "Drive 不可用",
+      "hans": "云盘不可用",
+      "chosen": "云盘不可用",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Drives",
+      "ezr": "Drive",
+      "hans": "云盘",
+      "chosen": "云盘",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Each one is off until you turn it on",
+      "ezr": "每项功能都需你手动开启",
+      "hans": "每项默认关闭，需你手动开启",
+      "chosen": "每项功能都需你手动开启",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Each time credits reload",
+      "ezr": "每次额度自动充值时",
+      "hans": "每次重新加载积分",
+      "chosen": "每次点数自动充值时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Edit in composer",
+      "ezr": "在输入框中编辑",
+      "hans": "在作曲家中编辑",
+      "chosen": "在输入框中编辑",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Edit message",
+      "ezr": "编辑消息",
+      "hans": "编辑留言",
+      "chosen": "编辑消息",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Editing creates your own copy of Capy",
+      "ezr": "编辑后会创建你自己的副本",
+      "hans": "编辑会创建一份你自己的副本",
+      "chosen": "编辑后会创建你自己的副本",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Email payment receipts",
+      "ezr": "通过邮件发送付款收据",
+      "hans": "通过邮件发送支付收据",
+      "chosen": "通过邮件发送付款收据",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Enter behavior",
+      "ezr": "回车键行为",
+      "hans": "Enter 键行为",
+      "chosen": "回车键行为",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Est. API value",
+      "ezr": "预估 API 价值",
+      "hans": "API 估值",
+      "chosen": "预估 API 价值",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Event alert triggered",
+      "ezr": "触发了事件提醒",
+      "hans": "事件警报已触发",
+      "chosen": "触发了事件提醒",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Event limit",
+      "ezr": "事件上限",
+      "hans": "活动限制",
+      "chosen": "事件上限",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Every member's threads use these after their own, in this order",
+      "ezr": "所有成员的线程在自己的连接之后按此顺序使用",
+      "hans": "每位成员的对话在用完自己的之后，按此顺序使用这些",
+      "chosen": "所有成员的线程在自己的连接之后按此顺序使用",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Every thread in the organization",
+      "ezr": "组织内的所有线程",
+      "hans": "组织内的所有对话",
+      "chosen": "组织内的所有线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Everyone else",
+      "ezr": "其他所有人",
+      "hans": "其他人",
+      "chosen": "其他所有人",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Explore events, funnels, feature flags, and recordings",
+      "ezr": "探索事件、漏斗、功能开关和录屏",
+      "hans": "分析事件、漏斗、功能开关与录屏",
+      "chosen": "探索事件、漏斗、功能开关和录屏",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Explore the marketplace",
+      "ezr": "浏览插件市场",
+      "hans": "逛逛市场",
+      "chosen": "浏览插件市场",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Explore types",
+      "ezr": "Explore 分类",
+      "hans": "探索类型",
+      "chosen": "Explore 分类",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Feedback",
+      "ezr": "反馈",
+      "hans": "反馈意见",
+      "chosen": "反馈",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Files matching these patterns are not reviewed; a pull request that only touches them is skipped",
+      "ezr": "匹配这些模式的文件不会被评审；只改动这些文件的拉取请求会被跳过",
+      "hans": "匹配这些模式的文件不会被评审；仅改动这些文件的拉取请求会整体跳过",
+      "chosen": "匹配这些模式的文件不会被评审；只改动这些文件的拉取请求会被跳过",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Filter by",
+      "ezr": "筛选条件",
+      "hans": "过滤依据",
+      "chosen": "筛选条件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Filter drives",
+      "ezr": "筛选 Drive",
+      "hans": "筛选云盘",
+      "chosen": "筛选云盘",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Filter files",
+      "ezr": "筛选文件",
+      "hans": "过滤文件",
+      "chosen": "筛选文件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Filter names and paths",
+      "ezr": "筛选名称和路径",
+      "hans": "过滤名称和路径",
+      "chosen": "筛选名称和路径",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Filter threads",
+      "ezr": "筛选线程",
+      "hans": "过滤对话",
+      "chosen": "筛选线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Filters",
+      "ezr": "筛选",
+      "hans": "筛选器",
+      "chosen": "筛选器",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Find and update pages, databases, and team knowledge",
+      "ezr": "查找并更新页面、数据库和团队知识库",
+      "hans": "查找并更新页面、数据库与团队知识",
+      "chosen": "查找并更新页面、数据库和团队知识库",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Find in checks",
+      "ezr": "在检查中查找",
+      "hans": "在支票中查找",
+      "chosen": "在检查中查找",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Find people",
+      "ezr": "查找人员",
+      "hans": "找人",
+      "chosen": "查找人员",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Find shallow modules worth deepening, present them as an HTML report, then talk through the one you pick",
+      "ezr": "找出值得加深的浅层模块，以 HTML 报告呈现，再讨论你选中的那个",
+      "hans": "找出值得加深的浅层模块，生成 HTML 报告，再逐一讨论你选中的那个",
+      "chosen": "找出值得加深的浅层模块，以 HTML 报告呈现，再讨论你选中的那个",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Flex",
+      "ezr": "灵活",
+      "hans": "弹性",
+      "chosen": "弹性",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Focus the existing tab of a thread, issue, or pull request when you open it again",
+      "ezr": "再次打开线程、问题或拉取请求时，聚焦已打开的那个标签页",
+      "hans": "再次打开同一个对话、议题或拉取请求时，切换到已存在的标签页",
+      "chosen": "再次打开线程、议题或拉取请求时，切换到已存在的标签页",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "For each model, a thread runs on the first subscription or key below that serves it",
+      "ezr": "对每个模型，线程会使用下方第一个支持它的订阅或密钥",
+      "hans": "对每个模型，对话会用下方第一个能提供它的订阅或密钥运行",
+      "chosen": "对每个模型，线程会使用下方第一个支持它的订阅或密钥",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "For support and API requests",
+      "ezr": "用于接收支持和 API 相关邮件",
+      "hans": "用于客服与 API 请求",
+      "chosen": "用于接收支持和 API 相关邮件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "For threads started from",
+      "ezr": "针对来自以下来源的线程",
+      "hans": "对于来自以下来源的对话",
+      "chosen": "针对来自以下来源的线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "For threads you own",
+      "ezr": "对你自己的线程",
+      "hans": "对于你自己的对话",
+      "chosen": "对你自己的线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Free runs locally with your subscriptions and keys, includes 100 review credits a month",
+      "ezr": "免费套餐在你的本机使用订阅和密钥运行，每月包含 100 次评审额度",
+      "hans": "免费版使用你自己的订阅与密钥在本机运行，每月含 100 评审点数",
+      "chosen": "免费套餐在你的本机使用订阅和密钥运行，每月包含 100 个评审点数",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Free version isn't available in your region",
+      "ezr": "免费版在你所在的地区不可用",
+      "hans": "您所在的地区不提供免费版本",
+      "chosen": "免费版在你所在的地区不可用",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "From Captains",
+      "ezr": "来自 Captain",
+      "hans": "来自船长",
+      "chosen": "来自队长",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "General",
+      "ezr": "通用",
+      "hans": "常规",
+      "chosen": "通用",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Generate pull request guides",
+      "ezr": "生成拉取请求指南",
+      "hans": "生成拉取请求导读",
+      "chosen": "生成拉取请求指南",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Getting started in your first weeks",
+      "ezr": "最初几周的上手指引",
+      "hans": "在第一周就开始使用",
+      "chosen": "最初几周的上手指引",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Give new or reworked UI a deliberate visual direction, with typography and layout that don't read as template defaults",
+      "ezr": "为新做或重构的界面确定明确的视觉方向，字体与排版不要显得像模板默认样式",
+      "hans": "给新做或重做的界面一个明确的视觉方向，字体与版式不再像模板默认样式",
+      "chosen": "为新做或重构的界面确定明确的视觉方向，字体与排版不要显得像模板默认样式",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Go to pull requests",
+      "ezr": "前往拉取请求",
+      "hans": "转到拉取请求",
+      "chosen": "前往拉取请求",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Go to threads",
+      "ezr": "前往线程",
+      "hans": "转到话题",
+      "chosen": "前往线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Group by",
+      "ezr": "分组方式",
+      "hans": "分组依据",
+      "chosen": "分组方式",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Group events",
+      "ezr": "分组事件",
+      "hans": "团体活动",
+      "chosen": "分组事件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Handed off to cloud",
+      "ezr": "已移交到云端",
+      "hans": "移交给云",
+      "chosen": "已移交到云端",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "History",
+      "ezr": "历史",
+      "hans": "历史记录",
+      "chosen": "历史",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How a device thread's workspace moves between this device and the cloud",
+      "ezr": "设备上的线程工作区如何在本机与云端之间迁移",
+      "hans": "设备上的对话工作区如何在本机与云端之间迁移",
+      "chosen": "设备上的线程工作区如何在本机与云端之间迁移",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How Capy commits and handles pull requests",
+      "ezr": "Capy 如何提交代码和处理拉取请求",
+      "hans": "Capy 如何提交与处理拉取请求",
+      "chosen": "Capy 如何提交代码和处理拉取请求",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How Capy names, runs, and archives threads",
+      "ezr": "Capy 如何命名、运行和归档线程",
+      "hans": "Capy 如何命名、运行与归档对话",
+      "chosen": "Capy 如何命名、运行和归档线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How Capy reaches you when a thread comes back",
+      "ezr": "线程回来时 Capy 如何通知你",
+      "hans": "对话有结果时 Capy 如何通知你",
+      "chosen": "线程回来时 Capy 如何通知你",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How code changes render in threads",
+      "ezr": "线程中代码改动如何显示",
+      "hans": "对话中代码改动的呈现方式",
+      "chosen": "线程中代码改动如何显示",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How far threads you start can fan out; Org default inherits the organization setting",
+      "ezr": "你发起的线程最多能展开几层；选「组织默认」则继承组织设置",
+      "hans": "你发起的对话可以展开的规模；「组织默认」沿用组织设置",
+      "chosen": "你发起的线程最多能展开几层；选「组织默认」则继承组织设置",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How loud the completion sound plays on this device",
+      "ezr": "这台设备上提示音的音量",
+      "hans": "本机完成提示音的音量",
+      "chosen": "这台设备上提示音的音量",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How many levels of subagents may nest under a thread; 1 means subagents cannot spawn their own",
+      "ezr": "一个线程下子代理最多嵌套几层；1 表示子代理不能再创建子代理",
+      "hans": "对话下可嵌套的子智能体层数；1 表示子智能体不能再派生子智能体",
+      "chosen": "一个线程下子代理最多嵌套几层；1 表示子代理不能再创建子代理",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How many subagents may run at once across a thread's whole tree",
+      "ezr": "一个线程整棵子代理树中同时运行的上限",
+      "hans": "一个对话的整棵子树中同时可运行的子智能体数量",
+      "chosen": "一个线程整棵子代理树中同时运行的上限",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How markdown files open in pull requests and thread diffs",
+      "ezr": "拉取请求和线程差异中的 Markdown 文件如何打开",
+      "hans": "Markdown 文件在拉取请求与对话差异中的打开方式",
+      "chosen": "拉取请求和线程差异中的 Markdown 文件如何打开",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How thorough Capy is, what it skips, and what it follows",
+      "ezr": "Capy 评审的细致程度、跳过什么、遵循哪些规则",
+      "hans": "Capy 评审的细致程度、会跳过与遵循的内容",
+      "chosen": "Capy 评审的细致程度、跳过什么、遵循哪些规则",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How threads use these",
+      "ezr": "线程如何使用这些连接",
+      "hans": "对话如何使用这些连接",
+      "chosen": "线程如何使用这些连接",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "How you confirm it's you when you sign in",
+      "ezr": "登录时如何确认你的身份",
+      "hans": "登录时如何确认是你本人",
+      "chosen": "登录时如何确认你的身份",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Human feedback",
+      "ezr": "人类反馈",
+      "hans": "人工反馈",
+      "chosen": "人类反馈",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Hybrid shows Captains above threads, Split shows one at a time",
+      "ezr": "混合模式把 Captain 显示在线程上方，分栏模式一次只显示一个",
+      "hans": "混合模式把船长排在对话之上，分栏模式每次只显示一个",
+      "chosen": "混合模式把队长显示在线程上方，分栏模式一次只显示一个",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "IAM roles with web identity, no keys stored",
+      "ezr": "使用 Web 身份的 IAM 角色，不存储密钥",
+      "hans": "具有 Web 身份的 IAM 角色，不存储密钥",
+      "chosen": "使用 Web 身份的 IAM 角色，不存储密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Identity & access",
+      "ezr": "身份与访问",
+      "hans": "身份与权限",
+      "chosen": "身份与权限",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Image preview focused",
+      "ezr": "图片预览聚焦时",
+      "hans": "图片预览获得焦点时",
+      "chosen": "图片预览聚焦时",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Importing sessions",
+      "ezr": "正在导入会话",
+      "hans": "导入会话",
+      "chosen": "正在导入会话",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Improve Codebase Architecture",
+      "ezr": "改进代码库架构",
+      "hans": "改善代码库架构",
+      "chosen": "改进代码库架构",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Inactive",
+      "ezr": "不活跃",
+      "hans": "未激活",
+      "chosen": "不活跃",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Inspect projects, deployments, and build failures",
+      "ezr": "查看项目、部署和构建失败",
+      "hans": "查看项目、部署与构建失败",
+      "chosen": "查看项目、部署和构建失败",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Inspect projects, schemas, and database queries",
+      "ezr": "查看项目、表结构和数据库查询",
+      "hans": "查看项目、表结构与数据库查询",
+      "chosen": "查看项目、表结构和数据库查询",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Install GitHub app",
+      "ezr": "安装 GitHub App",
+      "hans": "安装 GitHub 应用程序",
+      "chosen": "安装 GitHub App",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Install on another account",
+      "ezr": "安装到另一个账号",
+      "hans": "安装在另一个帐户上",
+      "chosen": "安装到另一个账号",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Install the Capy GitHub App",
+      "ezr": "安装 Capy GitHub App",
+      "hans": "安装 Capy GitHub 应用",
+      "chosen": "安装 Capy GitHub App",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Install the Capy GitHub App to pick repositories",
+      "ezr": "安装 Capy GitHub App 以选择仓库",
+      "hans": "安装 Capy GitHub 应用后即可选择代码仓库",
+      "chosen": "安装 Capy GitHub App 以选择代码仓库",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Interrupt",
+      "ezr": "打断",
+      "hans": "中断",
+      "chosen": "中断",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Investigate errors, traces, and affected releases",
+      "ezr": "排查错误、调用链和受影响的版本",
+      "hans": "排查错误、调用链与受影响的版本",
+      "chosen": "排查错误、调用链和受影响的版本",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Invite members",
+      "ezr": "邀请成员",
+      "hans": "邀请会员",
+      "chosen": "邀请成员",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Invoices may take up to 24 hours to appear",
+      "ezr": "发票最多可能需要 24 小时才会显示",
+      "hans": "发票最多需要 24 小时才会显示",
+      "chosen": "发票最多可能需要 24 小时才会显示",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "iOS and Android cloud devices for the agent",
+      "ezr": "供代理使用的 iOS 与 Android 云设备",
+      "hans": "供智能体使用的 iOS 与 Android 云端设备",
+      "chosen": "供智能体使用的 iOS 与 Android 云设备",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Issue comment created",
+      "ezr": "问题评论已创建",
+      "hans": "已创建问题评论",
+      "chosen": "议题评论已创建",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Issue not found",
+      "ezr": "找不到该问题",
+      "hans": "未发现问题",
+      "chosen": "找不到该议题",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Issue or new issue focused, not typing or selecting text",
+      "ezr": "问题或新建问题聚焦，且未在输入或选择文本",
+      "hans": "议题或新建议题获得焦点，且未输入或选中文字时",
+      "chosen": "议题或新建议题获得焦点，且未输入或选中文字时",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Issue prefix",
+      "ezr": "问题编号前缀",
+      "hans": "议题前缀",
+      "chosen": "议题前缀",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Issue states",
+      "ezr": "问题状态",
+      "hans": "议题状态",
+      "chosen": "议题状态",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Issuer",
+      "ezr": "签发方",
+      "hans": "签发者",
+      "chosen": "签发方",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Issuer URL",
+      "ezr": "签发方地址",
+      "hans": "签发者 URL",
+      "chosen": "签发方 URL",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Issues",
+      "ezr": "问题",
+      "hans": "议题",
+      "chosen": "议题",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Issues detected",
+      "ezr": "检测到问题",
+      "hans": "发现的问题",
+      "chosen": "检测到问题",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Joined the crew of",
+      "ezr": "已加入团队：",
+      "hans": "加入了剧组",
+      "chosen": "已加入团队：",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Keybinding",
+      "ezr": "按键",
+      "hans": "按键绑定",
+      "chosen": "按键绑定",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Kickback unlock",
+      "ezr": "返利解锁进度",
+      "hans": "返点解锁",
+      "chosen": "返利解锁进度",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Label changed",
+      "ezr": "标签已变更",
+      "hans": "标签已更改",
+      "chosen": "标签已变更",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Last activity",
+      "ezr": "最后活动",
+      "hans": "最近活动",
+      "chosen": "最近活动",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Last seen",
+      "ezr": "最后在线",
+      "hans": "最近在线",
+      "chosen": "最后在线",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Last used",
+      "ezr": "最后使用",
+      "hans": "最近使用",
+      "chosen": "最近使用",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Launches and what's new in Capy",
+      "ezr": "新功能发布与 Capy 更新",
+      "hans": "Capy 的发布和新功能",
+      "chosen": "新功能发布与 Capy 更新",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Leave a comment",
+      "ezr": "留下评论",
+      "hans": "发表评论",
+      "chosen": "发表评论",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Let Capy move threads between this device and the cloud",
+      "ezr": "允许 Capy 在线程在本机与云端之间迁移",
+      "hans": "允许 Capy 在本机与云端之间迁移对话",
+      "chosen": "允许 Capy 在本机与云端之间迁移线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Light and dark",
+      "ezr": "浅色与深色",
+      "hans": "光明与黑暗",
+      "chosen": "浅色与深色",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Link thread",
+      "ezr": "关联线程",
+      "hans": "链接对话",
+      "chosen": "关联线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "List focused, not typing",
+      "ezr": "列表聚焦，且未在输入",
+      "hans": "列表获得焦点且未输入文字时",
+      "chosen": "列表聚焦，且未在输入",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "List pages like Issues and Pull requests above Captains and threads",
+      "ezr": "把 Issues、拉取请求等页面列在 Captain 和线程上方",
+      "hans": "把议题、拉取请求等页面排在船长和对话之上",
+      "chosen": "将议题、拉取请求等页面排在队长和线程上方",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Live view failed",
+      "ezr": "实时视图失败",
+      "hans": "实时取景失败",
+      "chosen": "实时视图失败",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading API keys",
+      "ezr": "正在加载 API 密钥",
+      "hans": "加载 API 密钥",
+      "chosen": "正在加载 API 密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading automations",
+      "ezr": "正在加载自动化",
+      "hans": "装载自动化",
+      "chosen": "正在加载自动化",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading drives",
+      "ezr": "正在加载 Drive",
+      "hans": "正在加载云盘",
+      "chosen": "正在加载云盘",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Loading Explore",
+      "ezr": "正在加载 Explore",
+      "hans": "加载探索",
+      "chosen": "正在加载 Explore",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading GitHub",
+      "ezr": "正在加载 GitHub",
+      "hans": "加载 GitHub",
+      "chosen": "正在加载 GitHub",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading instructions",
+      "ezr": "正在加载指令",
+      "hans": "装载说明",
+      "chosen": "正在加载指令",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading issues",
+      "ezr": "正在加载问题",
+      "hans": "正在加载议题",
+      "chosen": "正在加载议题",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Loading labels",
+      "ezr": "正在加载标签",
+      "hans": "装载标签",
+      "chosen": "正在加载标签",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading limits",
+      "ezr": "正在加载限额",
+      "hans": "装载限制",
+      "chosen": "正在加载限额",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading Linear issues",
+      "ezr": "正在加载 Linear 问题",
+      "hans": "加载线性问题",
+      "chosen": "正在加载 Linear 议题",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading model",
+      "ezr": "正在加载模型",
+      "hans": "装载模型",
+      "chosen": "正在加载模型",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading more",
+      "ezr": "正在加载更多",
+      "hans": "加载更多",
+      "chosen": "正在加载更多",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading projects",
+      "ezr": "正在加载项目",
+      "hans": "加载项目",
+      "chosen": "正在加载项目",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading repositories",
+      "ezr": "正在加载仓库",
+      "hans": "正在加载代码仓库",
+      "chosen": "正在加载代码仓库",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading service users",
+      "ezr": "正在加载服务用户",
+      "hans": "加载服务用户",
+      "chosen": "正在加载服务用户",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading setup",
+      "ezr": "正在加载 Setup",
+      "hans": "加载设置",
+      "chosen": "正在加载 Setup",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Loading shared files",
+      "ezr": "正在加载共享文件",
+      "hans": "加载共享文件",
+      "chosen": "正在加载共享文件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Machine filter",
+      "ezr": "按机器筛选",
+      "hans": "机器筛选",
+      "chosen": "按机器筛选",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Machine is asleep",
+      "ezr": "机器处于休眠",
+      "hans": "机器处于睡眠状态",
+      "chosen": "机器处于休眠",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Machine reconnected",
+      "ezr": "机器已重新连接",
+      "hans": "机器重新连接",
+      "chosen": "机器已重新连接",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Machines and phones",
+      "ezr": "机器与云手机",
+      "hans": "机器与手机",
+      "chosen": "机器与手机",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Machines sign in to your cloud with short-lived OIDC tokens, no keys stored",
+      "ezr": "机器使用短期 OIDC 令牌登录你的云服务，不存储密钥",
+      "hans": "机器使用短期 OIDC 令牌登录你的云，不保存密钥",
+      "chosen": "机器使用短期 OIDC 令牌登录你的云服务，不存储密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Made by",
+      "ezr": "制作者",
+      "hans": "制造者：",
+      "chosen": "制作者",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Manage GitHub access",
+      "ezr": "管理 GitHub 访问权限",
+      "hans": "管理 GitHub 访问",
+      "chosen": "管理 GitHub 访问权限",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Manage projects, setup, snapshots, and environment variables, or create new projects from repositories",
+      "ezr": "管理项目、Setup、快照和环境变量，或从仓库创建新项目",
+      "hans": "管理项目、初始化、快照与环境变量，或从代码仓库新建项目",
+      "chosen": "管理项目、初始化、快照和环境变量，或从代码仓库创建新项目",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Manage Workers, zones, and edge configuration",
+      "ezr": "管理 Workers、域名区域和边缘配置",
+      "hans": "管理 Workers、域名区域与边缘配置",
+      "chosen": "管理 Workers、域名区域和边缘配置",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Managed by Capy",
+      "ezr": "由 Capy 管理",
+      "hans": "由卡皮管理",
+      "chosen": "由 Capy 管理",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Mark all as read",
+      "ezr": "全部标记为已读",
+      "hans": "全部标为已读",
+      "chosen": "全部标记为已读",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Mark as unread",
+      "ezr": "标记为未读",
+      "hans": "标为未读",
+      "chosen": "标记为未读",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Marketing",
+      "ezr": "营销邮件",
+      "hans": "市场",
+      "chosen": "营销邮件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Marketing, account, and billing email",
+      "ezr": "营销、账号和账单邮件",
+      "hans": "营销、账号与账单邮件",
+      "chosen": "营销、账号和账单邮件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Media comments queued, not typing",
+      "ezr": "有待发送的媒体评论，且未在输入",
+      "hans": "已排队媒体评论且未输入文字时",
+      "chosen": "有待发送的媒体评论，且未在输入",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Member filter",
+      "ezr": "按成员筛选",
+      "hans": "成员筛选",
+      "chosen": "按成员筛选",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Members can choose what happens when a subscription or key runs out",
+      "ezr": "成员可以自行决定订阅或密钥用尽后的行为",
+      "hans": "成员可以选择订阅或密钥用尽时的行为",
+      "chosen": "成员可以自行决定订阅或密钥用尽后的行为",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Members can connect their own subscriptions and keys",
+      "ezr": "成员可以连接自己的订阅和密钥",
+      "hans": "成员可以连接自己的订阅与密钥",
+      "chosen": "成员可以连接自己的订阅和密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Members on your domains sign in through your company's identity provider",
+      "ezr": "这些域名的成员通过公司的身份提供方登录",
+      "hans": "域名内的成员通过公司身份提供方登录",
+      "chosen": "这些域名的成员通过公司的身份提供方登录",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Members sign in through the server's own login before Capy can use it",
+      "ezr": "成员需先通过该服务器自己的登录，Capy 才能使用",
+      "hans": "会员通过服务器自己的登录方式登录后，Capy才能使用",
+      "chosen": "成员需先通过该服务器自己的登录，Capy 才能使用",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Members' subscriptions serve threads under each plan's own retention terms",
+      "ezr": "成员的订阅按其各自的数据保留条款为线程提供服务",
+      "hans": "成员订阅按其各自套餐的保留条款服务对话",
+      "chosen": "成员的订阅按其各自的数据保留条款为线程提供服务",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Memory",
+      "ezr": "内存",
+      "hans": "记忆",
+      "chosen": "记忆",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Mentioned you",
+      "ezr": "提及了你",
+      "hans": "提到了你",
+      "chosen": "提及了你",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Merge-conflict max thread age",
+      "ezr": "合并冲突唤醒的最大线程天数",
+      "hans": "合并冲突的最大对话时长",
+      "chosen": "合并冲突唤醒的最大线程天数",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Merge-conflict max thread age in days",
+      "ezr": "合并冲突唤醒的最大线程天数",
+      "hans": "合并冲突的最大对话时长（天）",
+      "chosen": "合并冲突唤醒的最大线程天数",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Message text selected",
+      "ezr": "已选中消息文本",
+      "hans": "已选中消息文字时",
+      "chosen": "已选中消息文本",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Monthly referral kickback",
+      "ezr": "月度推荐返利",
+      "hans": "每月推荐返点",
+      "chosen": "月度推荐返利",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "More actions",
+      "ezr": "更多操作",
+      "hans": "更多行动",
+      "chosen": "更多操作",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Move to cloud",
+      "ezr": "迁移到云端",
+      "hans": "移到云端",
+      "chosen": "迁移到云端",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Moving threads",
+      "ezr": "线程迁移",
+      "hans": "对话迁移",
+      "chosen": "线程迁移",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "My default for new threads and Captains",
+      "ezr": "我新建线程和 Captain 的默认值",
+      "hans": "我新建对话与船长时的默认值",
+      "chosen": "我新建线程和队长的默认值",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "My threads",
+      "ezr": "我的线程",
+      "hans": "我的主题",
+      "chosen": "我的线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Needs attention",
+      "ezr": "需要关注",
+      "hans": "需要注意",
+      "chosen": "需要关注",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Needs you",
+      "ezr": "需要你处理",
+      "hans": "待你处理",
+      "chosen": "需要你处理",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Needs you actions",
+      "ezr": "「需要你处理」的操作",
+      "hans": "「待你处理」操作",
+      "chosen": "「需要你处理」的操作",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Nested subagent depth",
+      "ezr": "子代理嵌套深度",
+      "hans": "子智能体嵌套深度",
+      "chosen": "子代理嵌套深度",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Never connected",
+      "ezr": "从未连接",
+      "hans": "从未连接过",
+      "chosen": "从未连接",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "New Captain",
+      "ezr": "新建 Captain",
+      "hans": "新建船长",
+      "chosen": "新建队长",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "New issue",
+      "ezr": "新建问题",
+      "hans": "新建议题",
+      "chosen": "新建议题",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "New side thread",
+      "ezr": "新建侧边线程",
+      "hans": "新建侧边对话",
+      "chosen": "新建侧边线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "New sign-ins",
+      "ezr": "新的登录",
+      "hans": "新登录",
+      "chosen": "新的登录",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "New tab",
+      "ezr": "新标签页",
+      "hans": "新建标签页",
+      "chosen": "新建标签页",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "New terminal",
+      "ezr": "新建终端",
+      "hans": "新终端",
+      "chosen": "新建终端",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "New thread",
+      "ezr": "新建线程",
+      "hans": "新对话",
+      "chosen": "新建线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "New work starts as",
+      "ezr": "新建工作的默认可见范围",
+      "hans": "新内容的默认可见范围",
+      "chosen": "新建工作的默认可见范围",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "News, recaps, and tips",
+      "ezr": "资讯、回顾与技巧",
+      "hans": "新闻、回顾和提示",
+      "chosen": "资讯、回顾与技巧",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Next issue that needs you",
+      "ezr": "下一个需要你处理的问题",
+      "hans": "下一个需要你处理的议题",
+      "chosen": "下一个需要你处理的议题",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Next sidebar thread",
+      "ezr": "下一个侧边栏线程",
+      "hans": "下一个侧边栏对话",
+      "chosen": "下一个侧边栏线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Next thread tab",
+      "ezr": "下一个线程标签页",
+      "hans": "下一个对话标签页",
+      "chosen": "下一个线程标签页",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Next turn",
+      "ezr": "下一轮",
+      "hans": "下一回合",
+      "chosen": "下一轮",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Next unread Captain or thread",
+      "ezr": "下一个未读 Captain 或线程",
+      "hans": "下一个未读船长或对话",
+      "chosen": "下一个未读队长或线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No agent time in selected period",
+      "ezr": "所选周期内没有代理时长",
+      "hans": "所选时间段内没有智能体用时",
+      "chosen": "所选时间段内没有智能体用时",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "No API keys",
+      "ezr": "没有 API 密钥",
+      "hans": "暂无 API 密钥",
+      "chosen": "没有 API 密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No assignee",
+      "ezr": "无受理人",
+      "hans": "无负责人",
+      "chosen": "无负责人",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No automations match these filters",
+      "ezr": "没有符合这些筛选条件的自动化",
+      "hans": "没有自动化符合这些筛选条件",
+      "chosen": "没有符合这些筛选条件的自动化",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No connections",
+      "ezr": "没有连接",
+      "hans": "暂无连接",
+      "chosen": "没有连接",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No default",
+      "ezr": "无默认",
+      "hans": "无默认值",
+      "chosen": "无默认值",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No domains yet",
+      "ezr": "还没有域名",
+      "hans": "暂无域名",
+      "chosen": "还没有域名",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No folders",
+      "ezr": "没有文件夹",
+      "hans": "暂无文件夹",
+      "chosen": "没有文件夹",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No ignore paths",
+      "ezr": "没有忽略路径",
+      "hans": "无忽略路径",
+      "chosen": "没有忽略路径",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No instructions",
+      "ezr": "没有指令",
+      "hans": "无指令",
+      "chosen": "没有指令",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No invoices yet",
+      "ezr": "还没有发票",
+      "hans": "暂无发票",
+      "chosen": "还没有发票",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No issues yet",
+      "ezr": "还没有问题",
+      "hans": "暂无议题",
+      "chosen": "暂无议题",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "No labels yet",
+      "ezr": "还没有标签",
+      "hans": "暂无标签",
+      "chosen": "还没有标签",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No last period",
+      "ezr": "没有上一周期数据",
+      "hans": "无上一周期",
+      "chosen": "没有上一周期数据",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No passkeys",
+      "ezr": "没有通行密钥",
+      "hans": "暂无通行密钥",
+      "chosen": "没有通行密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No plugins or MCP servers",
+      "ezr": "没有插件或 MCP 服务器",
+      "hans": "暂无插件或 MCP 服务器",
+      "chosen": "没有插件或 MCP 服务器",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No project",
+      "ezr": "无项目",
+      "hans": "不使用项目",
+      "chosen": "无项目",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No projects yet",
+      "ezr": "还没有项目",
+      "hans": "暂无项目",
+      "chosen": "还没有项目",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No pull requests merged in selected period",
+      "ezr": "所选周期内没有合并的拉取请求",
+      "hans": "所选时间段内没有已合并的拉取请求",
+      "chosen": "所选周期内没有合并的拉取请求",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No pull requests yet",
+      "ezr": "还没有拉取请求",
+      "hans": "暂无拉取请求",
+      "chosen": "还没有拉取请求",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No repositories",
+      "ezr": "没有仓库",
+      "hans": "暂无代码仓库",
+      "chosen": "没有代码仓库",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No repositories yet",
+      "ezr": "还没有仓库",
+      "hans": "暂无代码仓库",
+      "chosen": "还没有代码仓库",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No results",
+      "ezr": "没有结果",
+      "hans": "无结果",
+      "chosen": "没有结果",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No results found",
+      "ezr": "没有找到结果",
+      "hans": "未找到结果",
+      "chosen": "没有找到结果",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No review bots",
+      "ezr": "没有评审机器人",
+      "hans": "暂无评审机器人",
+      "chosen": "没有评审机器人",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No rewards or applied credits yet",
+      "ezr": "还没有奖励或已使用的额度",
+      "hans": "暂无奖励或已应用的点数",
+      "chosen": "暂无奖励或已应用的点数",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "No rules",
+      "ezr": "没有规则",
+      "hans": "无规则",
+      "chosen": "没有规则",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No service users",
+      "ezr": "没有服务用户",
+      "hans": "暂无服务账号",
+      "chosen": "没有服务用户",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No sign-in",
+      "ezr": "无需登录",
+      "hans": "没有登录",
+      "chosen": "无需登录",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No skills",
+      "ezr": "没有技能",
+      "hans": "暂无技能",
+      "chosen": "没有技能",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "No wallpapers yet, save the current one or add one from Explore",
+      "ezr": "还没有壁纸，可以保存当前设置或从 Explore 添加",
+      "hans": "还没有壁纸，保存当前这张，或从探索中添加",
+      "chosen": "还没有壁纸，可以保存当前设置或从 Explore 添加",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Non-human identities for automation and integrations",
+      "ezr": "用于自动化和集成的非人类身份",
+      "hans": "用于自动化与集成的非人工身份",
+      "chosen": "用于自动化和集成的非人类身份",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Not available yet",
+      "ezr": "暂不可用",
+      "hans": "尚不可用",
+      "chosen": "暂不可用",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Not built",
+      "ezr": "未构建",
+      "hans": "未建成",
+      "chosen": "未构建",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Not linked",
+      "ezr": "未关联",
+      "hans": "未链接",
+      "chosen": "未关联",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Not now",
+      "ezr": "暂不",
+      "hans": "以后再说",
+      "chosen": "暂不",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Not read yet",
+      "ezr": "尚未读取",
+      "hans": "尚未阅读",
+      "chosen": "尚未读取",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Not ready",
+      "ezr": "未就绪",
+      "hans": "还没准备好",
+      "chosen": "未就绪",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Not typing",
+      "ezr": "未在输入",
+      "hans": "未输入文字时",
+      "chosen": "未在输入",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Nothing billed by Capy in selected period",
+      "ezr": "所选周期内 Capy 没有计费",
+      "hans": "所选周期内 Capy 未产生计费",
+      "chosen": "所选周期内 Capy 没有计费",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Nothing for you yet",
+      "ezr": "暂时没有需要你处理的内容",
+      "hans": "暂无需要你处理的事项",
+      "chosen": "暂时没有需要你处理的内容",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Notify me when a thread",
+      "ezr": "在以下情况通知我：",
+      "hans": "当对话出现以下情况时通知我",
+      "chosen": "在以下情况通知我：",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Off",
+      "ezr": "关",
+      "hans": "关闭",
+      "chosen": "关",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "On",
+      "ezr": "开",
+      "hans": "开启",
+      "chosen": "开",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Onboarding tips",
+      "ezr": "上手技巧",
+      "hans": "入职提示",
+      "chosen": "上手技巧",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Only specific people",
+      "ezr": "仅指定的人",
+      "hans": "只有特定的人",
+      "chosen": "仅指定的人",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Only these GitHub bots can leave feedback Capy acts on",
+      "ezr": "只有这些 GitHub 机器人留下的反馈会被 Capy 采纳",
+      "hans": "只有这些 GitHub 机器人留下的反馈 Capy 会处理",
+      "chosen": "只有这些 GitHub 机器人留下的反馈会被 Capy 采纳",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Only you",
+      "ezr": "仅你自己",
+      "hans": "仅自己",
+      "chosen": "仅你自己",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Only your threads",
+      "ezr": "仅你的线程",
+      "hans": "仅你的对话",
+      "chosen": "仅你的线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open Appearance",
+      "ezr": "打开外观设置",
+      "hans": "开放式外观",
+      "chosen": "打开外观设置",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open desktop",
+      "ezr": "打开桌面版",
+      "hans": "打开桌面",
+      "chosen": "打开桌面版",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open desktop app",
+      "ezr": "打开桌面版",
+      "hans": "打开桌面应用程序",
+      "chosen": "打开桌面版",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open diffs",
+      "ezr": "打开差异",
+      "hans": "查看差异",
+      "chosen": "打开差异",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open external links in",
+      "ezr": "外部链接打开位置",
+      "hans": "外部链接打开于",
+      "chosen": "外部链接打开位置",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open files in",
+      "ezr": "文件打开位置",
+      "hans": "文件打开于",
+      "chosen": "文件打开位置",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open in Desktop",
+      "ezr": "在桌面版中打开",
+      "hans": "在桌面上打开",
+      "chosen": "在桌面版中打开",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open in Drive",
+      "ezr": "在 Drive 中打开",
+      "hans": "在云端硬盘中打开",
+      "chosen": "在云盘中打开",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open issue",
+      "ezr": "打开问题",
+      "hans": "开放问题",
+      "chosen": "打开议题",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open one to edit it",
+      "ezr": "打开即可编辑",
+      "hans": "打开任意一项即可编辑",
+      "chosen": "打开即可编辑",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open PR links in",
+      "ezr": "拉取请求链接打开位置",
+      "hans": "拉取请求链接打开于",
+      "chosen": "拉取请求链接打开位置",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open preview links in",
+      "ezr": "预览链接打开位置",
+      "hans": "预览链接打开于",
+      "chosen": "预览链接打开位置",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open pull request",
+      "ezr": "打开拉取请求",
+      "hans": "创建拉取请求",
+      "chosen": "打开拉取请求",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open pull requests as",
+      "ezr": "拉取请求的发起身份",
+      "hans": "拉取请求的创建方式",
+      "chosen": "拉取请求的发起身份",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open thread",
+      "ezr": "打开线程",
+      "hans": "打开对话",
+      "chosen": "打开线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Open to your email domain",
+      "ezr": "对你的邮箱域名开放",
+      "hans": "打开您的电子邮件域",
+      "chosen": "对你的邮箱域名开放",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Organization instructions",
+      "ezr": "组织指令",
+      "hans": "组织说明",
+      "chosen": "组织指令",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Outside dialogs and menus, not typing",
+      "ezr": "不在对话框或菜单中，且未在输入",
+      "hans": "不在对话框和菜单中，且未输入文字时",
+      "chosen": "不在对话框或菜单中，且未在输入",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Paid from your Capy credits",
+      "ezr": "由 Capy 额度支付",
+      "hans": "由 Capy 点数支付",
+      "chosen": "由 Capy 点数支付",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Palette",
+      "ezr": "调色板",
+      "hans": "配色",
+      "chosen": "调色板",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Pane open, outside other fields and guests",
+      "ezr": "面板打开，且不在其他输入框内",
+      "hans": "面板已打开，且不在其他输入框或访客视图时",
+      "chosen": "面板打开，且不在其他输入框内",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Paused, starts no new sandboxes",
+      "ezr": "已暂停，不再启动新沙箱",
+      "hans": "已暂停，不启动新的沙箱",
+      "chosen": "已暂停，不再启动新沙箱",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Payment",
+      "ezr": "付款",
+      "hans": "支付",
+      "chosen": "付款",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Payment method",
+      "ezr": "付款方式",
+      "hans": "支付方式",
+      "chosen": "付款方式",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "People with a verified email on these domains can join",
+      "ezr": "拥有这些域名的已验证邮箱的人可以加入",
+      "hans": "在这些域名下拥有已验证邮箱的人可加入",
+      "chosen": "拥有这些域名的已验证邮箱的人可以加入",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Personal overrides for threads you start; Org default inherits the organization setting",
+      "ezr": "仅对你发起的线程生效；选「组织默认」则继承组织设置",
+      "hans": "对你发起的对话的个人覆盖；「组织默认」沿用组织设置",
+      "chosen": "仅对你发起的线程生效；选「组织默认」则继承组织设置",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Pick another model",
+      "ezr": "选择其他模型",
+      "hans": "选择另一个型号",
+      "chosen": "选择其他模型",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Pin tab",
+      "ezr": "固定标签页",
+      "hans": "固定此标签页",
+      "chosen": "固定标签页",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Pinned threads and threads with an open pull request are kept",
+      "ezr": "置顶线程以及有未关闭拉取请求的线程会保留",
+      "hans": "置顶对话和有未关闭拉取请求的对话会保留",
+      "chosen": "置顶线程以及有未关闭拉取请求的线程会保留",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Plan, balance, and invoices for this organization",
+      "ezr": "这个组织的套餐、余额与发票",
+      "hans": "本组织的套餐、余额与发票",
+      "chosen": "这个组织的套餐、余额与发票",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Plays when a thread finishes or needs you",
+      "ezr": "线程完成或需要你处理时播放",
+      "hans": "对话完成或需要你处理时播放",
+      "chosen": "线程完成或需要你处理时播放",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Plugins, skills, and templates, listed by Capy",
+      "ezr": "Capy 精选的插件、技能与模板",
+      "hans": "由 Capy 收录的插件、技能与模板",
+      "chosen": "Capy 精选的插件、技能与模板",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Post confirmations",
+      "ezr": "发布确认消息",
+      "hans": "发布确认信息",
+      "chosen": "发布确认消息",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Preselected for everyone who has not picked their own default",
+      "ezr": "对尚未自选默认值的所有人预设",
+      "hans": "对尚未自选默认值的所有成员预选",
+      "chosen": "对尚未自选默认值的所有人预设",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Preselected when you start a thread or Captain",
+      "ezr": "创建线程或 Captain 时默认选中",
+      "hans": "你新建对话或船长时预选",
+      "chosen": "创建线程或队长时默认选中",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Press Space to pick up. Use the arrow keys to move, Space to drop, Escape to cancel.",
+      "ezr": "按空格拾起，用方向键移动，再按空格放下，Esc 取消",
+      "hans": "按空格拿起，方向键移动，空格放下，Esc 取消。",
+      "chosen": "按空格拾起，用方向键移动，再按空格放下，Esc 取消",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Preview completion sound",
+      "ezr": "试听提示音",
+      "hans": "试听完成提示音",
+      "chosen": "试听完成提示音",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Previous sidebar thread",
+      "ezr": "上一个侧边栏线程",
+      "hans": "上一个侧边栏对话",
+      "chosen": "上一个侧边栏线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Previous thread tab",
+      "ezr": "上一个线程标签页",
+      "hans": "上一个对话标签页",
+      "chosen": "上一个线程标签页",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Previous turn",
+      "ezr": "上一轮",
+      "hans": "上一回合",
+      "chosen": "上一轮",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Private threads only",
+      "ezr": "仅私有线程",
+      "hans": "仅私有对话",
+      "chosen": "仅私有线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Private work",
+      "ezr": "私有工作",
+      "hans": "私有内容",
+      "chosen": "私有工作",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Product & account",
+      "ezr": "产品与账号",
+      "hans": "产品及账户",
+      "chosen": "产品与账号",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Product news",
+      "ezr": "产品动态",
+      "hans": "产品新闻",
+      "chosen": "产品动态",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Project access",
+      "ezr": "项目访问权限",
+      "hans": "项目接入",
+      "chosen": "项目访问权限",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Project filter",
+      "ezr": "按项目筛选",
+      "hans": "项目筛选",
+      "chosen": "按项目筛选",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Projects & setup",
+      "ezr": "项目与 Setup",
+      "hans": "项目与初始化",
+      "chosen": "项目与初始化",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "PRs contributed to",
+      "ezr": "参与的 PR",
+      "hans": "参与贡献的 PR",
+      "chosen": "参与的 PR",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "PRs merged",
+      "ezr": "已合并的 PR",
+      "hans": "已合并 PR",
+      "chosen": "已合并的 PR",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Pull request page open",
+      "ezr": "拉取请求页面打开时",
+      "hans": "拉取请求页面已打开",
+      "chosen": "拉取请求页面打开时",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Pull request, Pulls row, or thread shown, not typing",
+      "ezr": "显示拉取请求、Pulls 列表行或线程，且未在输入",
+      "hans": "显示拉取请求、拉取列表行或对话，且未输入文字时",
+      "chosen": "显示拉取请求、Pulls 列表行或线程，且未在输入",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Pull requests and issues",
+      "ezr": "拉取请求与问题",
+      "hans": "拉取请求与议题",
+      "chosen": "拉取请求与议题",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Pull requests that match a rule are not reviewed",
+      "ezr": "匹配规则的拉取请求不会被评审",
+      "hans": "命中规则的拉取请求不会被评审",
+      "chosen": "匹配规则的拉取请求不会被评审",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Purchased credits never expire",
+      "ezr": "购买的额度永不过期",
+      "hans": "购买的点数不会过期",
+      "chosen": "购买的点数不会过期",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Ran on your own plans and keys, not billed",
+      "ezr": "使用你自己的套餐和密钥，不计费",
+      "hans": "使用你自己的套餐与密钥运行，不计费",
+      "chosen": "使用你自己的套餐和密钥，不计费",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Reach private services from machines on your tailnet",
+      "ezr": "从 tailnet 上的机器访问私有服务",
+      "hans": "从你 tailnet 中的机器访问私有服务",
+      "chosen": "从 tailnet 上的机器访问私有服务",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Read and notifications",
+      "ezr": "已读与通知",
+      "hans": "阅读和通知",
+      "chosen": "已读与通知",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Read-only Vercel Remote Cache for turbo",
+      "ezr": "为 turbo 提供只读的 Vercel 远程缓存",
+      "hans": "供 turbo 使用的只读 Vercel 远程缓存",
+      "chosen": "为 turbo 提供只读的 Vercel 远程缓存",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Ready for review",
+      "ezr": "可以评审",
+      "hans": "等待评审",
+      "chosen": "可评审",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Ready to merge",
+      "ezr": "可以合并",
+      "hans": "准备合并",
+      "chosen": "可以合并",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Recommended for you",
+      "ezr": "为你推荐",
+      "hans": "为您推荐",
+      "chosen": "为你推荐",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Recovery codes",
+      "ezr": "恢复代码",
+      "hans": "恢复码",
+      "chosen": "恢复代码",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Recovery codes copied",
+      "ezr": "恢复代码已复制",
+      "hans": "已复制恢复代码",
+      "chosen": "恢复代码已复制",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Red/green",
+      "ezr": "红／绿",
+      "hans": "红/绿",
+      "chosen": "红／绿",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Referral kickback qualification",
+      "ezr": "推荐返利条件",
+      "hans": "推荐返点资格",
+      "chosen": "推荐返利条件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Referrals",
+      "ezr": "推荐",
+      "hans": "推荐奖励",
+      "chosen": "推荐奖励",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Regenerate the title when",
+      "ezr": "重新生成标题的时机",
+      "hans": "在以下情况重新生成标题",
+      "chosen": "重新生成标题的时机",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Reload",
+      "ezr": "重新加载",
+      "hans": "重新载入",
+      "chosen": "重新加载",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Reload Capy",
+      "ezr": "重新加载 Capy",
+      "hans": "重新加载卡比",
+      "chosen": "重新加载 Capy",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Removal not confirmed",
+      "ezr": "移除未确认",
+      "hans": "未确认删除",
+      "chosen": "移除未确认",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Remove link",
+      "ezr": "移除关联",
+      "hans": "删除链接",
+      "chosen": "移除关联",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Rename thread",
+      "ezr": "重命名线程",
+      "hans": "重命名对话",
+      "chosen": "重命名线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Repositories",
+      "ezr": "仓库",
+      "hans": "代码仓库",
+      "chosen": "代码仓库",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Repositories in your organization's projects show up here",
+      "ezr": "组织项目中的仓库会显示在这里",
+      "hans": "组织项目中的代码仓库会出现在这里",
+      "chosen": "组织项目中的代码仓库会显示在这里",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Repositories, pull requests, and your account",
+      "ezr": "仓库、拉取请求与你的账号",
+      "hans": "代码仓库、拉取请求与你的账号",
+      "chosen": "代码仓库、拉取请求与你的账号",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Repository",
+      "ezr": "仓库",
+      "hans": "代码仓库",
+      "chosen": "代码仓库",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Repository settings",
+      "ezr": "仓库设置",
+      "hans": "代码仓库设置",
+      "chosen": "代码仓库设置",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Request form waiting",
+      "ezr": "等待填写请求表单",
+      "hans": "请求表单等待中",
+      "chosen": "等待填写请求表单",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Required value",
+      "ezr": "必填项",
+      "hans": "所需值",
+      "chosen": "必填项",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Resend code",
+      "ezr": "重新发送验证码",
+      "hans": "重新发送代码",
+      "chosen": "重新发送验证码",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Reset to default",
+      "ezr": "恢复默认",
+      "hans": "重置为默认",
+      "chosen": "恢复默认",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Reset zoom",
+      "ezr": "重置缩放",
+      "hans": "重置变焦",
+      "chosen": "重置缩放",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Retry loading",
+      "ezr": "重新加载",
+      "hans": "重试加载",
+      "chosen": "重新加载",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Review",
+      "ezr": "评审",
+      "hans": "代码评审",
+      "chosen": "评审",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Review actions",
+      "ezr": "评审操作",
+      "hans": "审查行动",
+      "chosen": "评审操作",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Review comment created",
+      "ezr": "评审评论已创建",
+      "hans": "评论已创建",
+      "chosen": "评审评论已创建",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Review pull requests in chapters with summaries linked to the changed files",
+      "ezr": "按章节评审拉取请求，摘要会关联到改动的文件",
+      "hans": "按章节评审拉取请求，摘要直接链接到改动的文件",
+      "chosen": "按章节评审拉取请求，摘要会关联到改动的文件",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Review submitted",
+      "ezr": "评审已提交",
+      "hans": "已提交审核",
+      "chosen": "评审已提交",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Review thread changed",
+      "ezr": "评审讨论已变更",
+      "hans": "评论主题已更改",
+      "chosen": "评审讨论已变更",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Review tier mode",
+      "ezr": "评审等级模式",
+      "hans": "评审档位模式",
+      "chosen": "评审等级模式",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Review tiers",
+      "ezr": "评审等级",
+      "hans": "评审档位",
+      "chosen": "评审等级",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Reviewing the latest changes",
+      "ezr": "正在评审最新改动",
+      "hans": "正在查看最新改动",
+      "chosen": "正在评审最新改动",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Reviews and comments from listed bots",
+      "ezr": "来自列表内机器人的评审与评论",
+      "hans": "来自所列机器人的评审与评论",
+      "chosen": "来自列表内机器人的评审与评审",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Ring this device the way a finished thread would",
+      "ezr": "按线程完成时的方式在这台设备上响一次",
+      "hans": "按对话完成时的效果在本机响一次",
+      "chosen": "按线程完成时的方式在这台设备上响一次",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Rotate key",
+      "ezr": "轮换密钥",
+      "hans": "旋转钥匙",
+      "chosen": "轮换密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Run GPU and Windows VMs on your Modal workspace",
+      "ezr": "在你的 Modal 工作区运行 GPU 与 Windows 虚拟机",
+      "hans": "在您的 Modal 工作区上运行 GPU 和 Windows VM",
+      "chosen": "在你的 Modal 工作区运行 GPU 与 Windows 虚拟机",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Run limit",
+      "ezr": "运行上限",
+      "hans": "运行限制",
+      "chosen": "运行上限",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Runs a crew of threads for you",
+      "ezr": "为你带领一组线程",
+      "hans": "为你管理一组对话",
+      "chosen": "为你管理一组线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Runs at",
+      "ezr": "运行时间",
+      "hans": "运行于",
+      "chosen": "运行时间",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Save a custom theme in Appearance to publish it",
+      "ezr": "在外观设置中保存自定义主题后即可发布",
+      "hans": "在“外观”中保存自定义主题以进行发布",
+      "chosen": "在外观设置中保存自定义主题后即可发布",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Save your recovery codes",
+      "ezr": "保存你的恢复代码",
+      "hans": "保存恢复码",
+      "chosen": "保存你的恢复代码",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Scheduled",
+      "ezr": "已排期",
+      "hans": "定时",
+      "chosen": "已排期",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Scroll to end",
+      "ezr": "滚动到底部",
+      "hans": "滚动至末尾",
+      "chosen": "滚动到底部",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Search by name or email",
+      "ezr": "按姓名或邮箱搜索",
+      "hans": "按姓名或电子邮件搜索",
+      "chosen": "按姓名或邮箱搜索",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Search by person or subject",
+      "ezr": "按人员或对象搜索",
+      "hans": "按人物或主题搜索",
+      "chosen": "按人员或对象搜索",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Search members",
+      "ezr": "搜索成员",
+      "hans": "搜索会员",
+      "chosen": "搜索成员",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Search models",
+      "ezr": "搜索模型",
+      "hans": "搜索型号",
+      "chosen": "搜索模型",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Search repositories",
+      "ezr": "搜索仓库",
+      "hans": "搜索代码仓库",
+      "chosen": "搜索代码仓库",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Search shortcuts",
+      "ezr": "搜索快捷键",
+      "hans": "搜索快捷方式",
+      "chosen": "搜索快捷键",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Search skills",
+      "ezr": "搜索技能",
+      "hans": "搜索技巧",
+      "chosen": "搜索技能",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Search threads",
+      "ezr": "搜索线程",
+      "hans": "搜索对话",
+      "chosen": "搜索线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Search turns",
+      "ezr": "搜索回合",
+      "hans": "搜索轮次",
+      "chosen": "搜索回合",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Select a file",
+      "ezr": "选择文件",
+      "hans": "选择一个文件",
+      "chosen": "选择文件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Select all",
+      "ezr": "全选",
+      "hans": "选择全部",
+      "chosen": "全选",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Select item in list",
+      "ezr": "选中列表项",
+      "hans": "选中列表中的项",
+      "chosen": "选中列表项",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Send code",
+      "ezr": "发送验证码",
+      "hans": "发送代码",
+      "chosen": "发送验证码",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Sends IDs, dates, repos, and folders to suggest projects, but no titles or messages",
+      "ezr": "只上传 ID、日期、仓库和文件夹用于推荐项目，不上传标题或消息内容",
+      "hans": "发送 ID、日期、仓库与文件夹用于推荐项目，不发送标题和消息内容",
+      "chosen": "只上传 ID、日期、仓库和文件夹用于推荐项目，不上传标题或消息内容",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Serves models nothing else serves, from your organization's balance",
+      "ezr": "用组织余额提供其他连接不支持的模型",
+      "hans": "提供其他连接都不提供的模型，从组织余额扣费",
+      "chosen": "用组织余额提供其他连接不支持的模型",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Service users",
+      "ezr": "服务用户",
+      "hans": "服务账号",
+      "chosen": "服务用户",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Service users and keys for programmatic access",
+      "ezr": "用于程序化访问的服务用户与密钥",
+      "hans": "用于程序化访问的服务账号与密钥",
+      "chosen": "用于程序化访问的服务用户与密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Sessions in ~/.claude",
+      "ezr": "会话位于 ~/.claude",
+      "hans": "~/.claude 中的会话",
+      "chosen": "会话位于 ~/.claude",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Sessions in ~/.codex",
+      "ezr": "会话位于 ~/.codex",
+      "hans": "~/.codex 中的会话",
+      "chosen": "会话位于 ~/.codex",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Set the image used for this organization",
+      "ezr": "设置这个组织使用的图片",
+      "hans": "设置本组织使用的图片",
+      "chosen": "设置这个组织使用的图片",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Set up two-step verification on your account first,",
+      "ezr": "请先为你的账号开启两步验证，",
+      "hans": "请先在你的账号上设置两步验证，",
+      "chosen": "请先为你的账号开启两步验证，",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Set up when you turn on two-step verification, with an app like 1Password or Google Authenticator",
+      "ezr": "开启两步验证时设置，可用 1Password、Google Authenticator 等应用",
+      "hans": "开启两步验证时用 1Password、Google Authenticator 等应用设置",
+      "chosen": "开启两步验证时设置，可用 1Password、Google Authenticator 等应用",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Set up with Capy",
+      "ezr": "让 Capy 帮你配置",
+      "hans": "用 Capy 设置",
+      "chosen": "让 Capy 帮你配置",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Settle",
+      "ezr": "结算",
+      "hans": "定居",
+      "chosen": "结算",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Setup guide",
+      "ezr": "Setup 指南",
+      "hans": "设置指南",
+      "chosen": "Setup 指南",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Share thread",
+      "ezr": "分享线程",
+      "hans": "分享对话",
+      "chosen": "分享线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Shared",
+      "ezr": "共享",
+      "hans": "已共享",
+      "chosen": "共享",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Shared by teammates",
+      "ezr": "队友共享",
+      "hans": "队友分享",
+      "chosen": "队友共享",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Sharing",
+      "ezr": "共享",
+      "hans": "共享设置",
+      "chosen": "共享",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Show a system notification when a thread finishes or needs you",
+      "ezr": "线程完成或需要你处理时显示系统通知",
+      "hans": "对话完成或需要你处理时显示系统通知",
+      "chosen": "线程完成或需要你处理时显示系统通知",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Show less",
+      "ezr": "显示更少",
+      "hans": "收起",
+      "chosen": "显示更少",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Show pull request guide",
+      "ezr": "显示拉取请求指南",
+      "hans": "显示拉取请求导读",
+      "chosen": "显示拉取请求指南",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Shown on threads, invitations, and integrations",
+      "ezr": "显示在线程、邀请和集成中",
+      "hans": "显示在对话、邀请与集成中",
+      "chosen": "显示在线程、邀请和集成中",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Shown to teammates",
+      "ezr": "对队友可见",
+      "hans": "对同事可见",
+      "chosen": "对队友可见",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Shown to teammates and used to sign in",
+      "ezr": "对队友可见，也用于登录",
+      "hans": "对同事可见，并用于登录",
+      "chosen": "对队友可见，也用于登录",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Side thread of",
+      "ezr": "侧边线程，来自",
+      "hans": "侧螺纹",
+      "chosen": "侧边线程，来自",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Side threads",
+      "ezr": "侧边线程",
+      "hans": "侧螺纹",
+      "chosen": "侧边线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Sign commits with your managed GPG key",
+      "ezr": "使用 Capy 托管的 GPG 密钥签名提交",
+      "hans": "用受管的 GPG 密钥签名提交",
+      "chosen": "使用 Capy 托管的 GPG 密钥签名提交",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Sign in to add",
+      "ezr": "登录后添加",
+      "hans": "登录以添加",
+      "chosen": "登录后添加",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Sign in to Capy",
+      "ezr": "登录 Capy",
+      "hans": "登录卡比",
+      "chosen": "登录 Capy",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Signed grants",
+      "ezr": "已签名授权",
+      "hans": "签署赠款",
+      "chosen": "已签名授权",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Skills in Drive",
+      "ezr": "Drive 中的技能",
+      "hans": "云盘中的技能",
+      "chosen": "云盘中的技能",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Slack shortcuts",
+      "ezr": "Slack 快捷操作",
+      "hans": "Slack 快捷键",
+      "chosen": "Slack 快捷键",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Some thread titles not searched",
+      "ezr": "部分线程标题未被搜索",
+      "hans": "部分对话标题未被搜索",
+      "chosen": "部分线程标题未被搜索",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Something went wrong!",
+      "ezr": "出错了！",
+      "hans": "出了问题！",
+      "chosen": "出错了！",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Sort threads",
+      "ezr": "排序线程",
+      "hans": "对话排序",
+      "chosen": "排序线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Sound volume",
+      "ezr": "提示音量",
+      "hans": "音量",
+      "chosen": "提示音量",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Spend and tokens",
+      "ezr": "支出与 Token",
+      "hans": "支出与令牌",
+      "chosen": "支出与令牌",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Spread usage across my subscriptions",
+      "ezr": "在我的多个订阅之间分摊用量",
+      "hans": "在我的订阅之间均衡分配用量",
+      "chosen": "在我的多个订阅之间分摊用量",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Squash and merge",
+      "ezr": "压缩并合并",
+      "hans": "压缩合并",
+      "chosen": "压缩并合并",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Start a thread",
+      "ezr": "新建线程",
+      "hans": "开始一个对话",
+      "chosen": "新建线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Start at login",
+      "ezr": "开机启动",
+      "hans": "登录时启动",
+      "chosen": "登录时启动",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Start Capy at login",
+      "ezr": "开机时启动 Capy",
+      "hans": "登录时启动 Capy",
+      "chosen": "开机时启动 Capy",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Start Capy when you sign in",
+      "ezr": "登录系统时启动 Capy",
+      "hans": "登录系统时自动启动 Capy",
+      "chosen": "登录系统时自动启动 Capy",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Start threads from Slack messages and reply in thread",
+      "ezr": "从 Slack 消息发起线程并在讨论串中回复",
+      "hans": "从 Slack 消息发起对话，并在话题中回复",
+      "chosen": "从 Slack 消息发起线程并在讨论串中回复",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Steer",
+      "ezr": "插话引导",
+      "hans": "引导",
+      "chosen": "引导",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Streamable HTTP",
+      "ezr": "可流式 HTTP",
+      "hans": "流式 HTTP",
+      "chosen": "可流式 HTTP",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Subagents",
+      "ezr": "子代理",
+      "hans": "子智能体",
+      "chosen": "子代理",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Submit your themes to Explore and follow their review",
+      "ezr": "把你的主题提交到 Explore 并遵循审核规则",
+      "hans": "把你的主题提交到探索，并关注审核进展",
+      "chosen": "把你的主题提交到 Explore 并遵循评审规则",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Subscribe when you write",
+      "ezr": "参与时自动订阅",
+      "hans": "写入时自动订阅",
+      "chosen": "参与时自动订阅",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Subscribed threads and Captains stay in your sidebar and notify you",
+      "ezr": "已订阅的线程和 Captain 会常驻侧边栏并通知你",
+      "hans": "已订阅的对话与船长会留在侧边栏并通知你",
+      "chosen": "已订阅的线程和队长会常驻侧边栏并通知你",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Suggested from Explore",
+      "ezr": "来自 Explore 的推荐",
+      "hans": "来自探索的建议",
+      "chosen": "来自 Explore 的推荐",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Switch Captains and Threads",
+      "ezr": "在 Captain 与线程间切换",
+      "hans": "切换船长与对话",
+      "chosen": "在队长与线程间切换",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Switch to a free model",
+      "ezr": "切换到免费模型",
+      "hans": "换用免费模型",
+      "chosen": "切换到免费模型",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Switch to existing tab",
+      "ezr": "切换到已打开的标签页",
+      "hans": "切换到已有标签页",
+      "chosen": "切换到已有标签页",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Synced to every device you sign in on",
+      "ezr": "同步到你登录的每一台设备",
+      "hans": "同步到你登录的所有设备",
+      "chosen": "同步到你登录的每一台设备",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "System default",
+      "ezr": "跟随系统",
+      "hans": "系统默认",
+      "chosen": "跟随系统",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Tab opened from another tab, not typing",
+      "ezr": "从其他标签页打开的标签，且未在输入",
+      "hans": "标签页由其他标签页打开，且未输入文字时",
+      "chosen": "从其他标签页打开的标签，且未在输入",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Taking over moves this thread and its billing to you",
+      "ezr": "接管后该线程及其计费都归你",
+      "hans": "接管会把此对话及其计费转给你",
+      "chosen": "接管后该线程及其计费都归你",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Teach Capy to work with the services your team uses",
+      "ezr": "让 Capy 学会使用你团队的服务",
+      "hans": "让 Capy 学会使用团队所用的服务",
+      "chosen": "让 Capy 学会使用你团队的服务",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Team & billing",
+      "ezr": "团队与账单",
+      "hans": "团队和计费",
+      "chosen": "团队与账单",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Teammates can control apps",
+      "ezr": "队友可以操作应用",
+      "hans": "队友可以控制应用程序",
+      "chosen": "队友可以操作应用",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Terminal focused",
+      "ezr": "终端聚焦时",
+      "hans": "终端获得焦点时",
+      "chosen": "终端聚焦时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Text size in conversations, their code blocks, and the message box",
+      "ezr": "对话、其中的代码块以及输入框的字号",
+      "hans": "对话正文、代码块与输入框的字号",
+      "chosen": "对话、其中的代码块以及输入框的字号",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Text size in diffs, files, the terminal, and chat code at the default chat text size",
+      "ezr": "差异、文件、终端以及默认对话字号下的代码字号",
+      "hans": "差异、文件、终端与对话中代码的字号（按默认聊天字号）",
+      "chosen": "差异、文件、终端以及默认对话字号下的代码字号",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "The machines you paired to this organization",
+      "ezr": "与这个组织配对的机器",
+      "hans": "你为本组织配对的机器",
+      "chosen": "与这个组织配对的机器",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "The model declined to respond",
+      "ezr": "模型拒绝回应",
+      "hans": "该模特拒绝回应",
+      "chosen": "模型拒绝回应",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "The organization's setting applies to every thread",
+      "ezr": "组织的设置对所有线程生效",
+      "hans": "组织的设置适用于所有对话",
+      "chosen": "组织的设置对所有线程生效",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "The server accepts requests without credentials",
+      "ezr": "该服务器接受无凭据的请求",
+      "hans": "服务器接受没有凭据的请求",
+      "chosen": "该服务器接受无凭据的请求",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "The states every issue in this organization moves through, and the labels that tag them",
+      "ezr": "这个组织里每个问题会经过的状态，以及给它们打标签的标签",
+      "hans": "本组织每个议题会经历的状态，以及标记它们的标签",
+      "chosen": "本组织每个议题会经历的状态，以及标记它们的标签",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "The thread stays there unless you pick another model",
+      "ezr": "除非你选择其他模型，否则线程会保持在那里",
+      "hans": "除非您选择其他型号，否则对话会保留在那里",
+      "chosen": "除非你选择其他模型，否则线程会保持在那里",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "The thread uses the next subscription or key and says so, and asks before Capy credits, in every thread",
+      "ezr": "线程会自动切换到下一个订阅或密钥并说明，使用 Capy 额度前会先询问",
+      "hans": "对话会改用下一个订阅或密钥并说明，使用 Capy 点数前会先询问（每个对话都如此）",
+      "chosen": "线程会自动切换到下一个订阅或密钥并说明，使用 Capy 点数前会先询问",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Their own come first in threads they own, then the organization's",
+      "ezr": "成员自己的线程先用其个人连接，再用组织的",
+      "hans": "在自己拥有的对话中优先用他们自己的，其次用组织的",
+      "chosen": "成员自己的线程先用其个人连接，再用组织的",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Themes you made and whether they're in Explore",
+      "ezr": "你创建的主题，以及是否已发布到 Explore",
+      "hans": "您制作的主题以及它们是否在“探索”中",
+      "chosen": "你创建的主题，以及是否已发布到 Explore",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "This device",
+      "ezr": "这台设备",
+      "hans": "本机",
+      "chosen": "这台设备",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "This device only",
+      "ezr": "仅这台设备",
+      "hans": "仅此设备",
+      "chosen": "仅这台设备",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "This machine",
+      "ezr": "这台机器",
+      "hans": "本机",
+      "chosen": "这台机器",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread",
+      "ezr": "线程",
+      "hans": "对话",
+      "chosen": "线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread actions",
+      "ezr": "线程操作",
+      "hans": "对话操作",
+      "chosen": "线程操作",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread code like FRO-12",
+      "ezr": "线程编号，例如 FRO-12",
+      "hans": "对话代码如 FRO-12",
+      "chosen": "线程编号，例如 FRO-12",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread configuration",
+      "ezr": "线程配置",
+      "hans": "对话配置",
+      "chosen": "线程配置",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread list",
+      "ezr": "线程列表",
+      "hans": "话题列表",
+      "chosen": "线程列表",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread menu open",
+      "ezr": "线程菜单打开时",
+      "hans": "对话菜单打开时",
+      "chosen": "线程菜单打开时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread options",
+      "ezr": "线程选项",
+      "hans": "对话选项",
+      "chosen": "线程选项",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread or folder menu open",
+      "ezr": "线程或文件夹菜单打开时",
+      "hans": "对话或文件夹菜单打开时",
+      "chosen": "线程或文件夹菜单打开时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread pane",
+      "ezr": "线程面板",
+      "hans": "对话面板",
+      "chosen": "线程面板",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread titles",
+      "ezr": "线程标题",
+      "hans": "对话标题",
+      "chosen": "线程标题",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Thread with two or more panes shown, outside dialogs",
+      "ezr": "显示两个或更多面板的线程，且不在对话框中",
+      "hans": "对话中显示两个以上面板，且不在对话框中时",
+      "chosen": "显示两个或更多面板的线程，且不在线程框中",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Threads",
+      "ezr": "线程",
+      "hans": "对话",
+      "chosen": "线程",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Threads and members",
+      "ezr": "线程与成员",
+      "hans": "对话与成员",
+      "chosen": "线程与成员",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Threads can run on any model your organization allows",
+      "ezr": "线程可以使用组织允许的任何模型",
+      "hans": "对话可以运行在组织允许的任意模型上",
+      "chosen": "线程可以使用组织允许的任何模型",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Threads move between subscriptions that serve the same model, keeping each thread on one while its cache is warm",
+      "ezr": "线程会在支持同一模型的订阅之间切换，缓存仍热时保持不换",
+      "hans": "对话会在提供同一模型的订阅之间迁移，同时让每个对话在缓存仍然热的时候固定在一个订阅上",
+      "chosen": "线程会在支持同一模型的订阅之间切换，缓存仍热时保持不换",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Threads switch to Particle-1 with no usage charge; cloud machine time still uses credits or plan hours",
+      "ezr": "线程会切换到 Particle-1 且不产生模型费用；云机器时间仍占用额度或套餐时长",
+      "hans": "对话会切换到 Particle-1 且不消耗用量；云端机器时间仍消耗点数或套餐小时",
+      "chosen": "线程会切换到 Particle-1 且不产生模型费用；云机器时间仍占用点数或套餐时长",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Threads you own run on these first, in this order. Limits show what is left.",
+      "ezr": "你自己的线程按此顺序优先使用这些连接，限额显示剩余量。",
+      "hans": "你自己的对话优先按此顺序使用这些连接；限额显示剩余额度。",
+      "chosen": "你自己的线程按此顺序优先使用这些连接，限额显示剩余量。",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Threads, Captains, and projects only the people named can see",
+      "ezr": "只有被指定的人才能看到的线程、Captain 和项目",
+      "hans": "仅被指定的人可见的对话、船长与项目",
+      "chosen": "只有被指定的人才能看到的线程、队长和项目",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Timed out",
+      "ezr": "已超时",
+      "hans": "超时",
+      "chosen": "已超时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Toggle pane full screen",
+      "ezr": "切换面板全屏",
+      "hans": "面板全屏",
+      "chosen": "切换面板全屏",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Tokens",
+      "ezr": "Token",
+      "hans": "令牌",
+      "chosen": "令牌",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Total",
+      "ezr": "总计",
+      "hans": "合计",
+      "chosen": "总计",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Try again in a minute",
+      "ezr": "请一分钟后再试",
+      "hans": "请稍后重试",
+      "chosen": "请一分钟后再试",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Try again in a moment",
+      "ezr": "请稍后重试",
+      "hans": "稍后重试",
+      "chosen": "请稍后重试",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Try features before they ship",
+      "ezr": "抢先试用未发布的功能",
+      "hans": "在功能上线前先试用",
+      "chosen": "抢先试用未发布的功能",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Try now",
+      "ezr": "立即重试",
+      "hans": "立即尝试",
+      "chosen": "立即重试",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Turn on GPU or Windows machines for this organization first",
+      "ezr": "请先为这个组织开启 GPU 或 Windows 机器",
+      "hans": "首先为此组织打开 GPU 或 Windows 计算机",
+      "chosen": "请先为这个组织开启 GPU 或 Windows 机器",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Turn on to ask for a passkey, an authenticator code or a recovery code after a password or email code",
+      "ezr": "开启后，在密码或邮箱验证码之后还要输入通行密钥、验证器代码或恢复代码",
+      "hans": "开启后，在密码或邮箱验证码之后要求通行密钥、验证器验证码或恢复码",
+      "chosen": "开启后，在密码或邮箱验证码之后还要输入通行密钥、验证器代码或恢复代码",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Unified",
+      "ezr": "单栏",
+      "hans": "合并视图",
+      "chosen": "单栏",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Unlink thread",
+      "ezr": "取消关联线程",
+      "hans": "取消链接对话",
+      "chosen": "取消关联线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Up to 8 letters before each issue number, blank for the default",
+      "ezr": "每个问题编号前的前缀，最多 8 个字母；留空使用默认值",
+      "hans": "每个议题编号前的字母，最多 8 个；留空则用默认值",
+      "chosen": "每个议题编号前的字母，最多 8 个；留空则用默认值",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Upload custom sound",
+      "ezr": "上传自定义音频",
+      "hans": "上传自定义提示音",
+      "chosen": "上传自定义音频",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Uploads only the sessions you pick",
+      "ezr": "只上传你选中的会话",
+      "hans": "只上传你选择的会话",
+      "chosen": "只上传你选中的会话",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Use a code",
+      "ezr": "使用验证码",
+      "hans": "使用代码",
+      "chosen": "使用验证码",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Use a different model",
+      "ezr": "换一个模型",
+      "hans": "换用其他模型",
+      "chosen": "换一个模型",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Use another method",
+      "ezr": "使用其他方式",
+      "hans": "改用其他方式",
+      "chosen": "使用其他方式",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Use Capy credits",
+      "ezr": "使用 Capy 额度",
+      "hans": "使用 Capy 点数",
+      "chosen": "使用 Capy 点数",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Used for threads started from Linear issues",
+      "ezr": "用于从 Linear 问题发起的线程",
+      "hans": "用于从 Linear 议题发起的对话",
+      "chosen": "用于从 Linear 议题发起的线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Used for threads you start from Slack",
+      "ezr": "用于你从 Slack 发起的线程",
+      "hans": "用于你从 Slack 发起的对话",
+      "chosen": "用于你从 Slack 发起的线程",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Used for voice input on this device",
+      "ezr": "这台设备用于语音输入的麦克风",
+      "hans": "本机语音输入使用的麦克风",
+      "chosen": "本机语音输入使用的麦克风",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Used up",
+      "ezr": "已用尽",
+      "hans": "用完",
+      "chosen": "已用尽",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Used when no web or Slack default applies, and for service users",
+      "ezr": "网页和 Slack 都没有默认值时使用，也用于服务用户",
+      "hans": "没有网页或 Slack 默认值时使用，也用于服务账号",
+      "chosen": "网页和 Slack 都没有默认值时使用，也用于服务用户",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Used when nobody picks a model",
+      "ezr": "没有指定模型时使用",
+      "hans": "未手动选择模型时使用",
+      "chosen": "没有指定模型时使用",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Via",
+      "ezr": "方式",
+      "hans": "途径",
+      "chosen": "方式",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "View MCP & plugins",
+      "ezr": "查看 MCP 与插件",
+      "hans": "查看 MCP 和插件",
+      "chosen": "查看 MCP 与插件",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "View only",
+      "ezr": "仅查看",
+      "hans": "仅供查看",
+      "chosen": "仅查看",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "View plans",
+      "ezr": "查看套餐",
+      "hans": "查看计划",
+      "chosen": "查看套餐",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Visible to",
+      "ezr": "可见范围",
+      "hans": "可见",
+      "chosen": "可见范围",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Waiting for your passkey",
+      "ezr": "等待你的通行密钥",
+      "hans": "等待您的密码",
+      "chosen": "等待你的通行密钥",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Waiting on checks",
+      "ezr": "等待检查通过",
+      "hans": "等待支票",
+      "chosen": "等待检查通过",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Wake machine",
+      "ezr": "唤醒机器",
+      "hans": "唤醒机",
+      "chosen": "唤醒机器",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Waking machine",
+      "ezr": "正在唤醒机器",
+      "hans": "唤醒机",
+      "chosen": "正在唤醒机器",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Web and desktop",
+      "ezr": "网页与桌面版",
+      "hans": "网页与桌面端",
+      "chosen": "网页与桌面版",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "What a thread does when the plan's included usage or the credit balance runs out",
+      "ezr": "套餐包含用量或额度余额用尽时该线程的行为",
+      "hans": "当套餐内含用量或点数余额用尽时，对话会怎么做",
+      "chosen": "当套餐内含用量或点数余额用尽时，线程会怎么做",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "What a thread does when the subscription or key serving its model is out of usage",
+      "ezr": "为线程提供模型的订阅或密钥用尽时该线程的行为",
+      "hans": "当提供该模型的订阅或密钥用尽时，对话会怎么做",
+      "chosen": "当为线程提供模型的订阅或密钥用尽时，线程会怎么做",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "What Capy follows in every thread",
+      "ezr": "Capy 在每个线程中都遵循的指令",
+      "hans": "Capy 在每个对话中都遵循的内容",
+      "chosen": "Capy 在每个线程中都遵循的指令",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "What Capy got done for this organization",
+      "ezr": "Capy 为这个组织完成的工作",
+      "hans": "Capy 为本组织完成的工作",
+      "chosen": "Capy 为这个组织完成的工作",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "What Capy reads and sends to find sessions",
+      "ezr": "Capy 读取并上传哪些内容来查找会话",
+      "hans": "Capy 为查找会话会读取并发送什么",
+      "chosen": "Capy 读取并上传哪些内容来查找会话",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "What pressing ⌘/Ctrl+Enter does mid-run",
+      "ezr": "运行中按 ⌘/Ctrl+Enter 的行为",
+      "hans": "运行中按 ⌘/Ctrl+Enter 的作用",
+      "chosen": "运行中按 ⌘/Ctrl+Enter 的行为",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "What pressing ⌥/Alt+Enter does mid-run",
+      "ezr": "运行中按 ⌥/Alt+Enter 的行为",
+      "hans": "运行中按 ⌥/Alt+Enter 的作用",
+      "chosen": "运行中按 ⌥/Alt+Enter 的行为",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "What pressing Enter does mid-run; Newline keeps ⌘/Ctrl+Enter and ⌥/Alt+Enter sends",
+      "ezr": "运行中按回车的行为；选择「换行」时，⌘/Ctrl+Enter 发送、⌥/Alt+Enter 换行",
+      "hans": "运行中按 Enter 的作用；选「换行」时由 ⌘/Ctrl+Enter 与 ⌥/Alt+Enter 发送",
+      "chosen": "运行中按回车的行为；选择「换行」时，⌘/Ctrl+Enter 发送、⌥/Alt+Enter 换行",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "What's left",
+      "ezr": "剩余",
+      "hans": "剩余额度",
+      "chosen": "剩余",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When",
+      "ezr": "触发时机",
+      "hans": "当",
+      "chosen": "触发时机",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When a computer is added to your account",
+      "ezr": "有电脑加入你的账号时",
+      "hans": "当计算机添加到您的帐户时",
+      "chosen": "有电脑加入你的账号时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When an auto-reload card is declined",
+      "ezr": "自动充值卡被拒时",
+      "hans": "当自动充值卡被拒绝时",
+      "chosen": "自动充值卡被拒时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When an open pull request becomes conflicted",
+      "ezr": "未关闭的拉取请求出现冲突时",
+      "hans": "当未关闭的拉取请求出现冲突时",
+      "chosen": "未关闭的拉取请求出现冲突时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When Capy finishes reviewing a pull request you authored",
+      "ezr": "Capy 完成对你发起的拉取请求的评审时",
+      "hans": "Capy 完成对你提交的拉取请求的评审时",
+      "chosen": "Capy 完成对你发起的拉取请求的评审时",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When checks fail or settle on a pull request Capy opened",
+      "ezr": "Capy 发起的拉取请求检查失败或结束时",
+      "hans": "当 Capy 创建的拉取请求上检查失败或结束时",
+      "chosen": "Capy 发起的拉取请求检查失败或结束时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When included usage runs out",
+      "ezr": "包含用量用尽时",
+      "hans": "套餐内含用量用尽时",
+      "chosen": "包含用量用尽时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When partner credits are waiting to be claimed",
+      "ezr": "有合作额度待领取时",
+      "hans": "当合作伙伴积分等待领取时",
+      "chosen": "有合作点数待领取时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When partner or promo credits land",
+      "ezr": "合作或活动额度到账时",
+      "hans": "当合作伙伴或促销积分落地时",
+      "chosen": "合作或活动点数到账时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When someone invites you to an organization",
+      "ezr": "有人邀请你加入组织时",
+      "hans": "当有人邀请您加入某个组织时",
+      "chosen": "有人邀请你加入组织时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When someone joins your organization",
+      "ezr": "有人加入你的组织时",
+      "hans": "当有人加入您的组织时",
+      "chosen": "有人加入你的组织时",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "When you write in a thread or Captain you are not subscribed to",
+      "ezr": "在你未订阅的线程或 Captain 中发言时",
+      "hans": "当你在未订阅的对话或船长中发言时",
+      "chosen": "在你未订阅的线程或队长中发言时",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Where a preview link opens on a plain click; modifier clicks always use the system browser",
+      "ezr": "直接点击预览链接时在哪里打开；按住修饰键点击始终使用系统浏览器",
+      "hans": "普通点击时预览链接的打开位置；按住修饰键则始终用系统浏览器",
+      "chosen": "直接点击预览链接时在哪里打开；按住修饰键点击始终使用系统浏览器",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Where Capy reviews pull requests",
+      "ezr": "Capy 在哪些仓库评审拉取请求",
+      "hans": "Capy 在何处评审拉取请求",
+      "chosen": "Capy 在哪些仓库评审拉取请求",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Where pull request references in chats and issues open",
+      "ezr": "在对话和问题里点开的拉取请求引用在哪里打开",
+      "hans": "对话和议题中的 PR 引用在何处打开",
+      "chosen": "对话和议题中的拉取请求引用在哪里打开",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Who authors and co-authors Capy's commits, on desktop your own Git authors",
+      "ezr": "Capy 提交的作者与共同作者；在桌面版使用你自己的 Git 身份",
+      "hans": "Capy 的提交由谁署名与联合署名；桌面端使用你自己的 Git 作者信息",
+      "chosen": "Capy 提交的作者与共同作者；在桌面版使用你自己的 Git 身份",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Who changed what in this organization",
+      "ezr": "这个组织里谁改了什么",
+      "hans": "本组织内的谁改了什么",
+      "chosen": "这个组织里谁改了什么",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "With their messages, for Capy to store and a model provider to summarize",
+      "ezr": "连同消息内容一起上传，供 Capy 存储并由模型提供方生成摘要",
+      "hans": "连同消息一起上传，由 Capy 存储并由模型供应商生成摘要",
+      "chosen": "连同消息内容一起上传，供 Capy 存储并由模型提供方生成摘要",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Worked",
+      "ezr": "已工作",
+      "hans": "已处理",
+      "chosen": "已工作",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Workflow run completed",
+      "ezr": "工作流运行完成",
+      "hans": "工作流程运行完成",
+      "chosen": "工作流运行完成",
+      "source": "override",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Working",
+      "ezr": "工作中",
+      "hans": "工作",
+      "chosen": "工作中",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Writes a guide when someone opens the pull request in Capy",
+      "ezr": "有人用 Capy 打开拉取请求时写一份评审指南",
+      "hans": "有人在 Capy 中打开拉取请求时写一份导读",
+      "chosen": "有人用 Capy 打开拉取请求时写一份评审指南",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "You and each referee earn up to $500 in credits after their first full-price payment",
+      "ezr": "被推荐人完成首次全价付款后，你和对方各可获得最高 $500 额度",
+      "hans": "你与每位被推荐人在完成首次原价支付后最多可获得 $500 点数",
+      "chosen": "你与每位被推荐人在完成首次原价支付后最多可获得 $500 点数",
+      "source": "hans",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "You, Capy co-author",
+      "ezr": "你，Capy 为共同作者",
+      "hans": "由你署名，Capy 为共同作者",
+      "chosen": "你，Capy 为共同作者",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Your cloud trusts tokens Capy signs for this organization",
+      "ezr": "你的云服务信任 Capy 为此组织签发的令牌",
+      "hans": "你的云信任 Capy 为本组织签发的令牌",
+      "chosen": "你的云服务信任 Capy 为此组织签发的令牌",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Your drive",
+      "ezr": "你的 Drive",
+      "hans": "你的云盘",
+      "chosen": "你的云盘",
+      "source": "override",
+      "reason": "glossary/quality score higher"
+    },
+    {
+      "key": "Your organization",
+      "ezr": "你的组织",
+      "hans": "您的组织",
+      "chosen": "你的组织",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Your own clip, up to 2 MB",
+      "ezr": "自己的音频，最大 2 MB",
+      "hans": "你的音频片段，最大 2 MB",
+      "chosen": "自己的音频，最大 2 MB",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Your week in Capy",
+      "ezr": "你这一周的 Capy",
+      "hans": "您在卡皮的一周",
+      "chosen": "你这一周的 Capy",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    },
+    {
+      "key": "Zero data retention models only",
+      "ezr": "仅限零数据保留模型",
+      "hans": "仅零数据保留模型",
+      "chosen": "仅限零数据保留模型",
+      "source": "ezr",
+      "reason": "glossary/quality score tie-break or higher"
+    }
+  ]
+}
