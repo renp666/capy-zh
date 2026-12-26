@@ -7,6 +7,17 @@ Capy 汉化 / Capy 中文补丁：让 Capy（capy.ai Web 端与 Windows 桌面�
 - 一份词典、一个引擎，Web 用户脚本 / MV3 扩展 / 桌面启动器 / Agent 插件共用
 - 当前词典：5,359 条词条 + 142 条规则
 
+## AI 一键安装
+
+把下面这段提示词复制给任意有终端权限的 AI 代理，它会帮你完成下载、安装与验证（完整说明见 [AI-INSTALL.md](AI-INSTALL.md)）：
+
+```text
+请帮我在本机安装 capy-zh（Capy 简体中文补丁），按步骤执行并汇报结果：
+1. 桌面端（Windows x64）：下载 https://github.com/renp666/capy-zh/releases/download/v0.1.0/capy-zh-windows-x64.zip 到临时目录并解压；运行解压目录里的 install.cmd（或 powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1），它会把 capy-zh.exe 复制到 %LOCALAPPDATA%\capy-zh\ 并重定向桌面 / 开始菜单 / 任务栏的 Capy 快捷方式；运行 %LOCALAPPDATA%\capy-zh\capy-zh.exe --version 验证；完成后告诉我通过桌面或开始菜单的 Capy 快捷方式启动即可使用中文。卸载运行解压目录里的 uninstall.ps1。不要修改 Capy 安装目录里的任何文件。
+2. Web 端（可选）：浏览器安装 Tampermonkey 后，打开 https://raw.githubusercontent.com/renp666/capy-zh/main/web/capy-zh.user.js 安装。
+3. Agent 插件（可选）：在 Capy 打开 Settings → MCP & plugins → Add your own → GitHub repository，填入 https://github.com/renp666/capy-zh/tree/main/plugin 。
+```
+
 ## 安装
 
 ### Web 端（capy.ai）
