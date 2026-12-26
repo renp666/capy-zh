@@ -33,16 +33,16 @@
     "overridesApplied": 369,
     "overridesAdded": 8,
     "rejected": 62,
-    "finalExact": 5359,
+    "finalExact": 5405,
     "extraAdded": 177,
-    "extraFileAdded": 510,
+    "extraFileAdded": 556,
     "extraFileOverridden": 0
   },
   "patterns": {
-    "total": 142,
+    "total": 173,
     "fromEzr": 30,
     "fromHans": 42,
-    "fromExtra": 70,
+    "fromExtra": 101,
     "skippedHans": [
       "date formatting rules (Dec 23, 10:27 PM / Nov 24 – Dec 23 / Dec 2025) need JS date logic",
       "Sort by ..., ascending|descending (split into two templates; ezr already provides them)",

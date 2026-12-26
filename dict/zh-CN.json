@@ -36,6 +36,7 @@
     "A finished thread opens at rest, and the rows you're reading stay on screen while a thread settles": "已完成的线程会以静止状态打开，线程稳定期间你正在阅读的行会保留在屏幕上",
     "A finished thread rings like this, click to open settings": "线程完成时会这样响铃，点击打开设置",
     "A green “Review complete” check means the review finished, even if findings are open": "绿色的“评审完成”勾号表示评审已结束，即使仍有未处理的发现",
+    "a language server for the project's languages": "项目语言对应的语言服务器",
     "A machine holds at most 30 prepaid minutes ahead": "一台机器最多可预付费 30 分钟",
     "A member": "一位成员",
     "A name you'll recognize when you sign in or remove it": "登录或移除时你能认出的名称",
@@ -318,6 +319,8 @@
     "Added to crew": "已添加到团队",
     "Added to your organization": "已添加到你的组织",
     "Added to your themes with its wallpaper, picked on this device": "已将其及壁纸添加到你的主题，仅在这台设备上选用",
+    "Adding it applies these colors": "添加后将应用这些颜色",
+    "Adding it applies these colors with the wallpaper and effect": "添加后将应用这些颜色以及壁纸和效果",
     "Adding label": "正在添加标签",
     "Adding state": "正在添加状态",
     "Adds an Open in Capy button to pull requests Capy opens": "在 Capy 发起的拉取请求上添加「在 Capy 中打开」按钮",
@@ -453,6 +456,7 @@
     "An organization admin can check it under Settings → Docks": "组织管理员可以在“设置”→“Dock”下检查它",
     "An outcome goal (no unit, direction, or target) needs verify: what proves it done": "结果型目标（没有单位、方向或目标值）需要验证：什么能证明它已完成",
     "Analytics": "分析",
+    "and a language server for the project's languages": "以及项目语言对应的语言服务器",
     "Android phone": "Android 手机",
     "Android phones": "Android 手机",
     "Annotate preview": "标注预览",
@@ -814,6 +818,7 @@
     "Capy copies the plugin and keeps its own copy until you sync it": "Capy 复制插件并保留自己的副本，直到你同步它",
     "Capy could not confirm your authenticator, try verifying again": "Capy 无法确认你的身份验证器，请重试验证",
     "Capy could not reach the machine for this call": "Capy 无法连接到此呼叫的机器",
+    "Capy couldn't load this item": "Capy 无法加载此项目",
     "Capy credits": "Capy 点数",
     "Capy credits only": "仅 Capy 学分",
     "Capy Desktop": "凯比桌面",
@@ -868,6 +873,7 @@
     "Capy works in the repositories you pick": "Capy 在你选择的代码仓库中工作",
     "Capy works the issue like a teammate": "Capy 像队友一样解决议题",
     "Capy writes your setup scripts so new threads start ready to run": "Capy 编写你的设置脚本，以便新线程开始准备运行",
+    "Capy, built in": "Capy 内置",
     "Capy, you co-author": "Capy，你的合著者",
     "Capy's published identity": "Capy 公开的身份",
     "Capy's published identity when the server supports it, else it registers itself": "当服务器支持时，Capy 的已发布身份，否则它会自行注册",
@@ -879,6 +885,7 @@
     "Card form unavailable, try again": "银行卡表单不可用，请重试",
     "Careers": "招聘",
     "Carried over": "结转",
+    "Carries scripts that run on the machine": "包含在机器上运行的脚本",
     "Case-sensitive gitignore patterns, nested paths anchor to root": "区分大小写的 gitignore 模式，嵌套路径锚定到根",
     "Catalog": "模型目录",
     "Change": "更改",
@@ -913,6 +920,7 @@
     "Changes arrive as pull requests": "更改作为拉取请求到达",
     "Changes look good": "变化看起来不错",
     "Changes needed before merge": "合并前需要进行的更改",
+    "Changes only how Capy looks for you": "仅改变 Capy 对你的外观显示",
     "Changes requested": "已请求修改",
     "Channel": "频道",
     "Channel projects": "渠道项目",
@@ -1170,6 +1178,7 @@
     "Connection mode": "连接方式",
     "Connections": "连接",
     "Connector offline": "连接器离线",
+    "Connects from its own Settings page": "从自己的设置页面连接",
     "Connects to": "连接到",
     "Contact Capy support for a larger budget": "联系 Capy 支持以获得更大的预算",
     "Contact Capy support for more storage": "联系 Capy 支持以获得更多存储空间",
@@ -1361,6 +1370,7 @@
     "Could not save the variables to the project": "无法把变量保存到项目",
     "Could not search labels": "无法搜索标签",
     "Could not send message": "无法发送消息",
+    "Could not send the report": "无法发送报告",
     "Could not set SifTrailer": "无法设置 SifTrailer",
     "Could not share": "无法共享",
     "Could not share folder": "无法共享文件夹",
@@ -1370,6 +1380,7 @@
     "Could not start the Linear connection": "无法启动 Linear 连接",
     "Could not start the login": "无法开始登录",
     "Could not start the Slack connection": "无法启动 Slack 连接",
+    "Could not start the thread": "无法启动线程",
     "Could not subscribe": "无法订阅",
     "Could not switch model": "无法切换模型",
     "Could not take over thread": "无法接管线程",
@@ -1425,6 +1436,7 @@
     "Created organization": "创建了组织",
     "Created project": "已创建项目",
     "Created tag": "已创建标签",
+    "Creates a Captain with its instructions, skills and files": "创建一个包含其指令、技能和文件的队长",
     "Creates a non-human identity for organization-owned work": "为组织拥有的工作创建非人类身份",
     "Creator": "创建者",
     "Credential": "凭据",
@@ -1565,6 +1577,7 @@
     "Desktop unavailable": "桌面不可用",
     "Details": "详情",
     "Details copied": "详情已复制",
+    "Details, optional": "详情（可选）",
     "Detect customer bug reports in Slack, investigate impact, and prepare a verified fix path": "检测 Slack 中的客户错误报告、调查影响并准备经过验证的修复路径",
     "Determines the markup language of the output.": "确定输出的标记语言。",
     "Developer": "开发者",
@@ -1783,6 +1796,7 @@
     "Editor for threads on this Mac, cloud machine files open in the pane": "本机线程里的文件用哪个编辑器打开，云机器文件在面板中打开",
     "Editor for threads on this PC, cloud machine files open in the pane": "本机线程使用的编辑器，云机器上的文件在面板中打开",
     "Edits land on your disk as they happen": "编辑发生时会出现在你的磁盘上",
+    "Effect": "效果",
     "Either happens": "要么发生",
     "email": "邮箱",
     "Email": "邮箱",
@@ -1820,6 +1834,7 @@
     "Enter a key instead": "请输入密钥",
     "Enter a name": "输入名称",
     "Enter a value": "输入一个值",
+    "Enter an https address": "输入 https 地址",
     "Enter behavior": "回车键行为",
     "Enter code": "输入验证码",
     "Enter new password": "输入新密码",
@@ -2133,6 +2148,7 @@
     "GoogleIDPMetadata.xml from Download metadata": "下载元数据中的 GoogleIDPMetadata.xml",
     "Got it": "知道了",
     "GPU machines": "GPU 机器",
+    "Grain": "颗粒",
     "Grant access": "授予访问权限",
     "Grant permissions": "授予权限",
     "Grass Green": "草绿色",
@@ -2301,6 +2317,7 @@
     "Inspect projects, deployments, and build failures": "查看项目、部署和构建失败",
     "Inspect projects, schemas, and database queries": "查看项目、表结构和数据库查询",
     "Install": "安装",
+    "Install and connect": "安装并连接",
     "Install Capy on the GitHub accounts holding your repositories": "在保存你的代码仓库的 GitHub 账户上安装 Capy",
     "Install command": "安装命令",
     "Install Git": "安装 Git",
@@ -2317,13 +2334,17 @@
     "Install the Capy GitHub App to pick repositories": "安装 Capy GitHub App 以选择代码仓库",
     "Install the GitHub App": "安装 GitHub App",
     "Installation unavailable": "安装不可用",
+    "Installed": "已安装",
     "Installed dependencies": "已安装依赖",
+    "Installed in": "已安装在",
     "Installed on": "安装于",
+    "Installing": "正在安装",
     "Installing dependencies": "正在安装依赖",
     "Installing update": "正在安装更新",
     "Instruction": "指令",
     "Instructions": "指令",
     "Instructions Capy uses when a task matches": "任务匹配时 Capy 使用的指令",
+    "Instructions the agent follows with the thread owner's rights": "智能体以线程所有者的权限遵循的指令",
     "Integrations": "集成",
     "Interface": "界面",
     "interrupt": "中断",
@@ -2375,9 +2396,13 @@
     "Issues board, Drive editing, and a faster Capy": "议题板、云盘编辑和更快的 Capy",
     "Issues detected": "检测到问题",
     "It closes here, the file stays in the workspace, ask Capy to preview it again to bring it back": "此处关闭，文件保留在工作区中，请 Capy 再次预览以将其恢复",
+    "It does not do what it says": "功能与描述不符",
+    "It does not work": "无法使用",
+    "It is out of date": "已过时",
     "It isn't answering. If it stopped, Capy is restarting it.": "它没有回答。如果它停止了，Capy 会重新启动它。",
     "It leaves the Devices list for good, and pairing the machine again brings it back": "它会永远离开设备列表，再次配对机器会将其恢复",
     "It leaves your sidebar and stops notifying you": "它离开你的侧边栏并停止通知你",
+    "It looks unsafe": "看起来不安全",
     "It may have been deleted, head back to automations": "它可能已被删除，返回自动化",
     "It may have been pruned from the build history": "它可能已从构建历史中删除",
     "It may have expired, or this account doesn't have access to its organization": "可能已过期，或此账号无权访问其所属组织",
@@ -2457,6 +2482,7 @@
     "Last used": "最近使用",
     "Last week": "上周",
     "Later": "稍后",
+    "Latest": "最新",
     "Launched on demand by name, from the thread or by Capy, each in its own terminal session": "按名称、从线程或由 Capy 按需启动，每个都在其自己的终端会话中",
     "Launched on each thread's machine": "在每个线程的机器上启动",
     "Launcher": "启动器",
@@ -2522,6 +2548,7 @@
     "List VM instances": "列出虚拟机实例",
     "List-price limit": "标价限制",
     "List-price limit in dollars": "标价限制（美元）",
+    "Listed by Capy": "由 Capy 列出",
     "Listed operations": "已列出操作",
     "Listed subagents": "已列出子代理",
     "Listed to Capy and cloned only when a thread needs one": "仅当线程需要时才向 Capy 列出并克隆",
@@ -2849,14 +2876,17 @@
     "Name the header": "命名标题",
     "Named commands": "命名命令",
     "Namespace": "命名空间",
+    "Navigate and refactor code by symbol through language servers": "通过语言服务器按符号导航和重构代码",
     "Needs answer": "需要答案",
     "Needs attention": "需要关注",
     "Needs connection": "需要连接",
     "Needs every member's GitHub account": "需要每个成员的 GitHub 账号",
     "Needs GitHub App access": "需要 GitHub 应用访问权限",
+    "Needs no sign in": "无需登录",
     "Needs re-approval": "需要重新批准",
     "Needs support": "需要支持",
     "Needs support review": "需要支持团队评审",
+    "Needs uv on the machine": "需要机器上的 uv",
     "Needs you": "需要你处理",
     "Needs you actions": "「需要你处理」的操作",
     "Needs you, the run waits on this": "需要你处理，运行会在此等待",
@@ -3068,6 +3098,7 @@
     "No rules": "没有规则",
     "No sandboxes recorded on this dock": "此扩展坞上没有记录沙箱",
     "No scripts yet. Add them in project settings or ask Capy.": "还没有脚本。将它们添加到项目设置中或询问 Capy。",
+    "No scripts, nothing runs on your machines": "没有脚本，不会在你的机器上运行任何内容",
     "No selection": "未选择",
     "No servers": "没有服务器",
     "No servers match": "没有服务器匹配",
@@ -3078,6 +3109,8 @@
     "No Setup yet": "尚未设置",
     "No shortcuts match": "没有匹配的快捷键",
     "No sign in": "无需登录",
+    "No sign in, runs on each thread's machine": "无需登录，在每个线程的机器上运行",
+    "No sign in, the key goes with every request": "无需登录，密钥随每次请求发送",
     "No sign-in": "无需登录",
     "No skills": "没有技能",
     "No skills match": "没有匹配的技能",
@@ -3225,6 +3258,9 @@
     "On turns an experiment on for every member by default": "默认情况下，“打开”会为每个成员启用实验",
     "On user entries whose sender named no model: the model the message selected and the default that supplied it.": "对于发件人未指定模型的用户条目：消息选择的模型以及提供该模型的默认模型。",
     "Onboarding tips": "上手技巧",
+    "Once": "一次",
+    "Once it is added": "添加后",
+    "Once it is connected": "连接后",
     "Once the domain is verified with DNS, people with a verified email on it can join this organization": "通过 DNS 验证域后，拥有经过验证的电子邮件的人员就可以加入此组织",
     "One": "一号",
     "One body pointer or request header whose value becomes part of the group key.": "一个正文指针或请求头，其值会成为组键的一部分。",
@@ -3750,6 +3786,7 @@
     "Ready to merge": "可以合并",
     "Ready to merge hides pulls with red checks": "“可以合并”会隐藏检查未通过的拉取请求",
     "Reapply all commits": "重新应用所有提交",
+    "Reason": "原因",
     "Reason for dismissing": "解雇原因",
     "Reasoning": "推理",
     "Rebase and merge": "变基和合并",
@@ -3871,6 +3908,7 @@
     "Reply to stop and archive, and post a card when a thread is unlinked": "回复停止并存档，并在线程取消链接时发卡",
     "Repo": "仓库",
     "Report": "报告",
+    "Report sent to Capy": "报告已发送给 Capy",
     "Reported by the device each time it connects": "每次连接时由设备报告",
     "Reported by the requesting machine, not verified": "由请求机器报告，未经验证",
     "Repositories": "代码仓库",
@@ -4425,6 +4463,7 @@
     "Some files could not be listed": "某些文件无法列出",
     "Some thread titles not searched": "部分线程标题未被搜索",
     "Someone or something cannot proceed right now and is waiting on a fix.": "某人或某事现在无法继续进行，正在等待修复。",
+    "Something else": "其他",
     "Something went wrong": "出错了",
     "Something went wrong!": "出错了！",
     "Sort": "排序",
@@ -4633,6 +4672,7 @@
     "The approval still stands, deny again to cancel it": "批准仍然生效，再拒绝一次即可取消",
     "The attachments as delivered, every input resolved to its durable file reference.": "附件交付时，每个输入都解析为其持久文件引用。",
     "The audience your vendor expects, unique in this organization": "你的供应商期望的受众，在此组织内唯一",
+    "The automation is created when you install, on or off as set here": "安装时会创建该自动化，开启或关闭按此处设置",
     "The boundary that closed or cancelled a webhook batch.": "关闭或取消 Webhook 批次的边界。",
     "the Captain": "该队长",
     "The Captain's written view is put away": "队长的书面意见被收起来",
@@ -4740,6 +4780,7 @@
     "This file is read-only": "此文件为只读",
     "This goal is no longer tracked": "该目标已不再跟踪",
     "This goal is not available": "该目标无法实现",
+    "This item is not listed in Explore": "此项目未在探索中列出",
     "This link has expired": "该链接已过期",
     "This link is incomplete": "该链接不完整",
     "This Mac": "本机",
@@ -4897,6 +4938,7 @@
     "Try all now": "现在全部尝试",
     "Try another word or clear the search": "换个词试试，或清除搜索",
     "Try features before they ship": "抢先试用未发布的功能",
+    "Try it in a thread": "在线程中试用",
     "Try it now": "立即尝试",
     "Try now": "立即重试",
     "Tue": "周二",
@@ -5066,6 +5108,7 @@
     "Uses MCP servers": "使用 MCP 服务器",
     "Using a reset": "使用重置",
     "Using Capy's workspace, billed to Capy credits": "使用 Capy 的工作区，按 Capy 点数计费",
+    "uv on the machine": "机器上的 uv",
     "value": "值",
     "Value": "值",
     "Value, or leave empty to add later": "值，或留空以便稍后添加",
@@ -5100,6 +5143,7 @@
     "Version digest": "版本摘要",
     "Version history": "版本历史",
     "Version unavailable": "版本不可用",
+    "Versions": "版本",
     "Versions saved before this drive moved to row storage keep the name until they expire": "在此云盘移至行存储之前保存的版本将保留名称直至过期",
     "Via": "方式",
     "Video unavailable, open in a new tab": "视频不可用，请在新选项卡中打开",
@@ -5125,6 +5169,7 @@
     "Viewing and agent input on this Mac stopped": "此 Mac 上的查看和智能体输入已停止",
     "Viewing stopped": "观看已停止",
     "Viewport": "视口",
+    "Vignette": "暗角",
     "Vim script": "Vim 脚本",
     "Visibility": "可见性",
     "Visible to": "可见范围",
@@ -5161,6 +5206,7 @@
     "Wake to start a fresh one, 5 minutes prepaid": "唤醒以启动新实例，预付 5 分钟",
     "Waking Capy": "正在唤醒 Capy",
     "Waking machine": "正在唤醒机器",
+    "Wallpaper": "壁纸",
     "Want a second pair of eyes on these?": "想要第二双眼睛关注这些吗？",
     "Warning": "警告",
     "Warnings": "警告",
@@ -5929,6 +5975,130 @@
     {
       "re": "^\\+(\\d+): show all running$",
       "to": "+$1：显示全部运行中"
+    },
+    {
+      "re": "^Set up (.+)$",
+      "to": "设置 $1"
+    },
+    {
+      "re": "^(\\d+) MCP servers?$",
+      "to": "$1 个 MCP 服务器"
+    },
+    {
+      "re": "^(\\d+) versions?$",
+      "to": "$1 个版本"
+    },
+    {
+      "re": "^(\\d+) skills?$",
+      "to": "$1 个技能"
+    },
+    {
+      "re": "^(\\d+) remote MCP servers?, run by (.+)$",
+      "to": "$1 个远程 MCP 服务器，由 $2 运行"
+    },
+    {
+      "re": "^(\\d+) MCP servers? on each thread's machine$",
+      "to": "每个线程的机器上有 $1 个 MCP 服务器"
+    },
+    {
+      "re": "^Needs (.+)$",
+      "to": "需要 $1"
+    },
+    {
+      "re": "^Asks for (.+)$",
+      "to": "请求 $1"
+    },
+    {
+      "re": "^Carries (\\d+) skills?$",
+      "to": "包含 $1 个技能"
+    },
+    {
+      "re": "^Recommends (\\d+) plugins?$",
+      "to": "推荐 $1 个插件"
+    },
+    {
+      "re": "^Signs in with your (.+) account$",
+      "to": "使用你的 $1 账号登录"
+    },
+    {
+      "re": "^Signed in to (.+) once for the organization$",
+      "to": "已为组织登录 $1 一次"
+    },
+    {
+      "re": "^Each member adds their own (.+) API key$",
+      "to": "每位成员添加自己的 $1 API 密钥"
+    },
+    {
+      "re": "^Uses the organization's (.+) API key$",
+      "to": "使用组织的 $1 API 密钥"
+    },
+    {
+      "re": "^Signs in to (.+) after Install$",
+      "to": "安装后登录 $1"
+    },
+    {
+      "re": "^Installed in (.+)$",
+      "to": "已安装在 $1"
+    },
+    {
+      "re": "^Switch on (.+)$",
+      "to": "开启 $1"
+    },
+    {
+      "re": "^Suggest an automation: (.+)$",
+      "to": "建议自动化：$1"
+    },
+    {
+      "re": "^Could not create (.+)$",
+      "to": "无法创建 $1"
+    },
+    {
+      "re": "^Could not open (.+)$",
+      "to": "无法打开 $1"
+    },
+    {
+      "re": "^Could not install (.+)$",
+      "to": "无法安装 $1"
+    },
+    {
+      "re": "^(.+), nothing was installed$",
+      "to": "$1，未安装任何内容"
+    },
+    {
+      "re": "^Nothing was installed, fix the (.+) and try again$",
+      "to": "未安装任何内容，请修复 $1 后重试"
+    },
+    {
+      "re": "^Connects to (.+)$",
+      "to": "连接到 $1"
+    },
+    {
+      "re": "^(\\d+) times$",
+      "to": "$1 次"
+    },
+    {
+      "re": "^(\\d+) automations are created when you install, on or off as set here$",
+      "to": "安装时会创建 $1 个自动化，开启或关闭按此处设置"
+    },
+    {
+      "re": "^Install the (.+) plugin in (.+)$",
+      "to": "将 $1 插件安装到 $2"
+    },
+    {
+      "re": "^Install the (.+) skill in (.+)$",
+      "to": "将 $1 技能安装到 $2"
+    },
+    {
+      "re": "^(.+), listed by Capy$",
+      "to": "$1，由 Capy 列出"
+    },
+    {
+      "re": "^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\\d{1,2})$",
+      "to": "$1$2日"
+    },
+    {
+      "re": "^(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec) (\\d{1,2}), (\\d{4})$",
+      "to": "$3 年 $1$2日"
     }
   ],
   "glossary": {

@@ -37,9 +37,9 @@
 
 - 来源条目：electron-zh-runtime 1981 + Capy-Hans 4123
 - 重叠 key：1338；冲突：662（选 electron-zh-runtime 610，选 Capy-Hans 52）
-- 归一化改写：788；人工覆盖：369 条生效 + 8 条新增；补充高频词条：177 条；`extra.json` 补充：510 条（覆盖 0 条）
+- 归一化改写：788；人工覆盖：369 条生效 + 8 条新增；补充高频词条：177 条；`extra.json` 补充：556 条（覆盖 0 条）
 - 剔除：62 条（见 `rejected.json`）
-- 最终词条：5359 条；规则：142 条（electron-zh-runtime 30，Capy-Hans 42，extra.json 70）
+- 最终词条：5405 条；规则：173 条（electron-zh-runtime 30，Capy-Hans 42，extra.json 101）
 - 冲突明细：`conflicts.json`；合并报告：`merge-report.json`
 
 ## 术语表
