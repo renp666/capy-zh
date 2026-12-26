@@ -11,13 +11,15 @@
 从 [Releases](https://github.com/renp666/capy-zh/releases) 下载 `capy-zh-windows-x64.zip` 并解压，然后：
 
 1. 双击 `install.cmd`（或右键 `install.ps1` → 使用 PowerShell 运行）。
-2. 脚本会把 `capy-zh.exe` 复制到 `%LOCALAPPDATA%\capy-zh\`，并运行 `capy-zh.exe install` 把桌面 / 开始菜单 / 任务栏中指向 `Capy.exe` 的快捷方式重定向到启动器（原目标自动备份）。
-3. 之后双击这些快捷方式，Capy 即以中文界面启动。
+2. 脚本会自动探测 Capy 安装路径（运行中进程、`capy://` 协议、卸载注册表、快捷方式备份、App Paths、默认路径）；找不到时会提示输入或拖入 `Capy.exe`，也可用 `-App "D:\路径\Capy.exe"` 指定。
+3. 脚本会把 `capy-zh.exe` 复制到 `%LOCALAPPDATA%\capy-zh\`，把探测到的 Capy 路径保存到 `%LOCALAPPDATA%\capy-zh\config.json`，并运行 `capy-zh.exe install --app <路径>` 把桌面 / 开始菜单 / 任务栏中指向 `Capy.exe` 的快捷方式重定向到启动器（原目标自动备份，快捷方式参数带 `--app`）。
+4. 之后双击这些快捷方式，Capy 即以中文界面启动。
 
 可选参数：
 
 ```powershell
 .\install.ps1 -Autostart   # 同时安装登录自启
+.\install.ps1 -App "D:\02AgentSoft\Capy\Capy.exe"   # 手动指定 Capy 路径
 ```
 
 也可以手动安装：
@@ -58,7 +60,7 @@ capy-zh --version | --help
 | `--hidden` | 隐藏控制台窗口（快捷方式使用） |
 | `--no-launch` | 不启动 Capy，只接管已开启的调试端口 |
 
-日志：`%LOCALAPPDATA%\capy-zh\logs\capy-zh.log`；状态：`%LOCALAPPDATA%\capy-zh\state.json`。
+日志：`%LOCALAPPDATA%\capy-zh\logs\capy-zh.log`；状态：`%LOCALAPPDATA%\capy-zh\state.json`；配置：`%LOCALAPPDATA%\capy-zh\config.json`（`install` 写入，`uninstall` 清理）。
 
 ## 安全说明
 

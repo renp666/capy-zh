@@ -67,8 +67,11 @@ fn resolve_app(explicit: Option<&str>) -> Result<PathBuf, String> {
     match app::find_capy_app(explicit.map(Path::new)) {
         Some(p) => Ok(p),
         None => Err(match explicit {
-            Some(e) => format!("找不到指定的 Capy: {}", e),
-            None => "找不到 Capy 安装路径，请用 --app 指定 Capy.exe".to_string(),
+            Some(e) => format!(
+                "找不到指定的 Capy: {}。请确认路径指向 Capy.exe，或重新运行 install.ps1 -App \"D:\\路径\\Capy.exe\"",
+                e
+            ),
+            None => "找不到 Capy 安装路径。请用 --app 指定 Capy.exe 的完整路径，或重新运行 install.ps1（可加 -App \"D:\\路径\\Capy.exe\"）指定路径".to_string(),
         }),
     }
 }
@@ -308,10 +311,14 @@ fn cmd_stop(opts: cli::StopOpts) -> Result<u8, String> {
 
 fn cmd_install(opts: cli::InstallOpts) -> Result<u8, String> {
     let app = resolve_app(opts.app.as_deref())?;
+    let cfg = app::config_path();
+    app::save_config_app(&cfg, &app)?;
+    println!("已保存 Capy 路径到：{}", cfg.display());
     let launcher = std::env::current_exe().map_err(|e| format!("无法获取启动器路径: {}", e))?;
     let backup = data_dir().join("shortcut-backup.json");
     let dirs = shortcuts::shortcut_dirs();
     let ops = PsShortcutOps;
+    let args = shortcuts::args_with_app("run --hidden --force", &app);
     let report = shortcuts::install_redirect(
         &ops,
         &dirs,
@@ -319,7 +326,7 @@ fn cmd_install(opts: cli::InstallOpts) -> Result<u8, String> {
         &launcher,
         &backup,
         &shortcuts::desktop_dir(),
-        "run --hidden --force",
+        &args,
     )?;
     println!("扫描 {} 个快捷方式，重定向 {} 个：", report.scanned, report.redirected.len());
     for p in &report.redirected {
@@ -347,6 +354,11 @@ fn cmd_uninstall() -> Result<u8, String> {
     if removed {
         println!("已移除登录自启");
     }
+    let cfg = app::config_path();
+    if cfg.exists() {
+        std::fs::remove_file(&cfg).map_err(|e| format!("删除配置 {} 失败: {}", cfg.display(), e))?;
+        println!("已删除配置：{}", cfg.display());
+    }
     let state_path = data_dir().join("state.json");
     let logger = Logger::new(None, false);
     let res = injector::stop_running(&state_path, None, &logger);
@@ -365,7 +377,8 @@ fn cmd_shortcut(opts: cli::ShortcutOpts) -> Result<u8, String> {
     let name = opts.name.unwrap_or_else(|| "Capy 中文版".to_string());
     let lnk = shortcuts::desktop_dir().join(format!("{}.lnk", name));
     let ops = PsShortcutOps;
-    shortcuts::create_shortcut(&ops, &lnk, &app, &launcher, "run --hidden --force", "启动 Capy 中文版（capy-zh）")?;
+    let args = shortcuts::args_with_app("run --hidden --force", &app);
+    shortcuts::create_shortcut(&ops, &lnk, &app, &launcher, &args, "启动 Capy 中文版（capy-zh）")?;
     println!("已创建快捷方式：{}", lnk.display());
     println!("双击即可经 capy-zh 启动 Capy 并注入中文。");
     Ok(0)

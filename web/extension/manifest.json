@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Capy 简体中文补丁",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Capy 简体中文补丁 / Capy 汉化：让 capy.ai 界面显示简体中文（词典驱动、fail-open、不改 Capy 文件）",
   "homepage_url": "https://github.com/renp666/capy-zh",
   "content_scripts": [

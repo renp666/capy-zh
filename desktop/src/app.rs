@@ -1,3 +1,4 @@
+use std::fs;
 use std::net::TcpListener;
 use std::os::windows::ffi::OsStringExt;
 use std::os::windows::process::CommandExt;
@@ -6,7 +7,8 @@ use std::process::{Child, Command, Stdio};
 use std::time::{Duration, Instant};
 
 use crate::http;
-use crate::util::{expand_env, sleep_ms};
+use crate::json::{self, Json};
+use crate::util::{data_dir, ensure_parent, expand_env, sleep_ms};
 
 const CREATE_NO_WINDOW: u32 = 0x0800_0000;
 const PROCESS_QUERY_LIMITED_INFORMATION: u32 = 0x1000;
@@ -242,17 +244,194 @@ pub fn parse_reg_sz(output: &str) -> Vec<String> {
     out
 }
 
-fn registry_candidates() -> Vec<PathBuf> {
+pub fn parse_reg_sz_raw(output: &str) -> Vec<String> {
     let mut out = Vec::new();
+    for line in output.lines() {
+        if let Some(idx) = line.find("REG_SZ") {
+            let val = line[idx + "REG_SZ".len()..].trim();
+            if !val.is_empty() {
+                out.push(val.to_string());
+            }
+        }
+    }
+    out
+}
+
+pub fn parse_protocol_command(cmd: &str) -> Option<PathBuf> {
+    let cmd = cmd.trim();
+    if cmd.is_empty() {
+        return None;
+    }
+    let raw = if let Some(rest) = cmd.strip_prefix('"') {
+        let end = rest.find('"')?;
+        &rest[..end]
+    } else {
+        let lower = cmd.to_ascii_lowercase();
+        match lower.find(".exe") {
+            Some(idx) => &cmd[..idx + 4],
+            None => cmd.split_whitespace().next()?,
+        }
+    };
+    let expanded = expand_env(raw.trim());
+    let p = PathBuf::from(expanded);
+    if p.as_os_str().is_empty() {
+        None
+    } else {
+        Some(p)
+    }
+}
+
+fn parse_display_icon(val: &str) -> Option<PathBuf> {
+    let v = val.trim();
+    if v.is_empty() {
+        return None;
+    }
+    let unquoted = if let Some(rest) = v.strip_prefix('"') {
+        match rest.find('"') {
+            Some(end) => &rest[..end],
+            None => rest,
+        }
+    } else {
+        v
+    };
+    let path_part = match unquoted.rsplit_once(',') {
+        Some((p, idx)) if !idx.trim().is_empty() && idx.trim().chars().all(|c| c.is_ascii_digit() || c == '-') => p,
+        _ => unquoted,
+    };
+    let expanded = expand_env(path_part.trim());
+    let p = PathBuf::from(expanded);
+    if p.as_os_str().is_empty() {
+        None
+    } else {
+        Some(p)
+    }
+}
+
+#[derive(Default)]
+struct UninstallEntry {
+    display_name: String,
+    display_icon: String,
+    uninstall_string: String,
+}
+
+pub fn parse_uninstall_entries(text: &str) -> Vec<PathBuf> {
+    let mut entries: Vec<UninstallEntry> = Vec::new();
+    let mut cur: Option<UninstallEntry> = None;
+    for line in text.lines() {
+        let trimmed = line.trim();
+        if trimmed.is_empty() {
+            continue;
+        }
+        if trimmed.starts_with("HKEY_") {
+            if let Some(e) = cur.take() {
+                entries.push(e);
+            }
+            cur = Some(UninstallEntry::default());
+            continue;
+        }
+        let e = match cur.as_mut() {
+            Some(e) => e,
+            None => continue,
+        };
+        if let Some(idx) = trimmed.find("REG_SZ") {
+            let name = trimmed[..idx].trim();
+            let val = trimmed[idx + "REG_SZ".len()..].trim();
+            match name {
+                "DisplayName" => e.display_name = val.to_string(),
+                "DisplayIcon" => e.display_icon = val.to_string(),
+                "UninstallString" => e.uninstall_string = val.to_string(),
+                _ => {}
+            }
+        }
+    }
+    if let Some(e) = cur.take() {
+        entries.push(e);
+    }
+    let mut out = Vec::new();
+    for e in entries {
+        if !e.display_name.trim().to_ascii_lowercase().starts_with("capy") {
+            continue;
+        }
+        if let Some(p) = parse_display_icon(&e.display_icon) {
+            out.push(p);
+        }
+        if let Some(uninstaller) = parse_protocol_command(&e.uninstall_string) {
+            if let Some(dir) = uninstaller.parent() {
+                out.push(dir.join("Capy.exe"));
+            }
+        }
+    }
+    out
+}
+
+pub fn parse_shortcut_backup_targets(text: &str) -> Vec<PathBuf> {
+    let v = match json::parse(text) {
+        Ok(v) => v,
+        Err(_) => return Vec::new(),
+    };
+    let arr = match v.as_arr() {
+        Some(a) => a,
+        None => return Vec::new(),
+    };
+    let mut out = Vec::new();
+    for item in arr {
+        if let Some(t) = item.get("target").and_then(|x| x.as_str()) {
+            let t = expand_env(t.trim().trim_matches('"'));
+            if !t.is_empty() {
+                out.push(PathBuf::from(t));
+            }
+        }
+    }
+    out
+}
+
+pub fn canonicalize_path(p: &Path) -> PathBuf {
+    match fs::canonicalize(p) {
+        Ok(c) => {
+            let s = c.to_string_lossy();
+            if let Some(rest) = s.strip_prefix(r"\\?\UNC\") {
+                PathBuf::from(format!(r"\\{}", rest))
+            } else if let Some(rest) = s.strip_prefix(r"\\?\") {
+                PathBuf::from(rest)
+            } else {
+                PathBuf::from(s.as_ref())
+            }
+        }
+        Err(_) => p.to_path_buf(),
+    }
+}
+
+pub fn config_path() -> PathBuf {
+    data_dir().join("config.json")
+}
+
+pub fn load_config_app(path: &Path) -> Option<PathBuf> {
+    let text = fs::read_to_string(path).ok()?;
+    let v = json::parse(&text).ok()?;
+    let app = v.get("app")?.as_str()?.trim();
+    if app.is_empty() {
+        return None;
+    }
+    Some(PathBuf::from(expand_env(app)))
+}
+
+pub fn save_config_app(path: &Path, app: &Path) -> Result<(), String> {
+    ensure_parent(path)?;
+    let obj = json::obj(vec![("app", Json::Str(app.to_string_lossy().into_owned()))]);
+    fs::write(path, obj.stringify()).map_err(|e| format!("写入配置 {} 失败: {}", path.display(), e))
+}
+
+fn protocol_candidates() -> Vec<PathBuf> {
     let keys = [
-        r"HKCU\Software\Microsoft\Windows\CurrentVersion\App Paths\Capy.exe",
-        r"HKLM\Software\Microsoft\Windows\CurrentVersion\App Paths\Capy.exe",
+        r"HKCU\Software\Classes\capy\shell\open\command",
+        r"HKLM\Software\Classes\capy\shell\open\command",
+        r"HKCR\capy\shell\open\command",
     ];
+    let mut out = Vec::new();
     for key in keys {
         if let Some(text) = run_capture("reg", &["query", key, "/ve"]) {
-            for val in parse_reg_sz(&text) {
-                let p = PathBuf::from(expand_env(&val));
-                if p.is_file() {
+            for val in parse_reg_sz_raw(&text) {
+                if let Some(p) = parse_protocol_command(&val) {
                     out.push(p);
                 }
             }
@@ -261,30 +440,82 @@ fn registry_candidates() -> Vec<PathBuf> {
     out
 }
 
-pub fn find_capy_app(explicit: Option<&Path>) -> Option<PathBuf> {
+fn uninstall_candidates() -> Vec<PathBuf> {
+    let keys = [
+        r"HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall",
+        r"HKLM\Software\Microsoft\Windows\CurrentVersion\Uninstall",
+        r"HKLM\Software\WOW6432Node\Microsoft\Windows\CurrentVersion\Uninstall",
+    ];
+    let mut out = Vec::new();
+    for key in keys {
+        if let Some(text) = run_capture("reg", &["query", key, "/s", "/f", "Capy", "/d"]) {
+            out.extend(parse_uninstall_entries(&text));
+        }
+    }
+    out
+}
+
+fn app_paths_candidates() -> Vec<PathBuf> {
+    let mut out = Vec::new();
+    let keys = [
+        r"HKCU\Software\Microsoft\Windows\CurrentVersion\App Paths\Capy.exe",
+        r"HKLM\Software\Microsoft\Windows\CurrentVersion\App Paths\Capy.exe",
+    ];
+    for key in keys {
+        if let Some(text) = run_capture("reg", &["query", key, "/ve"]) {
+            for val in parse_reg_sz(&text) {
+                out.push(PathBuf::from(expand_env(&val)));
+            }
+        }
+    }
+    out
+}
+
+fn default_candidates() -> Vec<PathBuf> {
+    let mut out = Vec::new();
+    if let Ok(local) = std::env::var("LOCALAPPDATA") {
+        out.push(PathBuf::from(&local).join("Programs").join("Capy").join("Capy.exe"));
+        out.push(PathBuf::from(&local).join("Capy").join("Capy.exe"));
+    }
+    if let Ok(pf) = std::env::var("ProgramFiles") {
+        out.push(PathBuf::from(&pf).join("Capy").join("Capy.exe"));
+    }
+    if let Ok(pf86) = std::env::var("ProgramFiles(x86)") {
+        out.push(PathBuf::from(&pf86).join("Capy").join("Capy.exe"));
+    }
+    out
+}
+
+fn first_existing(candidates: Vec<PathBuf>) -> Option<PathBuf> {
+    candidates.into_iter().find(|p| p.is_file())
+}
+
+fn find_capy_app_with_paths(explicit: Option<&Path>, config: &Path, backup: &Path) -> Option<PathBuf> {
     if let Some(p) = explicit {
         return if p.is_file() { Some(p.to_path_buf()) } else { None };
     }
     let mut candidates: Vec<PathBuf> = Vec::new();
-    if let Ok(local) = std::env::var("LOCALAPPDATA") {
-        candidates.push(PathBuf::from(&local).join("Programs").join("Capy").join("Capy.exe"));
-        candidates.push(PathBuf::from(&local).join("Capy").join("Capy.exe"));
-    }
-    if let Ok(pf) = std::env::var("ProgramFiles") {
-        candidates.push(PathBuf::from(&pf).join("Capy").join("Capy.exe"));
-    }
-    if let Ok(pf86) = std::env::var("ProgramFiles(x86)") {
-        candidates.push(PathBuf::from(&pf86).join("Capy").join("Capy.exe"));
+    if let Some(p) = load_config_app(config) {
+        candidates.push(p);
     }
     for pid in running_pids_by_name("Capy.exe") {
         if let Some(p) = process_image_path(pid) {
-            if p.is_file() {
-                candidates.push(p);
-            }
+            candidates.push(p);
         }
     }
-    candidates.extend(registry_candidates());
-    candidates.into_iter().find(|p| p.is_file())
+    candidates.extend(protocol_candidates());
+    candidates.extend(uninstall_candidates());
+    if let Ok(text) = fs::read_to_string(backup) {
+        candidates.extend(parse_shortcut_backup_targets(&text).into_iter().map(|p| canonicalize_path(&p)));
+    }
+    candidates.extend(app_paths_candidates());
+    candidates.extend(default_candidates());
+    first_existing(candidates)
+}
+
+pub fn find_capy_app(explicit: Option<&Path>) -> Option<PathBuf> {
+    let backup = data_dir().join("shortcut-backup.json");
+    find_capy_app_with_paths(explicit, &config_path(), &backup)
 }
 
 pub fn launch_capy(app: &Path, port: u16, extra_args: &[String]) -> Result<Child, String> {
@@ -380,5 +611,146 @@ mod tests {
     fn pid_alive_self_and_bogus() {
         assert!(pid_alive(std::process::id()));
         assert!(!pid_alive(0xFFFF_FFF0));
+    }
+
+    fn temp_root(tag: &str) -> PathBuf {
+        let dir = std::env::temp_dir().join(format!("capy-zh-app-{}-{}", tag, std::process::id()));
+        let _ = fs::remove_dir_all(&dir);
+        fs::create_dir_all(&dir).unwrap();
+        dir
+    }
+
+    #[test]
+    fn parses_protocol_handler_command() {
+        assert_eq!(
+            parse_protocol_command("\"D:\\02AgentSoft\\Capy\\Capy.exe\" \"%1\""),
+            Some(PathBuf::from("D:\\02AgentSoft\\Capy\\Capy.exe"))
+        );
+        assert_eq!(
+            parse_protocol_command("\"C:\\Program Files\\Capy\\Capy.exe\" --flag"),
+            Some(PathBuf::from("C:\\Program Files\\Capy\\Capy.exe"))
+        );
+        assert_eq!(
+            parse_protocol_command("D:\\Apps\\Capy\\Capy.exe \"%1\""),
+            Some(PathBuf::from("D:\\Apps\\Capy\\Capy.exe"))
+        );
+        assert_eq!(
+            parse_protocol_command("D:\\My Apps\\Capy\\Capy.exe --flag"),
+            Some(PathBuf::from("D:\\My Apps\\Capy\\Capy.exe"))
+        );
+        assert_eq!(parse_protocol_command(""), None);
+        assert_eq!(parse_protocol_command("\"unterminated"), None);
+    }
+
+    #[test]
+    fn parses_uninstall_registry_entries() {
+        let text = "\r\nHKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\d89e4b24-4483-56ca-99a8-66fce4abd5aa\r\n    DisplayName    REG_SZ    Capy 0.14.0\r\n    UninstallString    REG_SZ    \"D:\\02AgentSoft\\Capy\\Uninstall Capy.exe\" /currentuser\r\n    DisplayIcon    REG_SZ    D:\\02AgentSoft\\Capy\\Capy.exe,0\r\n\r\nHKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\other\r\n    DisplayName    REG_SZ    Other App\r\n    DisplayIcon    REG_SZ    C:\\Other\\Other.exe,0\r\n\r\nHKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\capy2\r\n    DisplayName    REG_SZ    Capy Beta\r\n    UninstallString    REG_SZ    \"C:\\Program Files\\Capy Beta\\Uninstall Capy.exe\" /S\r\n";
+        let got = parse_uninstall_entries(text);
+        assert_eq!(
+            got,
+            vec![
+                PathBuf::from("D:\\02AgentSoft\\Capy\\Capy.exe"),
+                PathBuf::from("D:\\02AgentSoft\\Capy\\Capy.exe"),
+                PathBuf::from("C:\\Program Files\\Capy Beta\\Capy.exe"),
+            ]
+        );
+    }
+
+    #[test]
+    fn parses_uninstall_display_icon_variants() {
+        assert_eq!(
+            parse_display_icon("\"D:\\Apps\\Capy\\Capy.exe\",0"),
+            Some(PathBuf::from("D:\\Apps\\Capy\\Capy.exe"))
+        );
+        assert_eq!(
+            parse_display_icon("D:\\Apps\\Capy\\Capy.exe"),
+            Some(PathBuf::from("D:\\Apps\\Capy\\Capy.exe"))
+        );
+        assert_eq!(
+            parse_display_icon("D:\\a,b\\Capy.exe,12"),
+            Some(PathBuf::from("D:\\a,b\\Capy.exe"))
+        );
+        assert_eq!(parse_display_icon(""), None);
+    }
+
+    #[test]
+    fn parses_shortcut_backup_targets() {
+        let text = r#"[{"path":"C:\\Users\\u\\Desktop\\Capy.lnk","target":"D:\\02AGEN~1\\Capy\\Capy.exe","args":"","icon":",0","workdir":"D:\\02AGEN~1\\Capy","description":"Capy","window_style":1},{"path":"C:\\Users\\u\\Desktop\\Other.lnk","target":"C:\\Windows\\notepad.exe"}]"#;
+        assert_eq!(
+            parse_shortcut_backup_targets(text),
+            vec![
+                PathBuf::from("D:\\02AGEN~1\\Capy\\Capy.exe"),
+                PathBuf::from("C:\\Windows\\notepad.exe"),
+            ]
+        );
+        assert!(parse_shortcut_backup_targets("not json").is_empty());
+        assert!(parse_shortcut_backup_targets("{}").is_empty());
+    }
+
+    #[test]
+    fn canonicalize_strips_verbatim_prefix() {
+        let root = temp_root("canon");
+        let exe = root.join("Capy.exe");
+        fs::write(&exe, b"").unwrap();
+        let got = canonicalize_path(&exe);
+        assert!(got.is_file());
+        assert!(!got.to_string_lossy().starts_with(r"\\?\"));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn config_roundtrip_and_invalid() {
+        let root = temp_root("config");
+        let cfg = root.join("config.json");
+        assert_eq!(load_config_app(&cfg), None);
+        let app = PathBuf::from("D:\\02AgentSoft\\Capy\\Capy.exe");
+        save_config_app(&cfg, &app).unwrap();
+        assert_eq!(load_config_app(&cfg), Some(app.clone()));
+        let text = fs::read_to_string(&cfg).unwrap();
+        assert!(text.contains("\"app\""));
+        fs::write(&cfg, "{bad").unwrap();
+        assert_eq!(load_config_app(&cfg), None);
+        fs::write(&cfg, "{\"app\":\"  \"}").unwrap();
+        assert_eq!(load_config_app(&cfg), None);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn install_persists_config_and_find_prefers_it() {
+        let root = temp_root("install");
+        let exe = root.join("Capy.exe");
+        fs::write(&exe, b"").unwrap();
+        let cfg = root.join("config.json");
+        let backup = root.join("shortcut-backup.json");
+        save_config_app(&cfg, &exe).unwrap();
+        let found = find_capy_app_with_paths(None, &cfg, &backup);
+        assert_eq!(found, Some(exe.clone()));
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn stale_config_falls_back_to_backup_target() {
+        let root = temp_root("stale");
+        let cfg = root.join("config.json");
+        let backup = root.join("shortcut-backup.json");
+        save_config_app(&cfg, Path::new("Z:\\definitely\\missing\\Capy.exe")).unwrap();
+        let exe = root.join("Capy.exe");
+        fs::write(&exe, b"").unwrap();
+        let backup_text = format!(
+            r#"[{{"path":"C:\\x.lnk","target":"{}"}}]"#,
+            exe.to_string_lossy().replace('\\', "\\\\")
+        );
+        fs::write(&backup, backup_text).unwrap();
+        let mut candidates = Vec::new();
+        if let Some(p) = load_config_app(&cfg) {
+            candidates.push(p);
+        }
+        candidates.extend(
+            parse_shortcut_backup_targets(&fs::read_to_string(&backup).unwrap())
+                .into_iter()
+                .map(|p| canonicalize_path(&p)),
+        );
+        assert_eq!(first_existing(candidates), Some(canonicalize_path(&exe)));
+        let _ = fs::remove_dir_all(&root);
     }
 }

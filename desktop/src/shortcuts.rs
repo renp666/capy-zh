@@ -279,6 +279,19 @@ pub fn find_lnks(dirs: &[PathBuf]) -> Vec<PathBuf> {
     out
 }
 
+pub fn args_with_app(base: &str, app: &Path) -> String {
+    let base = base.trim();
+    if base.split_whitespace().any(|t| t == "--app") {
+        return base.to_string();
+    }
+    let quoted = format!("--app \"{}\"", app.to_string_lossy());
+    if base.is_empty() {
+        quoted
+    } else {
+        format!("{} {}", base, quoted)
+    }
+}
+
 pub fn redirected_info(app: &Path, launcher: &Path, launcher_args: &str) -> ShortcutInfo {
     ShortcutInfo {
         target: launcher.to_string_lossy().into_owned(),
@@ -311,6 +324,7 @@ pub fn install_redirect(
     launcher_args: &str,
 ) -> Result<InstallReport, String> {
     let app_norm = resolve_norm(&app.to_string_lossy());
+    let launcher_norm = resolve_norm(&launcher.to_string_lossy());
     let mut entries = backup_load(backup_path);
     let mut known: HashSet<String> = entries.iter().map(|e| norm_path(&e.path)).collect();
     let lnks = find_lnks(dirs);
@@ -323,21 +337,29 @@ pub fn install_redirect(
             Ok(i) => i,
             Err(_) => continue,
         };
-        if resolve_norm(&info.target) != app_norm {
+        let target_norm = resolve_norm(&info.target);
+        let is_app = target_norm == app_norm;
+        let is_launcher = target_norm == launcher_norm;
+        if !is_app && !is_launcher {
             continue;
         }
         let lnk_str = lnk.to_string_lossy().into_owned();
-        let key = norm_path(&lnk_str);
-        if !known.contains(&key) {
-            entries.push(BackupEntry {
-                path: lnk_str.clone(),
-                info,
-            });
-            known.insert(key);
-            dirty = true;
+        if is_app {
+            let key = norm_path(&lnk_str);
+            if !known.contains(&key) {
+                entries.push(BackupEntry {
+                    path: lnk_str.clone(),
+                    info,
+                });
+                known.insert(key);
+                dirty = true;
+            }
+            ops.write(&lnk, &new_info)?;
+            redirected.push(lnk_str);
+        } else if info != new_info {
+            ops.write(&lnk, &new_info)?;
+            redirected.push(lnk_str);
         }
-        ops.write(&lnk, &new_info)?;
-        redirected.push(lnk_str);
     }
     let mut created = None;
     if redirected.is_empty() {
@@ -389,7 +411,8 @@ pub fn autostart_lnk_path() -> PathBuf {
 }
 
 pub fn autostart_install(ops: &dyn ShortcutOps, lnk_path: &Path, app: &Path, launcher: &Path) -> Result<(), String> {
-    let mut info = redirected_info(app, launcher, "run --hidden --force --autostart");
+    let args = args_with_app("run --hidden --force --autostart", app);
+    let mut info = redirected_info(app, launcher, &args);
     info.description = "登录时自动启动 Capy 中文版（capy-zh）".to_string();
     info.window_style = 7;
     ops.write(lnk_path, &info)
@@ -564,8 +587,49 @@ mod tests {
         autostart_install(&ops, &lnk, &app, &launcher).unwrap();
         let info = ops.get(&lnk).unwrap();
         assert_eq!(info.target, launcher.to_string_lossy());
-        assert_eq!(info.args, "run --hidden --force --autostart");
+        assert_eq!(info.args, "run --hidden --force --autostart --app \"D:\\Apps\\Capy\\Capy.exe\"");
         assert_eq!(info.window_style, 7);
+        let _ = fs::remove_dir_all(&root);
+    }
+
+    #[test]
+    fn args_with_app_appends_once() {
+        let app = Path::new("D:\\02AgentSoft\\Capy\\Capy.exe");
+        assert_eq!(
+            args_with_app("run --hidden --force", app),
+            "run --hidden --force --app \"D:\\02AgentSoft\\Capy\\Capy.exe\""
+        );
+        assert_eq!(args_with_app("", app), "--app \"D:\\02AgentSoft\\Capy\\Capy.exe\"");
+        let once = args_with_app("run --hidden --force", app);
+        assert_eq!(args_with_app(&once, app), once);
+    }
+
+    #[test]
+    fn reinstall_refreshes_already_redirected_shortcut_args() {
+        let root = temp_root("refresh");
+        let desktop = root.join("Desktop");
+        fs::create_dir_all(&desktop).unwrap();
+        let app = PathBuf::from("D:\\Apps\\Capy\\Capy.exe");
+        let launcher = PathBuf::from("D:\\Tools\\capy-zh\\capy-zh.exe");
+        let backup = root.join("backup.json");
+        let lnk = desktop.join("Capy.lnk");
+        fs::write(&lnk, b"").unwrap();
+        let ops = MockOps::new();
+        ops.put(&lnk, "D:\\Apps\\Capy\\Capy.exe");
+        let dirs = vec![desktop.clone()];
+        install_redirect(&ops, &dirs, &app, &launcher, &backup, &desktop, "run --hidden --force").unwrap();
+        assert_eq!(backup_load(&backup).len(), 1);
+        assert_eq!(ops.get(&lnk).unwrap().args, "run --hidden --force");
+
+        let new_args = args_with_app("run --hidden --force", &app);
+        let report = install_redirect(&ops, &dirs, &app, &launcher, &backup, &desktop, &new_args).unwrap();
+        assert_eq!(report.redirected.len(), 1);
+        assert_eq!(ops.get(&lnk).unwrap().args, new_args);
+        assert_eq!(backup_load(&backup).len(), 1);
+        assert_eq!(backup_load(&backup)[0].info.target, "D:\\Apps\\Capy\\Capy.exe");
+
+        let report2 = install_redirect(&ops, &dirs, &app, &launcher, &backup, &desktop, &new_args).unwrap();
+        assert_eq!(report2.redirected.len(), 0);
         let _ = fs::remove_dir_all(&root);
     }
 
