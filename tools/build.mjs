@@ -25,7 +25,7 @@ const DICT_VERSION = DICT.version || "0";
 const ENTRY_COUNT = Object.keys(DICT.exact || {}).length;
 const PATTERN_COUNT = (DICT.patterns || []).length;
 
-const OWNER_REPO = "OWNER/REPO";
+const OWNER_REPO = "renp666/capy-zh";
 const UPDATE_URL = `https://raw.githubusercontent.com/${OWNER_REPO}/main/web/capy-zh.user.js`;
 const HOME_URL = `https://github.com/${OWNER_REPO}`;
 

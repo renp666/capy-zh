@@ -1,16 +1,16 @@
 // ==UserScript==
 // @name         Capy 简体中文补丁
-// @namespace    https://github.com/OWNER/REPO
+// @namespace    https://github.com/renp666/capy-zh
 // @version      0.1.0
 // @description  让 capy.ai 界面显示简体中文（词典驱动、fail-open、不改 Capy 文件）
 // @match        https://capy.ai/*
 // @run-at       document-start
 // @grant        none
 // @noframes
-// @updateURL    https://raw.githubusercontent.com/OWNER/REPO/main/web/capy-zh.user.js
-// @downloadURL  https://raw.githubusercontent.com/OWNER/REPO/main/web/capy-zh.user.js
-// @supportURL   https://github.com/OWNER/REPO/issues
-// @homepageURL  https://github.com/OWNER/REPO
+// @updateURL    https://raw.githubusercontent.com/renp666/capy-zh/main/web/capy-zh.user.js
+// @downloadURL  https://raw.githubusercontent.com/renp666/capy-zh/main/web/capy-zh.user.js
+// @supportURL   https://github.com/renp666/capy-zh/issues
+// @homepageURL  https://github.com/renp666/capy-zh
 // @license      MIT
 // ==/UserScript==
 // Capy 简体中文补丁 — 由 tools/build.mjs 从 core/translator.js + dict/zh-CN.json 生成，请勿手改。

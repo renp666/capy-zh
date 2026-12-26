@@ -39,7 +39,13 @@ fn main() -> ExitCode {
 fn run_command(cmd: Command) -> Result<u8, String> {
     match cmd {
         Command::Version => {
-            println!("capy-zh {} (pack {})", VERSION, pack::PACK_KIND);
+            match pack::PackSource::Embedded.load() {
+                Ok(p) => println!(
+                    "capy-zh {} (pack {}，{} 条词条 / {} 条规则)",
+                    VERSION, pack::PACK_KIND, p.dict_entries, p.rules_count
+                ),
+                Err(_) => println!("capy-zh {} (pack {})", VERSION, pack::PACK_KIND),
+            }
             Ok(0)
         }
         Command::Help => {

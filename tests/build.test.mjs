@@ -55,8 +55,8 @@ test("userscript metadata header", () => {
   assert.match(userscript, /@match\s+https:\/\/capy\.ai\/\*/);
   assert.match(userscript, /@run-at\s+document-start/);
   assert.match(userscript, /@grant\s+none/);
-  assert.match(userscript, /@updateURL\s+https:\/\/raw\.githubusercontent\.com\/OWNER\/REPO\/main\/web\/capy-zh\.user\.js/);
-  assert.match(userscript, /@downloadURL\s+https:\/\/raw\.githubusercontent\.com\/OWNER\/REPO\/main\/web\/capy-zh\.user\.js/);
+  assert.match(userscript, /@updateURL\s+https:\/\/raw\.githubusercontent\.com\/renp666\/capy-zh\/main\/web\/capy-zh\.user\.js/);
+  assert.match(userscript, /@downloadURL\s+https:\/\/raw\.githubusercontent\.com\/renp666\/capy-zh\/main\/web\/capy-zh\.user\.js/);
   assert.match(userscript, /@license\s+MIT/);
   assert.match(userscript, /\/\/ ==\/UserScript==/);
 });
