@@ -5,6 +5,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 import { lintDict } from "../tools/lint-dict.mjs";
+import { loadEngine } from "../tools/load-engine.mjs";
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const DICT_FILE = path.join(ROOT, "dict/zh-CN.json");
@@ -196,4 +197,40 @@ test("source snapshots and license notices are present", () => {
   assert.match(notice, /9139797b231dfe45d9bc8416bccd05f98536818c/);
   assert.match(notice, /3d643e564ef963c6f63e3d936eb3009400a3a7c4/);
   assert.ok(fs.existsSync(path.join(ROOT, "dict/sources/README.md")));
+});
+
+test("extra.json entries and rules are merged", () => {
+  const extra = JSON.parse(fs.readFileSync(path.join(ROOT, "dict/extra.json"), "utf8"));
+  const extraKeys = Object.keys(extra.exact || {});
+  assert.ok(extraKeys.length > 100, `expected curated extra entries, got ${extraKeys.length}`);
+  for (const [k, v] of Object.entries(extra.exact)) {
+    assert.equal(dict.exact[k], v, `extra entry not merged: ${k}`);
+  }
+  assert.ok(Array.isArray(extra.rules) && extra.rules.length > 10);
+  const byRe = new Map(dict.patterns.map((p) => [p.re, p.to]));
+  for (const r of extra.rules) {
+    assert.equal(byRe.get(r.re), r.to, `extra rule not merged: ${r.re}`);
+  }
+});
+
+test("real-route audit strings translate through exact entries and rules", () => {
+  const engine = loadEngine();
+  const lookup = engine.createLookup(dict);
+  const cases = [
+    ["2 running", "2 个运行中"],
+    ["Show 2 more", "再显示 2 个"],
+    ["5 hidden folders", "5 个隐藏文件夹"],
+    ["Version, 1h ago", "版本，1 小时前"],
+    ["Machine, Renp, current checkout", "机器：Renp，当前检出"],
+    ["Settings → Devices → Plugin hooks", "设置 → 设备 → 插件钩子"],
+    ["Every thread in capy-zh", "capy-zh 中的所有线程"],
+    ["Your drive in capy-zh", "你在 capy-zh 中的云盘"],
+    ["Your threads in capy-zh", "你在 capy-zh 中的线程"],
+    ["You in capy-zh", "你在 capy-zh 中"],
+    ["This PC, Renp on win32/x86_64", "这台电脑，Renp（win32/x86_64）"],
+    ["Wednesday, Dec 23, 2026 (Asia/Shanghai), 1 touch", "2026 年 12月 23 日，周三，1 次活动（Asia/Shanghai）"],
+  ];
+  for (const [input, expected] of cases) {
+    assert.equal(lookup.lookup(input), expected, `unexpected translation for ${input}`);
+  }
 });

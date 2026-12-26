@@ -1,0 +1,832 @@
+{
+  "generatedBy": "tools/audit-routes.mjs",
+  "target": "capy://app/captain/jam_01MAM2MJ23QZKP9Z4DJ9E9BYZ2",
+  "attached": true,
+  "routes": 69,
+  "remainingUnique": 52,
+  "remaining": [
+    {
+      "text": "Merge renp666/win-screen-translator#1",
+      "count": 69
+    },
+    {
+      "text": "copy's workspace",
+      "count": 62
+    },
+    {
+      "text": "maju-NO2",
+      "count": 7
+    },
+    {
+      "text": "Superpowers",
+      "count": 3
+    },
+    {
+      "text": "andrew Huang",
+      "count": 2
+    },
+    {
+      "text": "Atharva Mhaske",
+      "count": 2
+    },
+    {
+      "text": "Fuji",
+      "count": 2
+    },
+    {
+      "text": "Google Cloud",
+      "count": 2
+    },
+    {
+      "text": "Holy Night",
+      "count": 2
+    },
+    {
+      "text": "Justin Sun",
+      "count": 2
+    },
+    {
+      "text": "Linear custom",
+      "count": 2
+    },
+    {
+      "text": "NQKX",
+      "count": 2
+    },
+    {
+      "text": "org_01MAHH99E19DTQ3JXY72R7",
+      "count": 2
+    },
+    {
+      "text": "Serena",
+      "count": 2
+    },
+    {
+      "text": "-NO2",
+      "count": 1
+    },
+    {
+      "text": "Agent hours by weekday and hour, Asia/Shanghai, arrow keys move between cells",
+      "count": 1
+    },
+    {
+      "text": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 16 cores",
+      "count": 1
+    },
+    {
+      "text": "CAPY-0",
+      "count": 1
+    },
+    {
+      "text": "CAPY-1",
+      "count": 1
+    },
+    {
+      "text": "capyd_…tju8",
+      "count": 1
+    },
+    {
+      "text": "Catppuccin",
+      "count": 1
+    },
+    {
+      "text": "COP",
+      "count": 1
+    },
+    {
+      "text": "CW",
+      "count": 1
+    },
+    {
+      "text": "Dec 2026",
+      "count": 1
+    },
+    {
+      "text": "Dec 24, 10:35 PM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 24, 10:51 PM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 24, 2:27 PM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 24, 9:35 PM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 24, 9:36 PM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 24, 9:39 PM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 24, 9:49 PM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 25, 10:18 AM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 25, 10:57 AM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 25, 12:22 AM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 25, 12:46 AM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 26, 8:48 AM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 26, 8:50 AM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 26, 9:13 AM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Dec 26, 9:14 AM GMT+8",
+      "count": 1
+    },
+    {
+      "text": "Everforest",
+      "count": 1
+    },
+    {
+      "text": "Evernight",
+      "count": 1
+    },
+    {
+      "text": "Firecrawl",
+      "count": 1
+    },
+    {
+      "text": "Gruvbox",
+      "count": 1
+    },
+    {
+      "text": "MAJU-0",
+      "count": 1
+    },
+    {
+      "text": "MAJU-1",
+      "count": 1
+    },
+    {
+      "text": "Microsoft Windows 11 רҵ�� 10.0.26300",
+      "count": 1
+    },
+    {
+      "text": "Nov 27 – Dec 26",
+      "count": 1
+    },
+    {
+      "text": "OLED",
+      "count": 1
+    },
+    {
+      "text": "org_01MAHH99E19DTQ3JXY72R7NQKX",
+      "count": 1
+    },
+    {
+      "text": "org/org_01MAHH99E19DTQ3JXY72R7NQKX/project/<project id>/thread/",
+      "count": 1
+    },
+    {
+      "text": "SER",
+      "count": 1
+    },
+    {
+      "text": "user_3NsOXEWRbQKak9shV73AHEQgP5e",
+      "count": 1
+    }
+  ],
+  "report": {
+    "/settings/general": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/appearance": {
+      "total": 14,
+      "real": 8,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "OLED",
+        "Catppuccin",
+        "Evernight",
+        "Everforest",
+        "Firecrawl",
+        "Gruvbox"
+      ]
+    },
+    "/settings/appearance/themes": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/profile": {
+      "total": 6,
+      "real": 3,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "user_3NsOXEWRbQKak9shV73AHEQgP5e"
+      ]
+    },
+    "/settings/security": {
+      "total": 7,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/referrals": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/notifications": {
+      "total": 7,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/notifications/email": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/shortcuts": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/models": {
+      "total": 8,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/api": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/devices": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/import": {
+      "total": 6,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/instructions": {
+      "total": 6,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/skills": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/review": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/review/agent-config": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/projects": {
+      "total": 13,
+      "real": 3,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "maju-NO2"
+      ]
+    },
+    "/settings/integrations": {
+      "total": 9,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/github": {
+      "total": 31,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/mcp": {
+      "total": 6,
+      "real": 3,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "Superpowers"
+      ]
+    },
+    "/settings/mcp": {
+      "total": 6,
+      "real": 3,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "Superpowers"
+      ]
+    },
+    "/settings/mcp/marketplace": {
+      "total": 15,
+      "real": 8,
+      "sample": [
+        "Merge renp666/win-screen-translator#1",
+        "Serena",
+        "Linear custom",
+        "Atharva Mhaske",
+        "Holy Night",
+        "Justin Sun",
+        "Fuji",
+        "andrew Huang"
+      ]
+    },
+    "/settings/org/general": {
+      "total": 7,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "CW",
+        "org_01MAHH99E19DTQ3JXY72R7NQKX",
+        "COP"
+      ]
+    },
+    "/settings/org/identity": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/org/issue-states": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/org/members": {
+      "total": 6,
+      "real": 3,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "Dec 2026"
+      ]
+    },
+    "/settings/org/billing": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/org/usage": {
+      "total": 22,
+      "real": 17,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "Dec 25, 12:46 AM GMT+8",
+        "Dec 25, 12:22 AM GMT+8",
+        "Dec 26, 8:50 AM GMT+8",
+        "Dec 24, 9:49 PM GMT+8",
+        "Dec 24, 9:39 PM GMT+8",
+        "Dec 24, 9:35 PM GMT+8",
+        "Dec 24, 9:36 PM GMT+8",
+        "Dec 24, 10:51 PM GMT+8",
+        "Dec 24, 10:35 PM GMT+8",
+        "Dec 26, 9:13 AM GMT+8",
+        "Dec 26, 9:14 AM GMT+8",
+        "Dec 26, 8:48 AM GMT+8",
+        "Dec 25, 10:57 AM GMT+8",
+        "Dec 25, 10:18 AM GMT+8",
+        "Dec 24, 2:27 PM GMT+8"
+      ]
+    },
+    "/settings/org/activity": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "Nov 27 – Dec 26",
+        "Agent hours by weekday and hour, Asia/Shanghai, arrow keys move between cells"
+      ]
+    },
+    "/settings/org/audit-log": {
+      "total": 16,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "Superpowers",
+        "maju-NO2"
+      ]
+    },
+    "/settings/cloud-credentials": {
+      "total": 17,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "Google Cloud",
+        "org_01MAHH99E19DTQ3JXY72R7",
+        "NQKX"
+      ]
+    },
+    "/settings/cloud-credentials/aws": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/cloud-credentials/gcp": {
+      "total": 5,
+      "real": 3,
+      "sample": [
+        "Google Cloud",
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/git": {
+      "total": 6,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/threads": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/experiments": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/volumes": {
+      "total": 11,
+      "real": 3,
+      "sample": [
+        "Merge renp666/win-screen-translator#1",
+        "maju-NO2",
+        "copy's workspace"
+      ]
+    },
+    "/settings/setup-and-snapshots": {
+      "total": 13,
+      "real": 3,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "maju-NO2"
+      ]
+    },
+    "/settings/environment-variables": {
+      "total": 13,
+      "real": 3,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "maju-NO2"
+      ]
+    },
+    "/threads": {
+      "total": 8,
+      "real": 6,
+      "sample": [
+        "Merge renp666/win-screen-translator#1",
+        "CAPY-0",
+        "MAJU-0",
+        "CAPY-1",
+        "MAJU-1",
+        "maju-NO2"
+      ]
+    },
+    "/issues": {
+      "total": 2,
+      "real": 1,
+      "sample": [
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/pulls": {
+      "total": 2,
+      "real": 1,
+      "sample": [
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/automations": {
+      "total": 2,
+      "real": 1,
+      "sample": [
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/drive": {
+      "total": 11,
+      "real": 3,
+      "sample": [
+        "Merge renp666/win-screen-translator#1",
+        "maju-NO2",
+        "copy's workspace"
+      ]
+    },
+    "/explore": {
+      "total": 15,
+      "real": 8,
+      "sample": [
+        "Merge renp666/win-screen-translator#1",
+        "Serena",
+        "Linear custom",
+        "Atharva Mhaske",
+        "Holy Night",
+        "Justin Sun",
+        "Fuji",
+        "andrew Huang"
+      ]
+    },
+    "/new": {
+      "total": 5,
+      "real": 1,
+      "sample": [
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/linear": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/modal": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/paper": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/revyl": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/slack": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/tailscale": {
+      "total": 6,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/cloud-credentials/azure": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/cloud-credentials/oidc": {
+      "total": 14,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "org_01MAHH99E19DTQ3JXY72R7",
+        "NQKX",
+        "org/org_01MAHH99E19DTQ3JXY72R7NQKX/project/<project id>/thread/"
+      ]
+    },
+    "/settings/cloud-credentials/turborepo": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/cloud-credentials/vault": {
+      "total": 5,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/org/docks": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/review/repositories": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/mcp/plugins": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/mcp/shared": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/api-keys": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/keys": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/tokens": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/zdr": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/trust-credentials": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/capy": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/fallback": {
+      "total": 4,
+      "real": 2,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/devices/this": {
+      "total": 25,
+      "real": 7,
+      "sample": [
+        "copy's workspace",
+        "Merge renp666/win-screen-translator#1",
+        "capyd_…tju8",
+        "SER",
+        "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 16 cores",
+        "Microsoft Windows 11 רҵ�� 10.0.26300",
+        "-NO2"
+      ]
+    }
+  }
+}

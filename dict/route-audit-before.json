@@ -1,0 +1,1138 @@
+{
+  "generatedBy": "tools/audit-routes.mjs",
+  "target": "capy://app/captain/jam_01MANBQS0YK6RCG6QA0SDNA5YB",
+  "attached": true,
+  "routes": 69,
+  "remainingUnique": 85,
+  "remaining": [
+    {
+      "text": "Hide crew threads",
+      "count": 69
+    },
+    {
+      "text": "Merge renp666/win-screen-translator#1",
+      "count": 69
+    },
+    {
+      "text": "Show crew threads",
+      "count": 69
+    },
+    {
+      "text": "copy's workspace",
+      "count": 62
+    },
+    {
+      "text": "maju-NO2",
+      "count": 6
+    },
+    {
+      "text": "Don't see a repository?",
+      "count": 3
+    },
+    {
+      "text": "Manage the GitHub installation",
+      "count": 3
+    },
+    {
+      "text": "andrew Huang",
+      "count": 2
+    },
+    {
+      "text": "Atharva Mhaske",
+      "count": 2
+    },
+    {
+      "text": "Disable Superpowers",
+      "count": 2
+    },
+    {
+      "text": "Every thread in capy-zh",
+      "count": 2
+    },
+    {
+      "text": "Every thread in maju-NO2",
+      "count": 2
+    },
+    {
+      "text": "Fuji",
+      "count": 2
+    },
+    {
+      "text": "Google Cloud",
+      "count": 2
+    },
+    {
+      "text": "Holy Night",
+      "count": 2
+    },
+    {
+      "text": "Justin Sun",
+      "count": 2
+    },
+    {
+      "text": "Linear custom",
+      "count": 2
+    },
+    {
+      "text": "NQKX",
+      "count": 2
+    },
+    {
+      "text": "org_01MAHH99E19DTQ3JXY72R7",
+      "count": 2
+    },
+    {
+      "text": "Superpowers",
+      "count": 2
+    },
+    {
+      "text": "This Captain and its crew",
+      "count": 2
+    },
+    {
+      "text": "Your drive in capy-zh",
+      "count": 2
+    },
+    {
+      "text": "Your drive in maju-NO2",
+      "count": 2
+    },
+    {
+      "text": "Your threads in capy-zh",
+      "count": 2
+    },
+    {
+      "text": "Your threads in maju-NO2",
+      "count": 2
+    },
+    {
+      "text": "-NO2",
+      "count": 1
+    },
+    {
+      "text": "A thread not created on this device asks you before Capy uses it; Turn on for this device in that request switches this",
+      "count": 1
+    },
+    {
+      "text": "Add one, and its machines get a token for the audience you choose",
+      "count": 1
+    },
+    {
+      "text": "Add one, and its machines log in to Vault with the role you choose",
+      "count": 1
+    },
+    {
+      "text": "Add one, and its machines sign in as the app registration you choose",
+      "count": 1
+    },
+    {
+      "text": "Add one, and turbo on its machines reads your team's Remote Cache",
+      "count": 1
+    },
+    {
+      "text": "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 16 cores",
+      "count": 1
+    },
+    {
+      "text": "CAPY-0",
+      "count": 1
+    },
+    {
+      "text": "CAPY-1",
+      "count": 1
+    },
+    {
+      "text": "capyd_…tju8",
+      "count": 1
+    },
+    {
+      "text": "Catppuccin",
+      "count": 1
+    },
+    {
+      "text": "Chip",
+      "count": 1
+    },
+    {
+      "text": "Connect your Paper account and Capy can open, read, and edit your design files, with the canvas shown live in the thread as it works",
+      "count": 1
+    },
+    {
+      "text": "COP",
+      "count": 1
+    },
+    {
+      "text": "Copy subject pattern",
+      "count": 1
+    },
+    {
+      "text": "Copy token hint",
+      "count": 1
+    },
+    {
+      "text": "CW",
+      "count": 1
+    },
+    {
+      "text": "Danger",
+      "count": 1
+    },
+    {
+      "text": "Dec 2026",
+      "count": 1
+    },
+    {
+      "text": "Default folder",
+      "count": 1
+    },
+    {
+      "text": "Device description",
+      "count": 1
+    },
+    {
+      "text": "Everforest",
+      "count": 1
+    },
+    {
+      "text": "Evernight",
+      "count": 1
+    },
+    {
+      "text": "Firecrawl",
+      "count": 1
+    },
+    {
+      "text": "Gruvbox",
+      "count": 1
+    },
+    {
+      "text": "Hardware",
+      "count": 1
+    },
+    {
+      "text": "Install it on the accounts holding your private dependencies",
+      "count": 1
+    },
+    {
+      "text": "Install it on the accounts your workspace app already covers",
+      "count": 1
+    },
+    {
+      "text": "Invoice",
+      "count": 1
+    },
+    {
+      "text": "MAJU-0",
+      "count": 1
+    },
+    {
+      "text": "MAJU-1",
+      "count": 1
+    },
+    {
+      "text": "Mention @Capy in a channel to start a thread from that message, with replies, pull request cards, and status posted back to the Slack thread as the work lands",
+      "count": 1
+    },
+    {
+      "text": "Microsoft Windows 11 רҵ�� 10.0.26300",
+      "count": 1
+    },
+    {
+      "text": "No projects use Azure yet",
+      "count": 1
+    },
+    {
+      "text": "No projects use Generic OIDC yet",
+      "count": 1
+    },
+    {
+      "text": "No projects use Turborepo Remote Cache yet",
+      "count": 1
+    },
+    {
+      "text": "No projects use Vault yet",
+      "count": 1
+    },
+    {
+      "text": "Not added to a project",
+      "count": 1
+    },
+    {
+      "text": "Nov 26 – Dec 25",
+      "count": 1
+    },
+    {
+      "text": "Often added with Superpowers",
+      "count": 1
+    },
+    {
+      "text": "OLED",
+      "count": 1
+    },
+    {
+      "text": "Only you, only here",
+      "count": 1
+    },
+    {
+      "text": "Only your threads run on this device; your other threads ask before using it, and teammates ask per thread to message it",
+      "count": 1
+    },
+    {
+      "text": "org_01MAHH99E19DTQ3JXY72R7NQKX",
+      "count": 1
+    },
+    {
+      "text": "org/org_01MAHH99E19DTQ3JXY72R7NQKX/project/<project id>/thread/",
+      "count": 1
+    },
+    {
+      "text": "Organization-wide GitHub access, project membership is shown separately",
+      "count": 1
+    },
+    {
+      "text": "Paired",
+      "count": 1
+    },
+    {
+      "text": "Plugins built in copy's workspace, review what each one does before you add it",
+      "count": 1
+    },
+    {
+      "text": "Power",
+      "count": 1
+    },
+    {
+      "text": "Presence",
+      "count": 1
+    },
+    {
+      "text": "Reviews run on pull requests renp666 authors when the repository and filters allow",
+      "count": 1
+    },
+    {
+      "text": "SER",
+      "count": 1
+    },
+    {
+      "text": "Serena",
+      "count": 1
+    },
+    {
+      "text": "Stops this PC idle-sleeping while a thread is working, lid behavior follows your power settings",
+      "count": 1
+    },
+    {
+      "text": "Targets",
+      "count": 1
+    },
+    {
+      "text": "This PC, Renp on win32/x86_64",
+      "count": 1
+    },
+    {
+      "text": "user_3NsOXEWRbQKak9shV73AHEQgP5e",
+      "count": 1
+    },
+    {
+      "text": "What this PC shares",
+      "count": 1
+    },
+    {
+      "text": "Who can run on, message, and control this device; requests arrive in each thread",
+      "count": 1
+    },
+    {
+      "text": "You in capy-zh",
+      "count": 1
+    }
+  ],
+  "report": {
+    "/settings/general": {
+      "total": 7,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/appearance": {
+      "total": 16,
+      "real": 10,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "OLED",
+        "Catppuccin",
+        "Evernight",
+        "Everforest",
+        "Firecrawl",
+        "Gruvbox"
+      ]
+    },
+    "/settings/appearance/themes": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/profile": {
+      "total": 8,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "user_3NsOXEWRbQKak9shV73AHEQgP5e"
+      ]
+    },
+    "/settings/security": {
+      "total": 9,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/referrals": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/notifications": {
+      "total": 9,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/notifications/email": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/shortcuts": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/models": {
+      "total": 10,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/api": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/devices": {
+      "total": 7,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/import": {
+      "total": 8,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/instructions": {
+      "total": 10,
+      "real": 6,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "You in capy-zh",
+        "Only you, only here"
+      ]
+    },
+    "/settings/skills": {
+      "total": 7,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/review": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/review/agent-config": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/projects": {
+      "total": 18,
+      "real": 7,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "maju-NO2",
+        "Don't see a repository?",
+        "Manage the GitHub installation"
+      ]
+    },
+    "/settings/integrations": {
+      "total": 11,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/github": {
+      "total": 37,
+      "real": 8,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Install it on the accounts holding your private dependencies",
+        "Install it on the accounts your workspace app already covers",
+        "Organization-wide GitHub access, project membership is shown separately",
+        "Not added to a project"
+      ]
+    },
+    "/settings/integrations/mcp": {
+      "total": 9,
+      "real": 6,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Superpowers",
+        "Disable Superpowers"
+      ]
+    },
+    "/settings/mcp": {
+      "total": 9,
+      "real": 6,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Superpowers",
+        "Disable Superpowers"
+      ]
+    },
+    "/settings/mcp/marketplace": {
+      "total": 16,
+      "real": 9,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Holy Night",
+        "Justin Sun",
+        "Linear custom",
+        "Atharva Mhaske",
+        "Fuji",
+        "andrew Huang"
+      ]
+    },
+    "/settings/org/general": {
+      "total": 9,
+      "real": 7,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "CW",
+        "org_01MAHH99E19DTQ3JXY72R7NQKX",
+        "COP"
+      ]
+    },
+    "/settings/org/identity": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/org/issue-states": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/org/members": {
+      "total": 8,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Dec 2026"
+      ]
+    },
+    "/settings/org/billing": {
+      "total": 7,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Invoice"
+      ]
+    },
+    "/settings/org/usage": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/org/activity": {
+      "total": 7,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Nov 26 – Dec 25"
+      ]
+    },
+    "/settings/org/audit-log": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/cloud-credentials": {
+      "total": 19,
+      "real": 7,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Google Cloud",
+        "org_01MAHH99E19DTQ3JXY72R7",
+        "NQKX"
+      ]
+    },
+    "/settings/cloud-credentials/aws": {
+      "total": 7,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/cloud-credentials/gcp": {
+      "total": 7,
+      "real": 5,
+      "sample": [
+        "Google Cloud",
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/git": {
+      "total": 8,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/threads": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/experiments": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/volumes": {
+      "total": 20,
+      "real": 12,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "This Captain and its crew",
+        "Every thread in capy-zh",
+        "Your drive in capy-zh",
+        "Your threads in capy-zh",
+        "maju-NO2",
+        "Every thread in maju-NO2",
+        "Your drive in maju-NO2",
+        "Your threads in maju-NO2",
+        "copy's workspace"
+      ]
+    },
+    "/settings/setup-and-snapshots": {
+      "total": 19,
+      "real": 7,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "maju-NO2",
+        "Don't see a repository?",
+        "Manage the GitHub installation"
+      ]
+    },
+    "/settings/environment-variables": {
+      "total": 19,
+      "real": 7,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "maju-NO2",
+        "Don't see a repository?",
+        "Manage the GitHub installation"
+      ]
+    },
+    "/threads": {
+      "total": 10,
+      "real": 8,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "CAPY-0",
+        "MAJU-0",
+        "CAPY-1",
+        "MAJU-1",
+        "maju-NO2"
+      ]
+    },
+    "/issues": {
+      "total": 4,
+      "real": 3,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/pulls": {
+      "total": 4,
+      "real": 3,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/automations": {
+      "total": 4,
+      "real": 3,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/drive": {
+      "total": 20,
+      "real": 12,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "This Captain and its crew",
+        "Every thread in capy-zh",
+        "Your drive in capy-zh",
+        "Your threads in capy-zh",
+        "maju-NO2",
+        "Every thread in maju-NO2",
+        "Your drive in maju-NO2",
+        "Your threads in maju-NO2",
+        "copy's workspace"
+      ]
+    },
+    "/explore": {
+      "total": 18,
+      "real": 11,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Serena",
+        "Often added with Superpowers",
+        "Linear custom",
+        "Atharva Mhaske",
+        "Holy Night",
+        "Justin Sun",
+        "Fuji",
+        "andrew Huang"
+      ]
+    },
+    "/new": {
+      "total": 7,
+      "real": 3,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/linear": {
+      "total": 7,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/modal": {
+      "total": 7,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/paper": {
+      "total": 7,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Connect your Paper account and Capy can open, read, and edit your design files, with the canvas shown live in the thread as it works"
+      ]
+    },
+    "/settings/integrations/revyl": {
+      "total": 7,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/integrations/slack": {
+      "total": 8,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Mention @Capy in a channel to start a thread from that message, with replies, pull request cards, and status posted back to the Slack thread as the work lands"
+      ]
+    },
+    "/settings/integrations/tailscale": {
+      "total": 8,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/cloud-credentials/azure": {
+      "total": 9,
+      "real": 6,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "No projects use Azure yet",
+        "Add one, and its machines sign in as the app registration you choose"
+      ]
+    },
+    "/settings/cloud-credentials/oidc": {
+      "total": 20,
+      "real": 11,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Targets",
+        "No projects use Generic OIDC yet",
+        "Add one, and its machines get a token for the audience you choose",
+        "org_01MAHH99E19DTQ3JXY72R7",
+        "NQKX",
+        "org/org_01MAHH99E19DTQ3JXY72R7NQKX/project/<project id>/thread/",
+        "Copy subject pattern"
+      ]
+    },
+    "/settings/cloud-credentials/turborepo": {
+      "total": 8,
+      "real": 6,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "No projects use Turborepo Remote Cache yet",
+        "Add one, and turbo on its machines reads your team's Remote Cache"
+      ]
+    },
+    "/settings/cloud-credentials/vault": {
+      "total": 9,
+      "real": 6,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "No projects use Vault yet",
+        "Add one, and its machines log in to Vault with the role you choose"
+      ]
+    },
+    "/settings/org/docks": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/review/repositories": {
+      "total": 7,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Reviews run on pull requests renp666 authors when the repository and filters allow"
+      ]
+    },
+    "/settings/mcp/plugins": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/mcp/shared": {
+      "total": 7,
+      "real": 5,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Plugins built in copy's workspace, review what each one does before you add it"
+      ]
+    },
+    "/settings/api-keys": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/keys": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/tokens": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/zdr": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/trust-credentials": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/capy": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/fallback": {
+      "total": 6,
+      "real": 4,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1"
+      ]
+    },
+    "/settings/devices/this": {
+      "total": 42,
+      "real": 24,
+      "sample": [
+        "copy's workspace",
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Device description",
+        "This PC, Renp on win32/x86_64",
+        "Presence",
+        "Paired",
+        "capyd_…tju8",
+        "Copy token hint",
+        "Power",
+        "Stops this PC idle-sleeping while a thread is working, lid behavior follows your power settings",
+        "Hardware",
+        "SER",
+        "Chip",
+        "AMD Ryzen 7 7840HS w/ Radeon 780M Graphics, 16 cores",
+        "Microsoft Windows 11 רҵ�� 10.0.26300",
+        "Who can run on, message, and control this device; requests arrive in each thread",
+        "Only your threads run on this device; your other threads ask before using it, and teammates ask per thread to message it",
+        "A thread not created on this device asks you before Capy uses it; Turn on for this device in that request switches this"
+      ]
+    }
+  }
+}

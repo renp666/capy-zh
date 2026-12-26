@@ -1,0 +1,87 @@
+{
+  "generatedBy": "tools/audit-routes.mjs",
+  "target": "capy://app/captain/jam_01MAM2MJ23QZKP9Z4DJ9E9BYZ2",
+  "attached": true,
+  "routes": 1,
+  "remainingUnique": 14,
+  "remaining": [
+    {
+      "text": ".capy",
+      "count": 1
+    },
+    {
+      "text": "Ad",
+      "count": 1
+    },
+    {
+      "text": "Add natural lip sync to your app with sync-3 and our Python or TypeScript SDK.",
+      "count": 1
+    },
+    {
+      "text": "admin / 123456",
+      "count": 1
+    },
+    {
+      "text": "APIMart",
+      "count": 1
+    },
+    {
+      "text": "Cloudflare FLUX",
+      "count": 1
+    },
+    {
+      "text": "FFmpeg 6.1.1",
+      "count": 1
+    },
+    {
+      "text": "Jellyfish",
+      "count": 1
+    },
+    {
+      "text": "LocalMiniDrama",
+      "count": 1
+    },
+    {
+      "text": "MAJU-6",
+      "count": 1
+    },
+    {
+      "text": "Merge renp666/win-screen-translator#1",
+      "count": 1
+    },
+    {
+      "text": "MOSS-MOVA-1",
+      "count": 1
+    },
+    {
+      "text": "sync-3: the lipsync model for your app",
+      "count": 1
+    },
+    {
+      "text": "Toonflow-app",
+      "count": 1
+    }
+  ],
+  "report": {
+    "/captain/jam_01MAM2MJ23QZKP9Z4DJ9E9BYZ2": {
+      "total": 43,
+      "real": 14,
+      "sample": [
+        "Merge renp666/win-screen-translator#1",
+        "Toonflow-app",
+        "LocalMiniDrama",
+        "Jellyfish",
+        "admin / 123456",
+        "MOSS-MOVA-1",
+        "Cloudflare FLUX",
+        "sync-3: the lipsync model for your app",
+        "Ad",
+        "Add natural lip sync to your app with sync-3 and our Python or TypeScript SDK.",
+        ".capy",
+        "MAJU-6",
+        "APIMart",
+        "FFmpeg 6.1.1"
+      ]
+    }
+  }
+}

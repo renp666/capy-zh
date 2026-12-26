@@ -1,7 +1,8 @@
 # 词典来源与许可说明（LICENSE-NOTICE）
 
 本目录的 `zh-CN.json` 由 `tools/merge-dicts.mjs` 从以下两份 MIT 许可的社区词典合并生成，
-并补充了少量 Capy 0.13.2 界面高频词条与人工校对覆盖项。合并结果同样以 MIT 许可发布。
+并补充了 Capy 0.13.2/0.13.3 界面高频词条、人工校对覆盖项，以及 `dict/extra.json` 中
+根据真实路由审计与渲染器候选扫描人工整理的词条和规则。合并结果同样以 MIT 许可发布。
 
 ## 来源 1：electron-zh-runtime
 
@@ -36,9 +37,9 @@
 
 - 来源条目：electron-zh-runtime 1981 + Capy-Hans 4123
 - 重叠 key：1338；冲突：662（选 electron-zh-runtime 610，选 Capy-Hans 52）
-- 归一化改写：788；人工覆盖：369 条生效 + 8 条新增；补充高频词条：177 条
+- 归一化改写：788；人工覆盖：369 条生效 + 8 条新增；补充高频词条：177 条；`extra.json` 补充：510 条（覆盖 0 条）
 - 剔除：62 条（见 `rejected.json`）
-- 最终词条：4849 条；规则：72 条（electron-zh-runtime 30，Capy-Hans 42）
+- 最终词条：5359 条；规则：142 条（electron-zh-runtime 30，Capy-Hans 42，extra.json 70）
 - 冲突明细：`conflicts.json`；合并报告：`merge-report.json`
 
 ## 术语表

@@ -1,0 +1,107 @@
+{
+  "generatedBy": "tools/audit-routes.mjs",
+  "target": "capy://app/captain/jam_01MANBQS0YK6RCG6QA0SDNA5YB",
+  "attached": true,
+  "routes": 1,
+  "remainingUnique": 18,
+  "remaining": [
+    {
+      "text": ".capy",
+      "count": 1
+    },
+    {
+      "text": "1 running",
+      "count": 1
+    },
+    {
+      "text": "5 hidden folders",
+      "count": 1
+    },
+    {
+      "text": "Ad",
+      "count": 1
+    },
+    {
+      "text": "Close pane",
+      "count": 1
+    },
+    {
+      "text": "Collapse activity details",
+      "count": 1
+    },
+    {
+      "text": "Deploy a GPU in under 30 seconds",
+      "count": 1
+    },
+    {
+      "text": "Expand pane",
+      "count": 1
+    },
+    {
+      "text": "Hide crew threads",
+      "count": 1
+    },
+    {
+      "text": "Machine, Renp, current checkout",
+      "count": 1
+    },
+    {
+      "text": "Merge renp666/win-screen-translator#1",
+      "count": 1
+    },
+    {
+      "text": "Only me",
+      "count": 1
+    },
+    {
+      "text": "Resize panes side by side",
+      "count": 1
+    },
+    {
+      "text": "Runpod: Pods for training, Serverless with sub-200ms cold starts. Pay by the hour or by the second.",
+      "count": 1
+    },
+    {
+      "text": "Settings → Devices → Plugin hooks",
+      "count": 1
+    },
+    {
+      "text": "Show crew threads",
+      "count": 1
+    },
+    {
+      "text": "Show files",
+      "count": 1
+    },
+    {
+      "text": "Version, 1h ago",
+      "count": 1
+    }
+  ],
+  "report": {
+    "/captain/jam_01MANBQS0YK6RCG6QA0SDNA5YB": {
+      "total": 32,
+      "real": 18,
+      "sample": [
+        "Hide crew threads",
+        "Show crew threads",
+        "Merge renp666/win-screen-translator#1",
+        "Expand pane",
+        "Only me",
+        "Settings → Devices → Plugin hooks",
+        "Collapse activity details",
+        "1 running",
+        "Deploy a GPU in under 30 seconds",
+        "Ad",
+        "Runpod: Pods for training, Serverless with sub-200ms cold starts. Pay by the hour or by the second.",
+        "Machine, Renp, current checkout",
+        "Close pane",
+        "Show files",
+        ".capy",
+        "5 hidden folders",
+        "Version, 1h ago",
+        "Resize panes side by side"
+      ]
+    }
+  }
+}

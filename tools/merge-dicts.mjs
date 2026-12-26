@@ -31,6 +31,7 @@ const arg = (name, fallback) => {
 };
 const EZR_DIR = path.resolve(arg("--ezr-dir", path.join(ROOT, "dict/sources/electron-zh-runtime")));
 const HANS_DIR = path.resolve(arg("--hans-dir", path.join(ROOT, "dict/sources/Capy-Hans")));
+const EXTRA_FILE = path.resolve(arg("--extra", path.join(ROOT, "dict/extra.json")));
 const DICT_VERSION = "2026.12.25";
 
 const norm = (s) => String(s).replace(/\s+/g, " ").trim();
@@ -838,8 +839,8 @@ const HANS_RULE_TEMPLATES = [
   ["^(\\d[\\d,]*%) vs last period$", "较上周期 $1"],
   ["^vs last period$", "较上周期"],
   ["^(\\d[\\d.]*)\\s*\\/\\s*(\\d[\\d.]*)\\s*(GB|MB|TB)$", "$1 / $2 $3"],
-  ["^(\\d[\\d,]*)\\s+touches? in (\\d+) days?$", "$2 天内 $1 次活动"],
-  ["^touches in (\\d+) days?$", "$1 天内的活动"],
+  ["^(\\d[\\d,]*)\\s+touch(?:es)? in (\\d+) days?$", "$2 天内 $1 次活动"],
+  ["^touch(?:es)? in (\\d+) days?$", "$1 天内的活动"],
   ["^Paired device · (.+)$", "已配对设备 · $1"],
   ["^Machine, (.+), worktree$", "机器：$1，工作树"],
   ["^(.+), worktree$", "$1，工作树"],
@@ -915,7 +916,7 @@ function loadSource(dir, label) {
   return { map, stats: { entries: Object.keys(raw).length, usable: map.size, identities, empty, duplicates } };
 }
 
-function buildPatterns(ezrRules) {
+function buildPatterns(ezrRules, extraRules = []) {
   const seen = new Set();
   const out = [];
   const add = (re, to, source) => {
@@ -926,14 +927,20 @@ function buildPatterns(ezrRules) {
   };
   for (const r of ezrRules) {
     if (!Array.isArray(r) || r.length !== 2) continue;
+    // `touches?` only matches "touches"; fix it to match both "touch" and "touches".
+    const re = r[0].replace(/touches\?/g, "touch(?:es)?");
     // Improve spacing in the weekday/date activity rule.
     if (r[0].startsWith("^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday),")) {
-      add(r[0], "$4 年 $2 $3 日，$1，$6 次活动（$5）", "ezr");
+      add(re, "$4 年 $2 $3 日，$1，$6 次活动（$5）", "ezr");
     } else {
-      add(r[0], r[1], "ezr");
+      add(re, r[1], "ezr");
     }
   }
   for (const [re, to] of HANS_RULE_TEMPLATES) add(re, to, "hans");
+  for (const r of extraRules) {
+    if (!r || typeof r !== "object") continue;
+    add(r.re, r.to, "extra");
+  }
   return out;
 }
 
@@ -941,6 +948,9 @@ function main() {
   const ezr = loadSource(EZR_DIR, "electron-zh-runtime");
   const hans = loadSource(HANS_DIR, "Capy-Hans");
   const ezrRules = readJson(path.join(EZR_DIR, "rules.json"));
+  const extra = fs.existsSync(EXTRA_FILE) ? readJson(EXTRA_FILE) : { exact: {}, rules: [] };
+  const extraExact = extra.exact && typeof extra.exact === "object" && !Array.isArray(extra.exact) ? extra.exact : {};
+  const extraRules = Array.isArray(extra.rules) ? extra.rules : [];
 
   const keys = [...new Set([...ezr.map.keys(), ...hans.map.keys()])].sort((a, b) => a.localeCompare(b, "en"));
   const exact = {};
@@ -1052,6 +1062,23 @@ function main() {
       stats.extraAdded++;
     }
   }
+  // Add curated entries from dict/extra.json (real-route audit + candidate scan).
+  stats.extraFileAdded = 0;
+  stats.extraFileOverridden = 0;
+  for (const [rawKey, rawValue] of Object.entries(extraExact)) {
+    if (typeof rawValue !== "string" || !rawValue.trim()) continue;
+    const key = norm(rawKey);
+    if (!key || key === norm(rawValue)) continue;
+    if (!(key in exact)) {
+      exact[key] = rawValue.trim();
+      chosenSource.set(key, "extra");
+      stats.extraFileAdded++;
+    } else if (chosenSource.get(key) === "extra") {
+      exact[key] = rawValue.trim();
+      chosenSource.set(key, "extra");
+      stats.extraFileOverridden++;
+    }
+  }
 
   // Update conflict records with final chosen value after normalisation/overrides.
   for (const c of conflicts) {
@@ -1068,7 +1095,7 @@ function main() {
   for (const key of Object.keys(exact).sort((a, b) => a.localeCompare(b, "en"))) sortedExact[key] = exact[key];
   stats.finalExact = Object.keys(sortedExact).length;
 
-  const patterns = buildPatterns(ezrRules);
+  const patterns = buildPatterns(ezrRules, extraRules);
   const dict = {
     version: DICT_VERSION,
     exact: sortedExact,
@@ -1110,6 +1137,7 @@ function main() {
       total: patterns.length,
       fromEzr: patterns.filter((p) => p.source === "ezr").length,
       fromHans: patterns.filter((p) => p.source === "hans").length,
+      fromExtra: patterns.filter((p) => p.source === "extra").length,
       skippedHans: SKIPPED_HANS_RULES,
     },
     glossary: GLOSSARY,
@@ -1119,7 +1147,8 @@ function main() {
   const notice = `# 词典来源与许可说明（LICENSE-NOTICE）
 
 本目录的 \`zh-CN.json\` 由 \`tools/merge-dicts.mjs\` 从以下两份 MIT 许可的社区词典合并生成，
-并补充了少量 Capy 0.13.2 界面高频词条与人工校对覆盖项。合并结果同样以 MIT 许可发布。
+并补充了 Capy 0.13.2/0.13.3 界面高频词条、人工校对覆盖项，以及 \`dict/extra.json\` 中
+根据真实路由审计与渲染器候选扫描人工整理的词条和规则。合并结果同样以 MIT 许可发布。
 
 ## 来源 1：electron-zh-runtime
 
@@ -1154,9 +1183,9 @@ function main() {
 
 - 来源条目：electron-zh-runtime ${ezr.stats.entries} + Capy-Hans ${hans.stats.entries}
 - 重叠 key：${stats.overlap}；冲突：${stats.conflicts}（选 electron-zh-runtime ${stats.conflictChosenEzr}，选 Capy-Hans ${stats.conflictChosenHans}）
-- 归一化改写：${stats.normalized}；人工覆盖：${stats.overridesApplied} 条生效 + ${stats.overridesAdded} 条新增；补充高频词条：${stats.extraAdded} 条
+- 归一化改写：${stats.normalized}；人工覆盖：${stats.overridesApplied} 条生效 + ${stats.overridesAdded} 条新增；补充高频词条：${stats.extraAdded} 条；\`extra.json\` 补充：${stats.extraFileAdded} 条（覆盖 ${stats.extraFileOverridden} 条）
 - 剔除：${stats.rejected} 条（见 \`rejected.json\`）
-- 最终词条：${stats.finalExact} 条；规则：${patterns.length} 条（electron-zh-runtime ${report.patterns.fromEzr}，Capy-Hans ${report.patterns.fromHans}）
+- 最终词条：${stats.finalExact} 条；规则：${patterns.length} 条（electron-zh-runtime ${report.patterns.fromEzr}，Capy-Hans ${report.patterns.fromHans}，extra.json ${report.patterns.fromExtra}）
 - 冲突明细：\`conflicts.json\`；合并报告：\`merge-report.json\`
 
 ## 术语表

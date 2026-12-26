@@ -4,10 +4,10 @@
   "filesScanned": 1057,
   "dictVersion": "2026.12.25",
   "total": 9220,
-  "exact": 4127,
-  "pattern": 64,
-  "miss": 5029,
-  "hitRate": 45.5,
+  "exact": 4617,
+  "pattern": 93,
+  "miss": 4510,
+  "hitRate": 51.1,
   "missing": [
     {
       "text": "Windows",
@@ -106,10 +106,6 @@
       "count": 3
     },
     {
-      "text": "Included in comp",
-      "count": 3
-    },
-    {
       "text": "INT",
       "count": 3
     },
@@ -143,10 +139,6 @@
     },
     {
       "text": "The argument must be a React element, but you passed",
-      "count": 3
-    },
-    {
-      "text": "Went back",
       "count": 3
     },
     {
@@ -198,22 +190,6 @@
       "count": 2
     },
     {
-      "text": "1 day",
-      "count": 2
-    },
-    {
-      "text": "1 person",
-      "count": 2
-    },
-    {
-      "text": "1 variable saved",
-      "count": 2
-    },
-    {
-      "text": "1 year",
-      "count": 2
-    },
-    {
       "text": "12 px",
       "count": 2
     },
@@ -234,31 +210,11 @@
       "count": 2
     },
     {
-      "text": "30 days",
-      "count": 2
-    },
-    {
       "text": "300 millis",
       "count": 2
     },
     {
       "text": "500 millis",
-      "count": 2
-    },
-    {
-      "text": "90 days",
-      "count": 2
-    },
-    {
-      "text": "A member",
-      "count": 2
-    },
-    {
-      "text": "A team id is a UUID, not the key shown in Linear",
-      "count": 2
-    },
-    {
-      "text": "A thread",
       "count": 2
     },
     {
@@ -282,63 +238,11 @@
       "count": 2
     },
     {
-      "text": "Add certificate",
-      "count": 2
-    },
-    {
-      "text": "Add channel",
-      "count": 2
-    },
-    {
-      "text": "Add condition",
-      "count": 2
-    },
-    {
-      "text": "Add credits from $5",
-      "count": 2
-    },
-    {
-      "text": "Add header",
-      "count": 2
-    },
-    {
-      "text": "Add instructions",
-      "count": 2
-    },
-    {
-      "text": "Add model",
-      "count": 2
-    },
-    {
-      "text": "Add more",
-      "count": 2
-    },
-    {
-      "text": "Add to comment",
-      "count": 2
-    },
-    {
-      "text": "Add to favorites",
-      "count": 2
-    },
-    {
-      "text": "Alert",
-      "count": 2
-    },
-    {
       "text": "Alias",
       "count": 2
     },
     {
-      "text": "All emoji",
-      "count": 2
-    },
-    {
       "text": "Allowed",
-      "count": 2
-    },
-    {
-      "text": "Already added",
       "count": 2
     },
     {
@@ -354,23 +258,7 @@
       "count": 2
     },
     {
-      "text": "Android phone",
-      "count": 2
-    },
-    {
       "text": "archive, folder, box",
-      "count": 2
-    },
-    {
-      "text": "Archived only",
-      "count": 2
-    },
-    {
-      "text": "Attachment no longer available",
-      "count": 2
-    },
-    {
-      "text": "Authentication",
       "count": 2
     },
     {
@@ -382,31 +270,11 @@
       "count": 2
     },
     {
-      "text": "Automation unavailable",
-      "count": 2
-    },
-    {
       "text": "Baked",
       "count": 2
     },
     {
       "text": "Baseten",
-      "count": 2
-    },
-    {
-      "text": "Billing interval",
-      "count": 2
-    },
-    {
-      "text": "Bills this thread to your organization's Capy credits, as it would if the owner chose it",
-      "count": 2
-    },
-    {
-      "text": "Block and disconnect",
-      "count": 2
-    },
-    {
-      "text": "Build started",
       "count": 2
     },
     {
@@ -418,10 +286,6 @@
       "count": 2
     },
     {
-      "text": "Cancel move to",
-      "count": 2
-    },
-    {
       "text": "Cancelled",
       "count": 2
     },
@@ -430,83 +294,11 @@
       "count": 2
     },
     {
-      "text": "Capy could not confirm your authenticator, try verifying again",
-      "count": 2
-    },
-    {
-      "text": "Capy didn't approve this version",
-      "count": 2
-    },
-    {
-      "text": "Capy keeps retrying",
-      "count": 2
-    },
-    {
       "text": "capy-<project id>",
       "count": 2
     },
     {
-      "text": "Card form unavailable, try again",
-      "count": 2
-    },
-    {
-      "text": "Change avatar",
-      "count": 2
-    },
-    {
-      "text": "Change icon",
-      "count": 2
-    },
-    {
-      "text": "Change password",
-      "count": 2
-    },
-    {
-      "text": "Change project icon",
-      "count": 2
-    },
-    {
-      "text": "Check",
-      "count": 2
-    },
-    {
       "text": "Checkbox",
-      "count": 2
-    },
-    {
-      "text": "Checked CI on",
-      "count": 2
-    },
-    {
-      "text": "Checked out drive version",
-      "count": 2
-    },
-    {
-      "text": "Checking CI on",
-      "count": 2
-    },
-    {
-      "text": "Checking out drive version",
-      "count": 2
-    },
-    {
-      "text": "Checkout",
-      "count": 2
-    },
-    {
-      "text": "Choose a team",
-      "count": 2
-    },
-    {
-      "text": "Choose folder",
-      "count": 2
-    },
-    {
-      "text": "Choose someone else",
-      "count": 2
-    },
-    {
-      "text": "Click to pin, drag to box",
       "count": 2
     },
     {
@@ -518,83 +310,7 @@
       "count": 2
     },
     {
-      "text": "Close pane",
-      "count": 2
-    },
-    {
       "text": "commandMenu.toggle",
-      "count": 2
-    },
-    {
-      "text": "Compact at (organization default)",
-      "count": 2
-    },
-    {
-      "text": "Compact at (your threads)",
-      "count": 2
-    },
-    {
-      "text": "Comped by Capy",
-      "count": 2
-    },
-    {
-      "text": "Completing your subscription",
-      "count": 2
-    },
-    {
-      "text": "Completing your workspace connection",
-      "count": 2
-    },
-    {
-      "text": "Component",
-      "count": 2
-    },
-    {
-      "text": "Conditions",
-      "count": 2
-    },
-    {
-      "text": "Configured model",
-      "count": 2
-    },
-    {
-      "text": "Confirmed held drive deletions",
-      "count": 2
-    },
-    {
-      "text": "Convert to draft",
-      "count": 2
-    },
-    {
-      "text": "Copy image",
-      "count": 2
-    },
-    {
-      "text": "Copy report",
-      "count": 2
-    },
-    {
-      "text": "Could not add instructions",
-      "count": 2
-    },
-    {
-      "text": "Could not add person",
-      "count": 2
-    },
-    {
-      "text": "Could not copy details",
-      "count": 2
-    },
-    {
-      "text": "Could not create skill",
-      "count": 2
-    },
-    {
-      "text": "Could not decline",
-      "count": 2
-    },
-    {
-      "text": "Could not file thread",
       "count": 2
     },
     {
@@ -602,107 +318,7 @@
       "count": 2
     },
     {
-      "text": "Could not open storage",
-      "count": 2
-    },
-    {
-      "text": "Could not remove access",
-      "count": 2
-    },
-    {
-      "text": "Could not remove person",
-      "count": 2
-    },
-    {
-      "text": "Could not rename folder",
-      "count": 2
-    },
-    {
-      "text": "Could not share",
-      "count": 2
-    },
-    {
-      "text": "Could not switch model",
-      "count": 2
-    },
-    {
-      "text": "Could not unlink thread",
-      "count": 2
-    },
-    {
-      "text": "Could not upload",
-      "count": 2
-    },
-    {
-      "text": "Couldn't load machines",
-      "count": 2
-    },
-    {
-      "text": "Counts as two-step verification",
-      "count": 2
-    },
-    {
-      "text": "Covers all",
-      "count": 2
-    },
-    {
-      "text": "Created at",
-      "count": 2
-    },
-    {
-      "text": "Created automation",
-      "count": 2
-    },
-    {
-      "text": "Created tag",
-      "count": 2
-    },
-    {
-      "text": "Credit purchase failed",
-      "count": 2
-    },
-    {
-      "text": "Daily",
-      "count": 2
-    },
-    {
-      "text": "Daily OSS allowance used",
-      "count": 2
-    },
-    {
-      "text": "Danger",
-      "count": 2
-    },
-    {
       "text": "Deadline",
-      "count": 2
-    },
-    {
-      "text": "Default placement",
-      "count": 2
-    },
-    {
-      "text": "Delete Backspace",
-      "count": 2
-    },
-    {
-      "text": "Delete draft",
-      "count": 2
-    },
-    {
-      "text": "Deleted automation",
-      "count": 2
-    },
-    {
-      "text": "Deleted folder",
-      "count": 2
-    },
-    {
-      "text": "Deleted review context",
-      "count": 2
-    },
-    {
-      "text": "Deleted tag",
       "count": 2
     },
     {
@@ -710,51 +326,7 @@
       "count": 2
     },
     {
-      "text": "Desktop context menu",
-      "count": 2
-    },
-    {
-      "text": "Desktop open",
-      "count": 2
-    },
-    {
-      "text": "Details copied",
-      "count": 2
-    },
-    {
-      "text": "Device unavailable",
-      "count": 2
-    },
-    {
       "text": "devices, macbook, iphone, phone, connected",
-      "count": 2
-    },
-    {
-      "text": "Disconnected MCP credential",
-      "count": 2
-    },
-    {
-      "text": "Disconnecting, retry if this stalls",
-      "count": 2
-    },
-    {
-      "text": "Dismiss announcement",
-      "count": 2
-    },
-    {
-      "text": "Dismiss notification",
-      "count": 2
-    },
-    {
-      "text": "Drive is full, files from this turn were not saved",
-      "count": 2
-    },
-    {
-      "text": "Edit rule",
-      "count": 2
-    },
-    {
-      "text": "Edit state",
       "count": 2
     },
     {
@@ -763,10 +335,6 @@
     },
     {
       "text": "Emojis",
-      "count": 2
-    },
-    {
-      "text": "Enabled repositories",
       "count": 2
     },
     {
@@ -782,31 +350,11 @@
       "count": 2
     },
     {
-      "text": "Enter a name",
-      "count": 2
-    },
-    {
       "text": "Entity ID",
       "count": 2
     },
     {
       "text": "Esc",
-      "count": 2
-    },
-    {
-      "text": "Events",
-      "count": 2
-    },
-    {
-      "text": "Everyone in the org",
-      "count": 2
-    },
-    {
-      "text": "Expand file",
-      "count": 2
-    },
-    {
-      "text": "Expand pane",
       "count": 2
     },
     {
@@ -826,23 +374,7 @@
       "count": 2
     },
     {
-      "text": "Extra high",
-      "count": 2
-    },
-    {
       "text": "FAN-12",
-      "count": 2
-    },
-    {
-      "text": "File deleted",
-      "count": 2
-    },
-    {
-      "text": "Finish",
-      "count": 2
-    },
-    {
-      "text": "First review tier",
       "count": 2
     },
     {
@@ -850,27 +382,7 @@
       "count": 2
     },
     {
-      "text": "Free on Capy",
-      "count": 2
-    },
-    {
-      "text": "Free, supported by ads",
-      "count": 2
-    },
-    {
       "text": "From",
-      "count": 2
-    },
-    {
-      "text": "From the app's SSO tab",
-      "count": 2
-    },
-    {
-      "text": "GitHub connected",
-      "count": 2
-    },
-    {
-      "text": "GitHub refused",
       "count": 2
     },
     {
@@ -878,15 +390,7 @@
       "count": 2
     },
     {
-      "text": "Given / When / Then",
-      "count": 2
-    },
-    {
       "text": "Goals",
-      "count": 2
-    },
-    {
-      "text": "Going forward",
       "count": 2
     },
     {
@@ -894,27 +398,7 @@
       "count": 2
     },
     {
-      "text": "Has thread",
-      "count": 2
-    },
-    {
-      "text": "Header",
-      "count": 2
-    },
-    {
-      "text": "Hide files",
-      "count": 2
-    },
-    {
       "text": "Hooks",
-      "count": 2
-    },
-    {
-      "text": "Host",
-      "count": 2
-    },
-    {
-      "text": "If it keeps happening, reach out to",
       "count": 2
     },
     {
@@ -922,15 +406,7 @@
       "count": 2
     },
     {
-      "text": "Imported key",
-      "count": 2
-    },
-    {
       "text": "Importing",
-      "count": 2
-    },
-    {
-      "text": "Included in your plan",
       "count": 2
     },
     {
@@ -942,31 +418,7 @@
       "count": 2
     },
     {
-      "text": "Installation unavailable",
-      "count": 2
-    },
-    {
-      "text": "Installed dependencies",
-      "count": 2
-    },
-    {
-      "text": "Installing dependencies",
-      "count": 2
-    },
-    {
-      "text": "Instruction",
-      "count": 2
-    },
-    {
       "text": "Invalid regexp expression in \"",
-      "count": 2
-    },
-    {
-      "text": "Invalid response from Linear",
-      "count": 2
-    },
-    {
-      "text": "Invoice",
       "count": 2
     },
     {
@@ -982,14 +434,6 @@
       "count": 2
     },
     {
-      "text": "Key rejected",
-      "count": 2
-    },
-    {
-      "text": "Keys",
-      "count": 2
-    },
-    {
       "text": "Left",
       "count": 2
     },
@@ -998,51 +442,11 @@
       "count": 2
     },
     {
-      "text": "Listed operations",
-      "count": 2
-    },
-    {
-      "text": "Listed subagents",
-      "count": 2
-    },
-    {
-      "text": "Listing operations",
-      "count": 2
-    },
-    {
-      "text": "Listing subagents",
-      "count": 2
-    },
-    {
       "text": "Live",
       "count": 2
     },
     {
-      "text": "Loading builds",
-      "count": 2
-    },
-    {
-      "text": "Loading emoji",
-      "count": 2
-    },
-    {
-      "text": "Loading reviewers",
-      "count": 2
-    },
-    {
       "text": "lock, private",
-      "count": 2
-    },
-    {
-      "text": "Looked up",
-      "count": 2
-    },
-    {
-      "text": "Looking up",
-      "count": 2
-    },
-    {
-      "text": "Looking up tool docs",
       "count": 2
     },
     {
@@ -1054,27 +458,7 @@
       "count": 2
     },
     {
-      "text": "Made with Capy",
-      "count": 2
-    },
-    {
-      "text": "Managed",
-      "count": 2
-    },
-    {
-      "text": "Mark ready for review",
-      "count": 2
-    },
-    {
-      "text": "Memory detail",
-      "count": 2
-    },
-    {
       "text": "MenuRadioGroup",
-      "count": 2
-    },
-    {
-      "text": "Merge when checks pass",
       "count": 2
     },
     {
@@ -1102,131 +486,11 @@
       "count": 2
     },
     {
-      "text": "Modal credentials verified",
-      "count": 2
-    },
-    {
-      "text": "Move failed",
-      "count": 2
-    },
-    {
-      "text": "Moved to cloud",
-      "count": 2
-    },
-    {
-      "text": "Moved to device",
-      "count": 2
-    },
-    {
-      "text": "Moved to dock",
-      "count": 2
-    },
-    {
-      "text": "Moved workspace",
-      "count": 2
-    },
-    {
-      "text": "Moved workspace to cloud",
-      "count": 2
-    },
-    {
-      "text": "Moving workspace",
-      "count": 2
-    },
-    {
-      "text": "Moving workspace to cloud",
-      "count": 2
-    },
-    {
-      "text": "My workspace",
-      "count": 2
-    },
-    {
-      "text": "Name is required",
-      "count": 2
-    },
-    {
-      "text": "Name saved",
-      "count": 2
-    },
-    {
-      "text": "Needs support review",
-      "count": 2
-    },
-    {
-      "text": "New goal",
-      "count": 2
-    },
-    {
-      "text": "Newest first",
-      "count": 2
-    },
-    {
       "text": "NL",
       "count": 2
     },
     {
-      "text": "No change yet",
-      "count": 2
-    },
-    {
-      "text": "No commands",
-      "count": 2
-    },
-    {
-      "text": "No due date",
-      "count": 2
-    },
-    {
-      "text": "No microphone found",
-      "count": 2
-    },
-    {
-      "text": "No owner",
-      "count": 2
-    },
-    {
-      "text": "No passkey was created",
-      "count": 2
-    },
-    {
-      "text": "No passkey was used",
-      "count": 2
-    },
-    {
-      "text": "No review needed",
-      "count": 2
-    },
-    {
-      "text": "No startup entries",
-      "count": 2
-    },
-    {
-      "text": "No triggers configured",
-      "count": 2
-    },
-    {
-      "text": "No unread threads",
-      "count": 2
-    },
-    {
-      "text": "Not accepted",
-      "count": 2
-    },
-    {
-      "text": "Not kept across reload",
-      "count": 2
-    },
-    {
-      "text": "Oldest first",
-      "count": 2
-    },
-    {
       "text": "Olive Hay",
-      "count": 2
-    },
-    {
-      "text": "Only people added",
       "count": 2
     },
     {
@@ -1238,27 +502,7 @@
       "count": 2
     },
     {
-      "text": "Org key only",
-      "count": 2
-    },
-    {
-      "text": "Organization created",
-      "count": 2
-    },
-    {
-      "text": "Organization dock",
-      "count": 2
-    },
-    {
-      "text": "Out of usage",
-      "count": 2
-    },
-    {
       "text": "Outdated",
-      "count": 2
-    },
-    {
-      "text": "Owned by",
       "count": 2
     },
     {
@@ -1274,35 +518,7 @@
       "count": 2
     },
     {
-      "text": "Passwords must match",
-      "count": 2
-    },
-    {
-      "text": "Paused at your cap",
-      "count": 2
-    },
-    {
-      "text": "Permissions",
-      "count": 2
-    },
-    {
-      "text": "Phone asleep",
-      "count": 2
-    },
-    {
-      "text": "Pixel grid",
-      "count": 2
-    },
-    {
       "text": "Placement",
-      "count": 2
-    },
-    {
-      "text": "Plan change failed",
-      "count": 2
-    },
-    {
-      "text": "Platform default",
       "count": 2
     },
     {
@@ -1310,27 +526,11 @@
       "count": 2
     },
     {
-      "text": "Plugins, skills and themes for Capy",
-      "count": 2
-    },
-    {
       "text": "Pool",
       "count": 2
     },
     {
-      "text": "Posted to",
-      "count": 2
-    },
-    {
-      "text": "Posting to",
-      "count": 2
-    },
-    {
       "text": "Principal",
-      "count": 2
-    },
-    {
-      "text": "Private project",
       "count": 2
     },
     {
@@ -1342,39 +542,7 @@
       "count": 2
     },
     {
-      "text": "Published",
-      "count": 2
-    },
-    {
-      "text": "Pull guide",
-      "count": 2
-    },
-    {
-      "text": "Pull request opened",
-      "count": 2
-    },
-    {
-      "text": "Purchase didn't go through",
-      "count": 2
-    },
-    {
-      "text": "Push",
-      "count": 2
-    },
-    {
-      "text": "Put Capy to work",
-      "count": 2
-    },
-    {
       "text": "Question",
-      "count": 2
-    },
-    {
-      "text": "Ran a command",
-      "count": 2
-    },
-    {
-      "text": "Ran a shell loop",
       "count": 2
     },
     {
@@ -1382,23 +550,7 @@
       "count": 2
     },
     {
-      "text": "Reacted with",
-      "count": 2
-    },
-    {
-      "text": "Reacting with",
-      "count": 2
-    },
-    {
-      "text": "Read drive history",
-      "count": 2
-    },
-    {
       "text": "Read-write",
-      "count": 2
-    },
-    {
-      "text": "Reading drive history",
       "count": 2
     },
     {
@@ -1406,15 +558,7 @@
       "count": 2
     },
     {
-      "text": "Receipt emails",
-      "count": 2
-    },
-    {
       "text": "Refills",
-      "count": 2
-    },
-    {
-      "text": "Refresh to retry",
       "count": 2
     },
     {
@@ -1422,75 +566,7 @@
       "count": 2
     },
     {
-      "text": "Remove access",
-      "count": 2
-    },
-    {
-      "text": "Remove for everyone",
-      "count": 2
-    },
-    {
-      "text": "Remove from this list",
-      "count": 2
-    },
-    {
-      "text": "Remove pool",
-      "count": 2
-    },
-    {
-      "text": "Removed from crew",
-      "count": 2
-    },
-    {
-      "text": "Removed phone",
-      "count": 2
-    },
-    {
-      "text": "Rename failed",
-      "count": 2
-    },
-    {
-      "text": "Reopen pull request",
-      "count": 2
-    },
-    {
-      "text": "Repository root",
-      "count": 2
-    },
-    {
-      "text": "Request declined",
-      "count": 2
-    },
-    {
-      "text": "Restore panes",
-      "count": 2
-    },
-    {
-      "text": "Revealed MCP secret",
-      "count": 2
-    },
-    {
-      "text": "Review it before claiming",
-      "count": 2
-    },
-    {
-      "text": "Revoked device access",
-      "count": 2
-    },
-    {
       "text": "Revyl",
-      "count": 2
-    },
-    {
-      "text": "Roll back",
-      "count": 2
-    },
-    {
-      "text": "Rollback",
-      "count": 2
-    },
-    {
-      "text": "Rotate token",
       "count": 2
     },
     {
@@ -1498,75 +574,11 @@
       "count": 2
     },
     {
-      "text": "Running a command",
-      "count": 2
-    },
-    {
-      "text": "Running a script",
-      "count": 2
-    },
-    {
-      "text": "Running a shell loop",
-      "count": 2
-    },
-    {
-      "text": "Runs",
-      "count": 2
-    },
-    {
-      "text": "Runs on Capy's cloud and bills cloud machine time when no dock can place the thread",
-      "count": 2
-    },
-    {
-      "text": "Save & next",
-      "count": 2
-    },
-    {
-      "text": "Save changes before automating",
-      "count": 2
-    },
-    {
-      "text": "Save view",
-      "count": 2
-    },
-    {
-      "text": "Script failed",
-      "count": 2
-    },
-    {
       "text": "Scripts",
       "count": 2
     },
     {
-      "text": "Search actions…",
-      "count": 2
-    },
-    {
-      "text": "Search emoji",
-      "count": 2
-    },
-    {
       "text": "Seen",
-      "count": 2
-    },
-    {
-      "text": "Select repositories",
-      "count": 2
-    },
-    {
-      "text": "Selected projects",
-      "count": 2
-    },
-    {
-      "text": "Send 1 answer",
-      "count": 2
-    },
-    {
-      "text": "Series in this chart",
-      "count": 2
-    },
-    {
-      "text": "Server key",
       "count": 2
     },
     {
@@ -1578,27 +590,7 @@
       "count": 2
     },
     {
-      "text": "Show files",
-      "count": 2
-    },
-    {
-      "text": "Show findings",
-      "count": 2
-    },
-    {
-      "text": "Sign out, then sign in to Capy with your passkey to continue",
-      "count": 2
-    },
-    {
       "text": "Since",
-      "count": 2
-    },
-    {
-      "text": "Single sign-on and passkeys",
-      "count": 2
-    },
-    {
-      "text": "Skill created",
       "count": 2
     },
     {
@@ -1606,19 +598,7 @@
       "count": 2
     },
     {
-      "text": "Smaller tiers",
-      "count": 2
-    },
-    {
       "text": "sparkle, star, ai",
-      "count": 2
-    },
-    {
-      "text": "Sponsored allowance used",
-      "count": 2
-    },
-    {
-      "text": "Standard tokens",
       "count": 2
     },
     {
@@ -1634,39 +614,7 @@
       "count": 2
     },
     {
-      "text": "Switch all",
-      "count": 2
-    },
-    {
-      "text": "Switch to",
-      "count": 2
-    },
-    {
-      "text": "Switched tabs",
-      "count": 2
-    },
-    {
-      "text": "Switching tabs",
-      "count": 2
-    },
-    {
-      "text": "Taking a screenshot",
-      "count": 2
-    },
-    {
       "text": "Target",
-      "count": 2
-    },
-    {
-      "text": "Templates",
-      "count": 2
-    },
-    {
-      "text": "Temporarily unavailable",
-      "count": 2
-    },
-    {
-      "text": "The audience your vendor expects, unique in this organization",
       "count": 2
     },
     {
@@ -1674,23 +622,7 @@
       "count": 2
     },
     {
-      "text": "The JWT auth role machines log in with, one per project so another project's setup never replaces it",
-      "count": 2
-    },
-    {
-      "text": "The skill's folder name",
-      "count": 2
-    },
-    {
-      "text": "The stream disconnected",
-      "count": 2
-    },
-    {
       "text": "Theme pages",
-      "count": 2
-    },
-    {
-      "text": "Thread title",
       "count": 2
     },
     {
@@ -1698,15 +630,7 @@
       "count": 2
     },
     {
-      "text": "Trace",
-      "count": 2
-    },
-    {
       "text": "undeclared status code",
-      "count": 2
-    },
-    {
-      "text": "Unpublish",
       "count": 2
     },
     {
@@ -1714,35 +638,7 @@
       "count": 2
     },
     {
-      "text": "Update required",
-      "count": 2
-    },
-    {
-      "text": "Updated automation",
-      "count": 2
-    },
-    {
-      "text": "Updated review context",
-      "count": 2
-    },
-    {
-      "text": "Updated review thread on",
-      "count": 2
-    },
-    {
       "text": "Updates",
-      "count": 2
-    },
-    {
-      "text": "Updating review thread on",
-      "count": 2
-    },
-    {
-      "text": "Upload failed: network error",
-      "count": 2
-    },
-    {
-      "text": "Upload storage failed",
       "count": 2
     },
     {
@@ -1766,22 +662,6 @@
       "count": 2
     },
     {
-      "text": "Use a Capy model",
-      "count": 2
-    },
-    {
-      "text": "Use a passkey",
-      "count": 2
-    },
-    {
-      "text": "Use your authenticator app",
-      "count": 2
-    },
-    {
-      "text": "Using a reset",
-      "count": 2
-    },
-    {
       "text": "Value expected",
       "count": 2
     },
@@ -1790,27 +670,7 @@
       "count": 2
     },
     {
-      "text": "View review chat",
-      "count": 2
-    },
-    {
-      "text": "Waiting on you",
-      "count": 2
-    },
-    {
-      "text": "Wake phone",
-      "count": 2
-    },
-    {
-      "text": "Wake to start a fresh one, 5 minutes prepaid",
-      "count": 2
-    },
-    {
       "text": "Wallpaper",
-      "count": 2
-    },
-    {
-      "text": "Warnings",
       "count": 2
     },
     {
@@ -1818,23 +678,7 @@
       "count": 2
     },
     {
-      "text": "Web app",
-      "count": 2
-    },
-    {
-      "text": "Went forward",
-      "count": 2
-    },
-    {
-      "text": "Where the JWT auth method is enabled, use a mount only Capy uses, its config trusts Capy's issuer alone",
-      "count": 2
-    },
-    {
       "text": "Withdraw",
-      "count": 2
-    },
-    {
-      "text": "X.509 Certificate",
       "count": 2
     },
     {
@@ -1847,22 +691,6 @@
     },
     {
       "text": "YAML: unexpected end of the stream within a flow collection",
-      "count": 2
-    },
-    {
-      "text": "You attached",
-      "count": 2
-    },
-    {
-      "text": "You review",
-      "count": 2
-    },
-    {
-      "text": "Your endpoint failed",
-      "count": 2
-    },
-    {
-      "text": "Your threads",
       "count": 2
     },
     {
@@ -1899,10 +727,6 @@
     },
     {
       "text": ", 'SPACELIST', 'ICON', 'CLASS', 'NODE_DSTART', 'NODE_ID'",
-      "count": 1
-    },
-    {
-      "text": ", @ to mention, / for commands",
       "count": 1
     },
     {
@@ -2390,15 +1214,7 @@
       "count": 1
     },
     {
-      "text": "0 left",
-      "count": 1
-    },
-    {
       "text": "0 millis",
-      "count": 1
-    },
-    {
-      "text": "0 of 0",
       "count": 1
     },
     {
@@ -2410,63 +1226,7 @@
       "count": 1
     },
     {
-      "text": "1 banked reset left",
-      "count": 1
-    },
-    {
-      "text": "1 device can sign",
-      "count": 1
-    },
-    {
-      "text": "1 earlier version",
-      "count": 1
-    },
-    {
-      "text": "1 file not searched",
-      "count": 1
-    },
-    {
-      "text": "1 hidden folder",
-      "count": 1
-    },
-    {
-      "text": "1 invitation sent",
-      "count": 1
-    },
-    {
       "text": "1 is the largest. Defaults to 2.",
-      "count": 1
-    },
-    {
-      "text": "1 line changed",
-      "count": 1
-    },
-    {
-      "text": "1 repository",
-      "count": 1
-    },
-    {
-      "text": "1 selected",
-      "count": 1
-    },
-    {
-      "text": "1 session",
-      "count": 1
-    },
-    {
-      "text": "1 setting to confirm",
-      "count": 1
-    },
-    {
-      "text": "1 standing setting",
-      "count": 1
-    },
-    {
-      "text": "1 thread grant",
-      "count": 1
-    },
-    {
-      "text": "1% standard",
       "count": 1
     },
     {
@@ -2475,10 +1235,6 @@
     },
     {
       "text": "13.5px 13.5px, 100% 100%",
-      "count": 1
-    },
-    {
-      "text": "14 more days",
       "count": 1
     },
     {
@@ -2558,19 +1314,7 @@
       "count": 1
     },
     {
-      "text": "30 more days",
-      "count": 1
-    },
-    {
       "text": "300px 0px",
-      "count": 1
-    },
-    {
-      "text": "320 others default",
-      "count": 1
-    },
-    {
-      "text": "38 passed",
       "count": 1
     },
     {
@@ -2590,19 +1334,7 @@
       "count": 1
     },
     {
-      "text": "7 days",
-      "count": 1
-    },
-    {
-      "text": "7 more days",
-      "count": 1
-    },
-    {
       "text": "72px \"",
-      "count": 1
-    },
-    {
-      "text": "80% of context",
       "count": 1
     },
     {
@@ -2638,31 +1370,7 @@
       "count": 1
     },
     {
-      "text": "A build is running",
-      "count": 1
-    },
-    {
-      "text": "A Captain",
-      "count": 1
-    },
-    {
-      "text": "A Captain's crew stays in its own project",
-      "count": 1
-    },
-    {
-      "text": "A Captains-first sidebar",
-      "count": 1
-    },
-    {
       "text": "A check box with a label. Keep checked in useState.",
-      "count": 1
-    },
-    {
-      "text": "A coding agent that takes a task from the web app, Slack, Linear, or the API and opens the pull request",
-      "count": 1
-    },
-    {
-      "text": "A crew thread",
       "count": 1
     },
     {
@@ -2670,19 +1378,7 @@
       "count": 1
     },
     {
-      "text": "A deleted automation",
-      "count": 1
-    },
-    {
-      "text": "A deleted project",
-      "count": 1
-    },
-    {
       "text": "A dropdown that picks one option. Keep its value in useState.",
-      "count": 1
-    },
-    {
-      "text": "A faster web app",
       "count": 1
     },
     {
@@ -2694,19 +1390,7 @@
       "count": 1
     },
     {
-      "text": "A finished thread opens at rest, and the rows you're reading stay on screen while a thread settles",
-      "count": 1
-    },
-    {
-      "text": "A finished thread rings like this, click to open settings",
-      "count": 1
-    },
-    {
       "text": "A free model such as MiMo-V2.6 Pro runs on This Mac for an organization with no plan, without opening the paywall",
-      "count": 1
-    },
-    {
-      "text": "A green “Review complete” check means the review finished, even if findings are open",
       "count": 1
     },
     {
@@ -2766,27 +1450,7 @@
       "count": 1
     },
     {
-      "text": "A newer version of these files from the drive, and the changes that come with it, cannot reach",
-      "count": 1
-    },
-    {
       "text": "A newer version,",
-      "count": 1
-    },
-    {
-      "text": "A notification when a thread finishes or needs you, with sounds and filters on the **Notifications** page",
-      "count": 1
-    },
-    {
-      "text": "A passkey on your account isn't trusted yet, trust or remove it in Security",
-      "count": 1
-    },
-    {
-      "text": "A password or email code alone signs you in again, and your authenticator app and recovery codes stop working",
-      "count": 1
-    },
-    {
-      "text": "A persistent Captain steers a swarm in isolated VMs, checks every run, and flags key calls",
       "count": 1
     },
     {
@@ -2806,15 +1470,7 @@
       "count": 1
     },
     {
-      "text": "A reset covers the main Codex limit, not this model's own, no reset used",
-      "count": 1
-    },
-    {
       "text": "A run of text.",
-      "count": 1
-    },
-    {
-      "text": "A secret you enter in the plugin's settings",
       "count": 1
     },
     {
@@ -2834,10 +1490,6 @@
       "count": 1
     },
     {
-      "text": "A sidebar that opens on your Captains, a model picker with favorites, threads that move between your computers, and SAML single sign-on",
-      "count": 1
-    },
-    {
       "text": "A small icon.",
       "count": 1
     },
@@ -2846,19 +1498,7 @@
       "count": 1
     },
     {
-      "text": "A store every member's plugin reads and writes, one for the organization",
-      "count": 1
-    },
-    {
-      "text": "A store every member's plugin reads and writes, one per project",
-      "count": 1
-    },
-    {
       "text": "A table. Cells are text, numbers, or one small element.",
-      "count": 1
-    },
-    {
-      "text": "A teammate",
       "count": 1
     },
     {
@@ -2866,31 +1506,7 @@
       "count": 1
     },
     {
-      "text": "A theme carries its colors, dashboard background, and effect, and your appearance follows you to every device",
-      "count": 1
-    },
-    {
-      "text": "A thread runs in a linked folder on your Mac or Windows PC, with your own git credentials",
-      "count": 1
-    },
-    {
       "text": "A thread takes about 32 GB",
-      "count": 1
-    },
-    {
-      "text": "A thread that moved to the cloud can move back with **Return to** your device in the machine menu",
-      "count": 1
-    },
-    {
-      "text": "A thread wakes on CI results, review comments, and merges on its pull requests",
-      "count": 1
-    },
-    {
-      "text": "A thread's child agents are now called subagents in the app, the CLI, Slack, and the docs",
-      "count": 1
-    },
-    {
-      "text": "A transfer is awaiting confirmation, check it before starting another",
       "count": 1
     },
     {
@@ -2899,10 +1515,6 @@
     },
     {
       "text": "A vertical list, usually of Row children.",
-      "count": 1
-    },
-    {
-      "text": "A visitor experiment names its site path, and only a visitor experiment does",
       "count": 1
     },
     {
@@ -2934,63 +1546,7 @@
       "count": 1
     },
     {
-      "text": "About $",
-      "count": 1
-    },
-    {
-      "text": "About 60% less built-in prompt per thread, one card for everything Capy needs from you, computer use on Mac and Linux, and clearer retries",
-      "count": 1
-    },
-    {
       "text": "About the GitHub status check",
-      "count": 1
-    },
-    {
-      "text": "Absolute path",
-      "count": 1
-    },
-    {
-      "text": "Accepted dock consent",
-      "count": 1
-    },
-    {
-      "text": "Accepted invitation",
-      "count": 1
-    },
-    {
-      "text": "Access incomplete",
-      "count": 1
-    },
-    {
-      "text": "Access incomplete, update access to grant both Canvas permissions",
-      "count": 1
-    },
-    {
-      "text": "Access list unavailable",
-      "count": 1
-    },
-    {
-      "text": "Access lost",
-      "count": 1
-    },
-    {
-      "text": "Access requested",
-      "count": 1
-    },
-    {
-      "text": "Account deleted",
-      "count": 1
-    },
-    {
-      "text": "Account wallpapers support JPEG, PNG, and WebP",
-      "count": 1
-    },
-    {
-      "text": "Accounts",
-      "count": 1
-    },
-    {
-      "text": "Acquisition handoff failed",
       "count": 1
     },
     {
@@ -3006,51 +1562,7 @@
       "count": 1
     },
     {
-      "text": "Act → Sense → Respond",
-      "count": 1
-    },
-    {
-      "text": "Acted on pull request",
-      "count": 1
-    },
-    {
-      "text": "Action failed",
-      "count": 1
-    },
-    {
-      "text": "Action needed",
-      "count": 1
-    },
-    {
-      "text": "Active instruction",
-      "count": 1
-    },
-    {
       "text": "Ad",
-      "count": 1
-    },
-    {
-      "text": "Add @",
-      "count": 1
-    },
-    {
-      "text": "Add a branch filter",
-      "count": 1
-    },
-    {
-      "text": "Add a certificate",
-      "count": 1
-    },
-    {
-      "text": "Add a conclusion filter",
-      "count": 1
-    },
-    {
-      "text": "Add a dock and connect it from a Docker host, then members pick it in the Machine menu",
-      "count": 1
-    },
-    {
-      "text": "Add a plugin from the **Marketplace**, and its MCP servers and skills are ready in every thread",
       "count": 1
     },
     {
@@ -3058,155 +1570,7 @@
       "count": 1
     },
     {
-      "text": "Add a skill or instructions by hand, or ask Capy in a thread",
-      "count": 1
-    },
-    {
-      "text": "Add a suggested item",
-      "count": 1
-    },
-    {
       "text": "Add a Tailscale OAuth client and machines in the projects you choose join your tailnet at boot as tagged, ephemeral nodes, so the agent can reach private databases, APIs, and staging hosts",
-      "count": 1
-    },
-    {
-      "text": "Add and remove labels from the pull view, and open every preview deployment a pull request has",
-      "count": 1
-    },
-    {
-      "text": "Add argument",
-      "count": 1
-    },
-    {
-      "text": "Add command",
-      "count": 1
-    },
-    {
-      "text": "Add deal",
-      "count": 1
-    },
-    {
-      "text": "Add flags to prompts or send whole-reply commands, quote values with spaces",
-      "count": 1
-    },
-    {
-      "text": "Add for yourself",
-      "count": 1
-    },
-    {
-      "text": "Add from",
-      "count": 1
-    },
-    {
-      "text": "Add Modal credentials",
-      "count": 1
-    },
-    {
-      "text": "Add one, and its machines get a token for the audience you choose",
-      "count": 1
-    },
-    {
-      "text": "Add one, and its machines log in to Vault with the role you choose",
-      "count": 1
-    },
-    {
-      "text": "Add one, and its machines sign in as the app registration you choose",
-      "count": 1
-    },
-    {
-      "text": "Add one, and turbo on its machines reads your team's Remote Cache",
-      "count": 1
-    },
-    {
-      "text": "Add skill",
-      "count": 1
-    },
-    {
-      "text": "Add startup entry",
-      "count": 1
-    },
-    {
-      "text": "Add team route",
-      "count": 1
-    },
-    {
-      "text": "Add them by email",
-      "count": 1
-    },
-    {
-      "text": "Add to",
-      "count": 1
-    },
-    {
-      "text": "Add to a Captain's crew",
-      "count": 1
-    },
-    {
-      "text": "Add to answer",
-      "count": 1
-    },
-    {
-      "text": "Add trigger",
-      "count": 1
-    },
-    {
-      "text": "Added a passkey",
-      "count": 1
-    },
-    {
-      "text": "Added cloud credentials",
-      "count": 1
-    },
-    {
-      "text": "Added dock",
-      "count": 1
-    },
-    {
-      "text": "Added email domain",
-      "count": 1
-    },
-    {
-      "text": "Added label",
-      "count": 1
-    },
-    {
-      "text": "Added MCP server",
-      "count": 1
-    },
-    {
-      "text": "Added model connection",
-      "count": 1
-    },
-    {
-      "text": "Added model key",
-      "count": 1
-    },
-    {
-      "text": "Added plugin",
-      "count": 1
-    },
-    {
-      "text": "Added review context",
-      "count": 1
-    },
-    {
-      "text": "Added review ignore paths",
-      "count": 1
-    },
-    {
-      "text": "Added state",
-      "count": 1
-    },
-    {
-      "text": "Added to crew",
-      "count": 1
-    },
-    {
-      "text": "Added to your organization",
-      "count": 1
-    },
-    {
-      "text": "Added to your themes with its wallpaper, picked on this device",
       "count": 1
     },
     {
@@ -3218,67 +1582,11 @@
       "count": 1
     },
     {
-      "text": "Adding label",
-      "count": 1
-    },
-    {
-      "text": "Adding state",
-      "count": 1
-    },
-    {
       "text": "Address",
       "count": 1
     },
     {
-      "text": "Adds the skill to the project's shared files",
-      "count": 1
-    },
-    {
-      "text": "Adjust background",
-      "count": 1
-    },
-    {
-      "text": "Admins connect Google Workspace on a verified domain and require two-step verification, and anyone can sign in with a passkey",
-      "count": 1
-    },
-    {
       "text": "Admins connect Okta, Microsoft Entra ID, or any SAML provider themselves, and you can require a passkey to sign in",
-      "count": 1
-    },
-    {
-      "text": "Admins manage this plugin",
-      "count": 1
-    },
-    {
-      "text": "After a snapshot restore, when the branch has newer commits",
-      "count": 1
-    },
-    {
-      "text": "After sign-in",
-      "count": 1
-    },
-    {
-      "text": "After you roll back",
-      "count": 1
-    },
-    {
-      "text": "After you update",
-      "count": 1
-    },
-    {
-      "text": "Agent access updated",
-      "count": 1
-    },
-    {
-      "text": "Agent active",
-      "count": 1
-    },
-    {
-      "text": "Agent hint",
-      "count": 1
-    },
-    {
-      "text": "Agent machines",
       "count": 1
     },
     {
@@ -3302,31 +1610,7 @@
       "count": 1
     },
     {
-      "text": "Alerts",
-      "count": 1
-    },
-    {
-      "text": "All CI checks passed",
-      "count": 1
-    },
-    {
       "text": "All optional, and all in Settings later",
-      "count": 1
-    },
-    {
-      "text": "All pull requests",
-      "count": 1
-    },
-    {
-      "text": "All releases",
-      "count": 1
-    },
-    {
-      "text": "All shared projects",
-      "count": 1
-    },
-    {
-      "text": "Allow and find sessions",
       "count": 1
     },
     {
@@ -3334,27 +1618,7 @@
       "count": 1
     },
     {
-      "text": "Allow Capy in your system's microphone privacy settings",
-      "count": 1
-    },
-    {
-      "text": "Allow the microphone in this site's settings, next to the address bar",
-      "count": 1
-    },
-    {
-      "text": "Allowed to control apps on a teammate's device",
-      "count": 1
-    },
-    {
       "text": "Alphabetical",
-      "count": 1
-    },
-    {
-      "text": "Always sent for now",
-      "count": 1
-    },
-    {
-      "text": "Always subscribe",
       "count": 1
     },
     {
@@ -3366,39 +1630,7 @@
       "count": 1
     },
     {
-      "text": "Ambassador program",
-      "count": 1
-    },
-    {
-      "text": "Amount in dollars",
-      "count": 1
-    },
-    {
-      "text": "An empty or error state with a title and description.",
-      "count": 1
-    },
-    {
-      "text": "An error occurred compiling the shaders:",
-      "count": 1
-    },
-    {
       "text": "An event needs a time period before it.",
-      "count": 1
-    },
-    {
-      "text": "An https URL on an origin in permissions.network.",
-      "count": 1
-    },
-    {
-      "text": "An https URL.",
-      "count": 1
-    },
-    {
-      "text": "An icon name from the icon list.",
-      "count": 1
-    },
-    {
-      "text": "An image from an origin in permissions.network. Capy fetches it: PNG, JPEG, GIF, or WebP, up to 2 MB.",
       "count": 1
     },
     {
@@ -3414,19 +1646,7 @@
       "count": 1
     },
     {
-      "text": "An opt-in switch on the **This Mac** device page that keeps a Mac on power awake, lid closed included, while a thread runs",
-      "count": 1
-    },
-    {
       "text": "An ordinary thread starts with about 60% less built-in prompt, and compaction on a ChatGPT or Codex subscription reuses the prompt cache more often",
-      "count": 1
-    },
-    {
-      "text": "An organization admin adds docks, and ready ones appear in the Machine menu",
-      "count": 1
-    },
-    {
-      "text": "An outcome goal (no unit, direction, or target) needs verify: what proves it done",
       "count": 1
     },
     {
@@ -3434,15 +1654,7 @@
       "count": 1
     },
     {
-      "text": "Analytics",
-      "count": 1
-    },
-    {
       "text": "and more",
-      "count": 1
-    },
-    {
-      "text": "Android phones",
       "count": 1
     },
     {
@@ -3450,55 +1662,7 @@
       "count": 1
     },
     {
-      "text": "Annotation stage",
-      "count": 1
-    },
-    {
-      "text": "Annotations box",
-      "count": 1
-    },
-    {
-      "text": "Another drive",
-      "count": 1
-    },
-    {
-      "text": "Another organization",
-      "count": 1
-    },
-    {
-      "text": "Another organization holds this repository’s review billing",
-      "count": 1
-    },
-    {
-      "text": "Another purchase is still processing, try again in a minute",
-      "count": 1
-    },
-    {
-      "text": "Another task active",
-      "count": 1
-    },
-    {
-      "text": "Answer a question",
-      "count": 1
-    },
-    {
-      "text": "Answered a dialog",
-      "count": 1
-    },
-    {
-      "text": "Answering a dialog",
-      "count": 1
-    },
-    {
       "text": "ANTHROPIC_API_KEY",
-      "count": 1
-    },
-    {
-      "text": "Any Low, Medium, or High finding blocks approval",
-      "count": 1
-    },
-    {
-      "text": "Any message",
       "count": 1
     },
     {
@@ -3538,59 +1702,7 @@
       "count": 1
     },
     {
-      "text": "API-key name",
-      "count": 1
-    },
-    {
-      "text": "API-key principal unavailable",
-      "count": 1
-    },
-    {
-      "text": "API-key service user",
-      "count": 1
-    },
-    {
-      "text": "API, retries & error handling",
-      "count": 1
-    },
-    {
-      "text": "App bundle",
-      "count": 1
-    },
-    {
-      "text": "Appearance restored",
-      "count": 1
-    },
-    {
-      "text": "Appearance unchanged",
-      "count": 1
-    },
-    {
-      "text": "Appearance updated",
-      "count": 1
-    },
-    {
-      "text": "Application Callback URL",
-      "count": 1
-    },
-    {
-      "text": "Application username",
-      "count": 1
-    },
-    {
       "text": "Applies",
-      "count": 1
-    },
-    {
-      "text": "Approval withdrawal pending",
-      "count": 1
-    },
-    {
-      "text": "Approved device code",
-      "count": 1
-    },
-    {
-      "text": "Approved device plugin hooks",
       "count": 1
     },
     {
@@ -3606,31 +1718,7 @@
       "count": 1
     },
     {
-      "text": "Archive and upload",
-      "count": 1
-    },
-    {
-      "text": "Archive worktree",
-      "count": 1
-    },
-    {
-      "text": "Archive worktrees",
-      "count": 1
-    },
-    {
-      "text": "Archived drive",
-      "count": 1
-    },
-    {
       "text": "are not",
-      "count": 1
-    },
-    {
-      "text": "Argument",
-      "count": 1
-    },
-    {
-      "text": "Arguments that may contain credentials were omitted, review them before saving",
       "count": 1
     },
     {
@@ -3654,27 +1742,7 @@
       "count": 1
     },
     {
-      "text": "Artifact paths repeat",
-      "count": 1
-    },
-    {
-      "text": "Artifact storage is full",
-      "count": 1
-    },
-    {
       "text": "as-…",
-      "count": 1
-    },
-    {
-      "text": "Aside prefix saved",
-      "count": 1
-    },
-    {
-      "text": "Ask an admin",
-      "count": 1
-    },
-    {
-      "text": "Ask an admin to invite you, or start your own workspace instead",
       "count": 1
     },
     {
@@ -3686,26 +1754,6 @@
       "count": 1
     },
     {
-      "text": "Ask an owner to link it, or install on an account you own",
-      "count": 1
-    },
-    {
-      "text": "Ask for access",
-      "count": 1
-    },
-    {
-      "text": "Ask me",
-      "count": 1
-    },
-    {
-      "text": "Asleep within 10 min once its paid time runs out, at most 2 more min charged",
-      "count": 1
-    },
-    {
-      "text": "Asleep within 10 min once their paid time runs out, at most 2 more min charged for each",
-      "count": 1
-    },
-    {
       "text": "Assembly",
       "count": 1
     },
@@ -3714,15 +1762,7 @@
       "count": 1
     },
     {
-      "text": "Assigned to",
-      "count": 1
-    },
-    {
       "text": "Astro",
-      "count": 1
-    },
-    {
-      "text": "Async validation not supported",
       "count": 1
     },
     {
@@ -3735,34 +1775,6 @@
     },
     {
       "text": "Atom.pull: no items",
-      "count": 1
-    },
-    {
-      "text": "Attached enterprise plan",
-      "count": 1
-    },
-    {
-      "text": "Attached GPU",
-      "count": 1
-    },
-    {
-      "text": "Attached Mac",
-      "count": 1
-    },
-    {
-      "text": "Attached Windows machine",
-      "count": 1
-    },
-    {
-      "text": "Attaching GPU",
-      "count": 1
-    },
-    {
-      "text": "Attaching Mac",
-      "count": 1
-    },
-    {
-      "text": "Attaching Windows machine",
       "count": 1
     },
     {
@@ -5222,10 +3234,6 @@
       "count": 1
     },
     {
-      "text": "Chip",
-      "count": 1
-    },
-    {
       "text": "chip, esim",
       "count": 1
     },
@@ -5522,10 +3530,6 @@
       "count": 1
     },
     {
-      "text": "Collapse activity details",
-      "count": 1
-    },
-    {
       "text": "Collapse all inside",
       "count": 1
     },
@@ -5794,10 +3798,6 @@
       "count": 1
     },
     {
-      "text": "Connect your Paper account and Capy can open, read, and edit your design files, with the canvas shown live in the thread as it works",
-      "count": 1
-    },
-    {
       "text": "Connect your Paper account, and Capy reads and edits your design files in any thread",
       "count": 1
     },
@@ -5991,10 +3991,6 @@
     },
     {
       "text": "Copy link to guide",
-      "count": 1
-    },
-    {
-      "text": "Copy message",
       "count": 1
     },
     {
@@ -6666,10 +4662,6 @@
       "count": 1
     },
     {
-      "text": "Created project",
-      "count": 1
-    },
-    {
       "text": "Created review context",
       "count": 1
     },
@@ -6895,10 +4887,6 @@
     },
     {
       "text": "Default branches",
-      "count": 1
-    },
-    {
-      "text": "Default folder",
       "count": 1
     },
     {
@@ -7194,10 +5182,6 @@
       "count": 1
     },
     {
-      "text": "Device description",
-      "count": 1
-    },
-    {
       "text": "Device is offline, showing the last read",
       "count": 1
     },
@@ -7435,10 +5419,6 @@
     },
     {
       "text": "Don't have the app?",
-      "count": 1
-    },
-    {
-      "text": "Don't see a repository?",
       "count": 1
     },
     {
@@ -9038,10 +7018,6 @@
       "count": 1
     },
     {
-      "text": "Hardware",
-      "count": 1
-    },
-    {
       "text": "hashtag, #",
       "count": 1
     },
@@ -9107,10 +7083,6 @@
     },
     {
       "text": "Hide changes",
-      "count": 1
-    },
-    {
-      "text": "Hide crew threads",
       "count": 1
     },
     {
@@ -10322,10 +8294,6 @@
       "count": 1
     },
     {
-      "text": "Linked GitHub installation",
-      "count": 1
-    },
-    {
       "text": "Linked secondary GitHub app",
       "count": 1
     },
@@ -10966,10 +8934,6 @@
       "count": 1
     },
     {
-      "text": "Manage the GitHub installation",
-      "count": 1
-    },
-    {
       "text": "Manage this Captain's picture",
       "count": 1
     },
@@ -11187,10 +9151,6 @@
     },
     {
       "text": "Mention @Capy in a channel",
-      "count": 1
-    },
-    {
-      "text": "Mention @Capy in a channel to start a thread from that message, with replies, pull request cards, and status posted back to the Slack thread as the work lands",
       "count": 1
     },
     {
@@ -12502,10 +10462,6 @@
       "count": 1
     },
     {
-      "text": "Only me",
-      "count": 1
-    },
-    {
       "text": "Only organization keys",
       "count": 1
     },
@@ -12555,10 +10511,6 @@
     },
     {
       "text": "Only you see this, it updates as Capy edits",
-      "count": 1
-    },
-    {
-      "text": "Only you, only here",
       "count": 1
     },
     {
@@ -12862,10 +10814,6 @@
       "count": 1
     },
     {
-      "text": "Organization-wide GitHub access, project membership is shown separately",
-      "count": 1
-    },
-    {
       "text": "Organize",
       "count": 1
     },
@@ -12991,10 +10939,6 @@
     },
     {
       "text": "Pair a computer first",
-      "count": 1
-    },
-    {
-      "text": "Paired",
       "count": 1
     },
     {
@@ -13582,10 +11526,6 @@
       "count": 1
     },
     {
-      "text": "Power",
-      "count": 1
-    },
-    {
       "text": "PowerShell",
       "count": 1
     },
@@ -13627,10 +11567,6 @@
     },
     {
       "text": "Preparing environment",
-      "count": 1
-    },
-    {
-      "text": "Presence",
       "count": 1
     },
     {
@@ -14775,10 +12711,6 @@
     },
     {
       "text": "Renamed folder",
-      "count": 1
-    },
-    {
-      "text": "Renamed organization",
       "count": 1
     },
     {
@@ -16403,10 +14335,6 @@
     },
     {
       "text": "Show comment",
-      "count": 1
-    },
-    {
-      "text": "Show crew threads",
       "count": 1
     },
     {
@@ -19827,10 +17755,6 @@
     },
     {
       "text": "X command center",
-      "count": 1
-    },
-    {
-      "text": "X.509 certificate",
       "count": 1
     },
     {
