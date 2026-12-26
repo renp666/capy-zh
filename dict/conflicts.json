@@ -4054,8 +4054,8 @@
       "key": "Settle",
       "ezr": "结算",
       "hans": "定居",
-      "chosen": "结算",
-      "source": "ezr",
+      "chosen": "稳定",
+      "source": "extra",
       "reason": "glossary/quality score tie-break or higher"
     },
     {

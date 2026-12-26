@@ -950,6 +950,7 @@ function main() {
   const ezrRules = readJson(path.join(EZR_DIR, "rules.json"));
   const extra = fs.existsSync(EXTRA_FILE) ? readJson(EXTRA_FILE) : { exact: {}, rules: [] };
   const extraExact = extra.exact && typeof extra.exact === "object" && !Array.isArray(extra.exact) ? extra.exact : {};
+  const extraOverrides = extra.overrides && typeof extra.overrides === "object" && !Array.isArray(extra.overrides) ? extra.overrides : {};
   const extraRules = Array.isArray(extra.rules) ? extra.rules : [];
 
   const keys = [...new Set([...ezr.map.keys(), ...hans.map.keys()])].sort((a, b) => a.localeCompare(b, "en"));
@@ -1079,6 +1080,27 @@ function main() {
       stats.extraFileOverridden++;
     }
   }
+  // Curated overrides in dict/extra.json always win over source dictionaries.
+  // A null value drops the entry so product names stay in English.
+  stats.extraOverridesApplied = 0;
+  stats.extraOverridesDropped = 0;
+  for (const [rawKey, rawValue] of Object.entries(extraOverrides)) {
+    const key = norm(rawKey);
+    if (!key) continue;
+    if (rawValue === null) {
+      if (key in exact) {
+        delete exact[key];
+        chosenSource.delete(key);
+        stats.extraOverridesDropped++;
+      }
+      continue;
+    }
+    if (typeof rawValue !== "string" || !rawValue.trim()) continue;
+    if (key === norm(rawValue)) continue;
+    exact[key] = rawValue.trim();
+    chosenSource.set(key, "extra");
+    stats.extraOverridesApplied++;
+  }
 
   // Update conflict records with final chosen value after normalisation/overrides.
   for (const c of conflicts) {
@@ -1183,7 +1205,7 @@ function main() {
 
 - 来源条目：electron-zh-runtime ${ezr.stats.entries} + Capy-Hans ${hans.stats.entries}
 - 重叠 key：${stats.overlap}；冲突：${stats.conflicts}（选 electron-zh-runtime ${stats.conflictChosenEzr}，选 Capy-Hans ${stats.conflictChosenHans}）
-- 归一化改写：${stats.normalized}；人工覆盖：${stats.overridesApplied} 条生效 + ${stats.overridesAdded} 条新增；补充高频词条：${stats.extraAdded} 条；\`extra.json\` 补充：${stats.extraFileAdded} 条（覆盖 ${stats.extraFileOverridden} 条）
+- 归一化改写：${stats.normalized}；人工覆盖：${stats.overridesApplied} 条生效 + ${stats.overridesAdded} 条新增；补充高频词条：${stats.extraAdded} 条；\`extra.json\` 补充：${stats.extraFileAdded} 条（覆盖 ${stats.extraFileOverridden} 条，强制覆盖 ${stats.extraOverridesApplied} 条，移除 ${stats.extraOverridesDropped} 条）
 - 剔除：${stats.rejected} 条（见 \`rejected.json\`）
 - 最终词条：${stats.finalExact} 条；规则：${patterns.length} 条（electron-zh-runtime ${report.patterns.fromEzr}，Capy-Hans ${report.patterns.fromHans}，extra.json ${report.patterns.fromExtra}）
 - 冲突明细：\`conflicts.json\`；合并报告：\`merge-report.json\`

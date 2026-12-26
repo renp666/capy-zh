@@ -26,7 +26,7 @@
 (function () {
   "use strict";
 
-  var ENGINE_VERSION = "0.1.0";
+  var ENGINE_VERSION = "0.1.2";
   var G = typeof window !== "undefined" ? window : typeof globalThis !== "undefined" ? globalThis : this;
 
   var MAX_TEXT_LEN = 400;
@@ -52,6 +52,18 @@
     "diff", "terminal", "code-block", "code-editor", "source-code", "message-body", "message-content",
     "chat-message", "thread-message", "diff-view"
   ];
+  var RICH_BLOCK_TAGS = {
+    P: 1, LI: 1, H1: 1, H2: 1, H3: 1, H4: 1, H5: 1, H6: 1, TD: 1, TH: 1, BLOCKQUOTE: 1,
+    DIV: 1, SPAN: 1, LABEL: 1, FIGCAPTION: 1, DT: 1, DD: 1
+  };
+  var RICH_MARKERS = {
+    STRONG: { type: "strong", open: "**", close: "**" },
+    B: { type: "strong", open: "**", close: "**" },
+    EM: { type: "em", open: "*", close: "*" },
+    I: { type: "em", open: "*", close: "*" },
+    CODE: { type: "code", open: "`", close: "`" },
+    A: { type: "link", open: "[", close: "]" }
+  };
   var CJK_RE = /[\u3400-\u9fff\uf900-\ufaff]/;
   var CJK_PUNCT_RE = /[\u3000-\u303f\uff00-\uffef]/;
   var ASCII_LETTER_RE = /[A-Za-z]/;
@@ -372,6 +384,7 @@
     var errors = [];
     var wroteText = new WeakMap();
     var wroteAttrs = new WeakMap();
+    var richBlocks = new WeakMap();
     var wroteTitle = null;
     var missingSet = Object.create(null);
     var missingList = [];
@@ -380,6 +393,9 @@
     var flushing = false;
     var pending = [];
     var pendingSet = new Set();
+    var flushScheduled = false;
+    var flushTimer = null;
+    var flushRaf = null;
     var intervals = [];
     var rootEl = null;
 
@@ -510,6 +526,184 @@
       } catch (e) { noteError(e); }
     }
 
+    function firstTextNode(el) {
+      if (!el) return null;
+      var kids = el.childNodes || [];
+      for (var i = 0; i < kids.length; i++) {
+        if (kids[i].nodeType === 3) return kids[i];
+        if (kids[i].nodeType === 1) {
+          var inner = firstTextNode(kids[i]);
+          if (inner) return inner;
+        }
+      }
+      return null;
+    }
+
+    function isRichBlock(el) {
+      if (!el || el.nodeType !== 1) return false;
+      var tag = String(el.tagName || "").toUpperCase();
+      if (!RICH_BLOCK_TAGS[tag]) return false;
+      var kids = el.childNodes || [];
+      var hasMarker = false;
+      var hasText = false;
+      for (var i = 0; i < kids.length; i++) {
+        var c = kids[i];
+        if (c.nodeType === 3) {
+          if (c.nodeValue && c.nodeValue.trim()) hasText = true;
+          continue;
+        }
+        if (c.nodeType !== 1) return false;
+        var ctag = String(c.tagName || "").toUpperCase();
+        if (!RICH_MARKERS[ctag]) return false;
+        var ck = c.childNodes || [];
+        for (var j = 0; j < ck.length; j++) {
+          if (ck[j].nodeType !== 3) return false;
+        }
+        hasMarker = true;
+      }
+      return hasMarker && hasText;
+    }
+
+    function buildRichMarkdown(el) {
+      var kids = el.childNodes || [];
+      var parts = [];
+      var slots = [];
+      for (var i = 0; i < kids.length; i++) {
+        var c = kids[i];
+        if (c.nodeType === 3) {
+          parts.push(c.nodeValue);
+          slots.push({ type: "text", node: c });
+        } else if (c.nodeType === 1) {
+          var tag = String(c.tagName || "").toUpperCase();
+          var marker = RICH_MARKERS[tag];
+          if (!marker) return null;
+          var inner = "";
+          var ck = c.childNodes || [];
+          for (var j = 0; j < ck.length; j++) {
+            if (ck[j].nodeType !== 3) return null;
+            inner += ck[j].nodeValue;
+          }
+          if (marker.type === "link") {
+            var href = c.getAttribute ? (c.getAttribute("href") || "") : "";
+            parts.push("[" + inner + "](" + href + ")");
+          } else {
+            parts.push(marker.open + inner + marker.close);
+          }
+          slots.push({ type: marker.type, el: c });
+        } else {
+          return null;
+        }
+      }
+      return { markdown: parts.join(""), slots: slots };
+    }
+
+    function parseRichMarkdown(s) {
+      var segs = [];
+      var buf = "";
+      var i = 0;
+      function flushBuf() {
+        if (buf) { segs.push({ type: "text", text: buf }); buf = ""; }
+      }
+      while (i < s.length) {
+        if (s.charAt(i) === "*" && s.charAt(i + 1) === "*") {
+          var endStrong = s.indexOf("**", i + 2);
+          if (endStrong < 0) { buf += s.slice(i); break; }
+          flushBuf();
+          segs.push({ type: "strong", text: s.slice(i + 2, endStrong) });
+          i = endStrong + 2;
+        } else if (s.charAt(i) === "`") {
+          var endCode = s.indexOf("`", i + 1);
+          if (endCode < 0) { buf += s.slice(i); break; }
+          flushBuf();
+          segs.push({ type: "code", text: s.slice(i + 1, endCode) });
+          i = endCode + 1;
+        } else if (s.charAt(i) === "*") {
+          var endEm = s.indexOf("*", i + 1);
+          if (endEm < 0) { buf += s.slice(i); break; }
+          flushBuf();
+          segs.push({ type: "em", text: s.slice(i + 1, endEm) });
+          i = endEm + 1;
+        } else if (s.charAt(i) === "[") {
+          var close = s.indexOf("](", i + 1);
+          var endParen = close >= 0 ? s.indexOf(")", close + 2) : -1;
+          if (close < 0 || endParen < 0) { buf += s.charAt(i); i++; continue; }
+          flushBuf();
+          segs.push({ type: "link", text: s.slice(i + 1, close), href: s.slice(close + 2, endParen) });
+          i = endParen + 1;
+        } else {
+          buf += s.charAt(i);
+          i++;
+        }
+      }
+      flushBuf();
+      return segs;
+    }
+
+    function translateRichBlock(el) {
+      try {
+        var built = buildRichMarkdown(el);
+        if (!built) return false;
+        var md = norm(built.markdown);
+        if (!md || md.length > cfg.maxTextLen) return false;
+        var prev = richBlocks.get(el);
+        if (prev && prev.to === md) return true;
+        var translated = lookupApi.lookup(md);
+        if (translated === null) return false;
+        translated = cleanSpaces(translated);
+        var segs = parseRichMarkdown(translated);
+        var slots = built.slots;
+        var slotTypes = [];
+        var slotMap = [];
+        for (var i = 0; i < slots.length; i++) {
+          if (slots[i].type === "text" && slots[i].node.nodeValue === "") continue;
+          slotTypes.push(slots[i].type);
+          slotMap.push(slots[i]);
+        }
+        if (slotTypes.length !== segs.length) return false;
+        for (var k = 0; k < slotTypes.length; k++) {
+          if (slotTypes[k] !== segs[k].type) return false;
+        }
+        var targets = [];
+        for (var m = 0; m < slotMap.length; m++) {
+          var slot = slotMap[m];
+          var seg = segs[m];
+          var node = slot.type === "text" ? slot.node : firstTextNode(slot.el);
+          if (!node) return false;
+          targets.push({ node: node, text: seg.text });
+        }
+        for (var t = 0; t < targets.length; t++) {
+          var tn = targets[t].node;
+          var next = targets[t].text;
+          if (tn.nodeValue === next) continue;
+          var rec = wroteText.get(tn);
+          if (rec && tn.nodeValue === rec.to) wroteText.set(tn, { from: rec.from, to: next });
+          else wroteText.set(tn, { from: tn.nodeValue, to: next });
+          tn.nodeValue = next;
+          stats.text++;
+        }
+        richBlocks.set(el, { from: md, to: translated });
+        return true;
+      } catch (e) { noteError(e); return false; }
+    }
+
+    function isTranslatedRichNode(node) {
+      var block = findRichBlockAncestor(node);
+      if (!block) return false;
+      var rec = richBlocks.get(block);
+      if (!rec) return false;
+      var built = buildRichMarkdown(block);
+      return !!built && norm(built.markdown) === rec.to;
+    }
+
+    function findRichBlockAncestor(node) {
+      var cur = getParent(node);
+      while (cur && cur.nodeType === 1) {
+        if (isRichBlock(cur)) return cur;
+        cur = getParent(cur);
+      }
+      return null;
+    }
+
     function translateAttrValue(el, attr, val) {
       try {
         if (!val || val.length > cfg.maxTextLen) return;
@@ -592,19 +786,52 @@
       }
     }
 
+    function walkNodes(root, visit) {
+      var stack = [];
+      if (root.nodeType === 1 || root.nodeType === 9) {
+        var kids = root.childNodes || [];
+        for (var i = kids.length - 1; i >= 0; i--) stack.push(kids[i]);
+      } else {
+        stack.push(root);
+      }
+      var count = 0;
+      while (stack.length && count < MAX_WALK_NODES) {
+        var n = stack.pop();
+        count++;
+        var skipChildren = visit(n);
+        if (!skipChildren && n.nodeType === 1) {
+          var ch = n.childNodes || [];
+          for (var j = ch.length - 1; j >= 0; j--) stack.push(ch[j]);
+        }
+      }
+    }
+
     function walk(root) {
       if (!root) return;
       try {
-        if (root.nodeType === 3) { translateTextNode(root); return; }
+        if (root.nodeType === 3) {
+          var richParent = findRichBlockAncestor(root);
+          if (richParent && translateRichBlock(richParent)) return;
+          translateTextNode(root);
+          return;
+        }
         if (root.nodeType !== 1 && root.nodeType !== 9) return;
         if (root.nodeType === 1) {
           if (isSkipped(root, "attr")) return;
           translateAttrs(root);
           if (isSkipped(root, "text")) return;
+          if (isRichBlock(root) && translateRichBlock(root)) return;
         }
-        eachNode(root, function (n) {
-          if (n.nodeType === 3) translateTextNode(n);
-          else if (n.nodeType === 1) translateAttrs(n);
+        walkNodes(root, function (n) {
+          if (n.nodeType === 3) { translateTextNode(n); return false; }
+          if (n.nodeType === 1) {
+            if (isSkipped(n, "attr")) return true;
+            translateAttrs(n);
+            if (isSkipped(n, "text")) return true;
+            if (isRichBlock(n) && translateRichBlock(n)) return true;
+            return false;
+          }
+          return false;
         });
       } catch (e) { noteError(e); }
     }
@@ -630,9 +857,34 @@
       return (doc && (doc.body || doc.documentElement)) || null;
     }
 
+    function clearFlushHandles() {
+      flushScheduled = false;
+      if (flushTimer !== null) {
+        try {
+          var ct = win.clearTimeout || (typeof clearTimeout === "function" ? clearTimeout : null);
+          if (ct) ct(flushTimer);
+        } catch (e) {}
+        flushTimer = null;
+      }
+      if (flushRaf !== null) {
+        try {
+          var ca = win.cancelAnimationFrame || (typeof cancelAnimationFrame === "function" ? cancelAnimationFrame : null);
+          if (ca) ca(flushRaf);
+        } catch (e) {}
+        flushRaf = null;
+      }
+    }
+
     function flush() {
       if (flushing) return;
+      if (!isEnabled()) {
+        pending = [];
+        pendingSet = new Set();
+        clearFlushHandles();
+        return;
+      }
       flushing = true;
+      clearFlushHandles();
       try {
         var roots = pending;
         pending = [];
@@ -647,6 +899,7 @@
         translateTitle();
       } catch (e) { noteError(e); }
       flushing = false;
+      if (pending.length) schedule(null);
     }
 
     function schedule(root) {
@@ -654,16 +907,28 @@
       try {
         if (!root) root = getRoot();
         if (!root) return;
-        if (pendingSet.has(root)) return;
-        pendingSet.add(root);
-        pending.push(root);
-        if (flushing) return;
+        if (!pendingSet.has(root)) {
+          pendingSet.add(root);
+          pending.push(root);
+        }
+        if (flushing || flushScheduled) return;
+        flushScheduled = true;
+        var run = function () { try { flush(); } catch (e) { noteError(e); } };
         var raf = win.requestAnimationFrame || (typeof requestAnimationFrame === "function" ? requestAnimationFrame : null);
-        if (raf) raf(function () { try { flush(); } catch (e) { noteError(e); } });
-        else {
+        if (raf) {
+          try { flushRaf = raf(run); } catch (e) { flushRaf = null; }
+          if (!flushScheduled) flushRaf = null;
+        }
+        if (flushScheduled) {
           var st = win.setTimeout || (typeof setTimeout === "function" ? setTimeout : null);
-          if (st) st(function () { try { flush(); } catch (e) { noteError(e); } }, 16);
-          else flush();
+          if (st) {
+            flushTimer = st(function () {
+              flushTimer = null;
+              if (flushScheduled) run();
+            }, 120);
+          } else if (!raf) {
+            run();
+          }
         }
       } catch (e) { noteError(e); }
     }
@@ -695,6 +960,7 @@
       } catch (e) { noteError(e); }
       wroteText = new WeakMap();
       wroteAttrs = new WeakMap();
+      richBlocks = new WeakMap();
       wroteTitle = null;
       return n;
     }
@@ -718,6 +984,7 @@
           if (n.nodeType === 3) {
             var p = getParent(n);
             if (!p || !isSkipped(p, "text")) {
+              if (isTranslatedRichNode(n)) return;
               var rec = wroteText.get(n);
               consider(rec && n.nodeValue === rec.to ? rec.from : n.nodeValue);
             }
@@ -810,7 +1077,12 @@
         }
         if (win.addEventListener) {
           win.addEventListener("visibilitychange", function () {
-            try { if (isEnabled() && doc.visibilityState !== "hidden") schedule(getRoot()); } catch (e) { noteError(e); }
+            try {
+              if (isEnabled() && doc.visibilityState !== "hidden") {
+                if (pending.length) flush();
+                schedule(getRoot());
+              }
+            } catch (e) { noteError(e); }
           });
         }
         var st = win.setTimeout || (typeof setTimeout === "function" ? setTimeout : null);
@@ -825,6 +1097,9 @@
       started = false;
       try { if (observer) observer.disconnect(); } catch (e) {}
       observer = null;
+      clearFlushHandles();
+      pending = [];
+      pendingSet = new Set();
       for (var i = 0; i < intervals.length; i++) {
         try {
           var ci = win.clearInterval || (typeof clearInterval === "function" ? clearInterval : null);

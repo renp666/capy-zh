@@ -1,6 +1,6 @@
 {
   "name": "capy-zh",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "private": true,
   "type": "module",
   "description": "Capy 简体中文补丁 / Capy 汉化：零依赖翻译引擎、合并词典、Web 用户脚本/扩展、Windows 桌面端启动器与 Agent 插件",
@@ -28,7 +28,7 @@
     "build": "node tools/build.mjs",
     "build:check": "node tools/build.mjs --check",
     "extract": "node tools/extract-strings.mjs",
-    "test": "node --test tests/",
+    "test": "node --test",
     "check": "npm run lint && npm run build:check && npm test"
   }
 }

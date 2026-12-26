@@ -36,7 +36,7 @@ const DICT = {
 
 function setup(opts = {}) {
   const doc = createDocument();
-  const win = createWindow(doc, { full: opts.dict || DICT, localStorage: opts.localStorage, config: opts.config });
+  const win = createWindow(doc, { full: opts.dict || DICT, localStorage: opts.localStorage, config: opts.config, immediateTimers: opts.immediateTimers });
   if (opts.title) doc.title = opts.title;
   const api = engine.createEngine(win, doc, opts.dict || DICT, opts.config || {});
   return { doc, win, api };
@@ -412,6 +412,77 @@ test("vm auto-boot prefers __CAPY_ZH_FULL and merges __APP_ZH_DICT", () => {
   assert.equal(doc.body.childNodes[0].childNodes[0].nodeValue, "设置");
   assert.equal(doc.body.childNodes[1].childNodes[0].nodeValue, "另存为");
   assert.equal(win.__capyZh.dictVersion, "full-1");
+});
+
+test("rich text blocks translate inline bold and code as a whole", () => {
+  const dict = {
+    version: "rich-1",
+    exact: {
+      "Use **Find** with **Match case** in chat": "在聊天中使用 **查找** 并开启 **区分大小写** 搜索",
+      "Type `/swarm` or `/goal` and go": "输入 `/swarm` 或 `/goal` 并开始",
+      "A **bold** word": "一个 **粗体** 词"
+    },
+    patterns: [],
+    glossary: {}
+  };
+  const { doc, api } = setup({ dict });
+  const p1 = el("p", {}, "Use ", el("strong", {}, "Find"), " with ", el("strong", {}, "Match case"), " in chat");
+  const p2 = el("p", {}, "Type ", el("code", {}, "/swarm"), " or ", el("code", {}, "/goal"), " and go");
+  const p3 = el("p", {}, "A ", el("strong", {}, "bold"), " word");
+  doc.body.appendChild(p1);
+  doc.body.appendChild(p2);
+  doc.body.appendChild(p3);
+  api.refresh();
+  assert.deepEqual(p1.childNodes.map((n) => n.nodeValue ?? n.childNodes[0].nodeValue), ["在聊天中使用 ", "查找", " 并开启 ", "区分大小写", " 搜索"]);
+  assert.deepEqual(p2.childNodes.map((n) => n.nodeValue ?? n.childNodes[0].nodeValue), ["输入 ", "/swarm", " 或 ", "/goal", " 并开始"]);
+  assert.deepEqual(p3.childNodes.map((n) => n.nodeValue ?? n.childNodes[0].nodeValue), ["一个 ", "粗体", " 词"]);
+  const before = api.stats.text;
+  api.refresh();
+  assert.equal(api.stats.text, before);
+  api.revert();
+  assert.deepEqual(p1.childNodes.map((n) => n.nodeValue ?? n.childNodes[0].nodeValue), ["Use ", "Find", " with ", "Match case", " in chat"]);
+  assert.deepEqual(p2.childNodes.map((n) => n.nodeValue ?? n.childNodes[0].nodeValue), ["Type ", "/swarm", " or ", "/goal", " and go"]);
+});
+
+test("rich text falls back to per-node translation when markers do not match", () => {
+  const dict = {
+    version: "rich-2",
+    exact: { "A **bold** word": "一个粗体词", bold: "粗体" },
+    patterns: [],
+    glossary: {}
+  };
+  const { doc, api } = setup({ dict });
+  const p = el("p", {}, "A ", el("strong", {}, "bold"), " word");
+  doc.body.appendChild(p);
+  api.refresh();
+  assert.deepEqual(p.childNodes.map((n) => n.nodeValue ?? n.childNodes[0].nodeValue), ["A ", "粗体", " word"]);
+});
+
+test("paused rAF does not stall pending translations", () => {
+  const { doc, win, api } = setup({ config: { interval: 60000 }, immediateTimers: false });
+  win.requestAnimationFrame = () => 0;
+  const observer = win._observers[0];
+  const added = el("div", {}, "Settings");
+  doc.body.appendChild(added);
+  observer.trigger([{ type: "childList", addedNodes: [added] }]);
+  assert.equal(added.childNodes[0].nodeValue, "Settings");
+  const fallback = win._timers.find((t) => t.ms === 120);
+  assert.ok(fallback, "a setTimeout fallback should be scheduled");
+  fallback.fn();
+  assert.equal(added.childNodes[0].nodeValue, "设置");
+});
+
+test("visibilitychange flushes pending work immediately", () => {
+  const { doc, win, api } = setup({ config: { interval: 60000 }, immediateTimers: false });
+  win.requestAnimationFrame = () => 0;
+  const observer = win._observers[0];
+  const added = el("div", {}, "Settings");
+  doc.body.appendChild(added);
+  observer.trigger([{ type: "childList", addedNodes: [added] }]);
+  assert.equal(added.childNodes[0].nodeValue, "Settings");
+  doc.visibilityState = "visible";
+  win.dispatch("visibilitychange", {});
+  assert.equal(added.childNodes[0].nodeValue, "设置");
 });
 
 test("double injection reloads instead of installing a second observer", () => {
