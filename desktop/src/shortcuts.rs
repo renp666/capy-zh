@@ -185,6 +185,16 @@ pub fn norm_path(s: &str) -> String {
         .to_ascii_lowercase()
 }
 
+fn resolve_norm(s: &str) -> String {
+    let raw = s.trim().trim_matches('"');
+    if let Ok(p) = fs::canonicalize(raw) {
+        let text = p.to_string_lossy();
+        let text = text.strip_prefix(r"\\?\").unwrap_or(&text);
+        return norm_path(text);
+    }
+    norm_path(s)
+}
+
 pub fn desktop_dir() -> PathBuf {
     if let Ok(profile) = std::env::var("USERPROFILE") {
         let p = PathBuf::from(&profile).join("Desktop");
@@ -300,7 +310,7 @@ pub fn install_redirect(
     desktop_dir: &Path,
     launcher_args: &str,
 ) -> Result<InstallReport, String> {
-    let app_norm = norm_path(&app.to_string_lossy());
+    let app_norm = resolve_norm(&app.to_string_lossy());
     let mut entries = backup_load(backup_path);
     let mut known: HashSet<String> = entries.iter().map(|e| norm_path(&e.path)).collect();
     let lnks = find_lnks(dirs);
@@ -313,7 +323,7 @@ pub fn install_redirect(
             Ok(i) => i,
             Err(_) => continue,
         };
-        if norm_path(&info.target) != app_norm {
+        if resolve_norm(&info.target) != app_norm {
             continue;
         }
         let lnk_str = lnk.to_string_lossy().into_owned();
@@ -563,6 +573,19 @@ mod tests {
     fn norm_path_normalizes_quotes_and_slashes() {
         assert_eq!(norm_path(" \"D:/Apps/Capy/Capy.exe\" "), "d:\\apps\\capy\\capy.exe");
         assert_eq!(norm_path("D:\\Apps\\Capy\\"), "d:\\apps\\capy");
+    }
+
+    #[test]
+    fn resolve_norm_handles_verbatim_and_case_on_existing_path() {
+        let root = temp_root("resolve");
+        let exe = root.join("Capy.exe");
+        fs::write(&exe, b"").unwrap();
+        let plain = exe.to_string_lossy().into_owned();
+        let verbatim = format!(r"\\?\{}", plain);
+        assert_eq!(resolve_norm(&plain), resolve_norm(&verbatim));
+        assert_eq!(resolve_norm(&plain.to_uppercase()), resolve_norm(&plain));
+        assert_eq!(resolve_norm(&format!("\"{}\"", plain)), resolve_norm(&plain));
+        let _ = fs::remove_dir_all(&root);
     }
 
     #[test]
