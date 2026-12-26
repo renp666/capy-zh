@@ -1,7 +1,7 @@
 {
   "name": "capy-zh",
   "version": "1.0.0",
-  "description": "让 Capy Agent 始终用简体中文回复，并统一 Capy 术语。",
+  "description": "Capy 中文插件：让 Capy Agent 始终用简体中文回复，并统一 Capy 术语。",
   "extensions": {
     "ai.capy": {
       "hooks": "./hooks.ts"

@@ -3,7 +3,21 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Capy 简体中文补丁：零依赖翻译引擎、合并词典、Web 用户脚本/扩展与共用构建产物",
+  "description": "Capy 简体中文补丁 / Capy 汉化：零依赖翻译引擎、合并词典、Web 用户脚本/扩展、Windows 桌面端启动器与 Agent 插件",
+  "keywords": [
+    "capy",
+    "capy-ai",
+    "capy-desktop",
+    "chinese",
+    "zh-cn",
+    "localization",
+    "translation",
+    "i18n",
+    "userscript",
+    "tampermonkey",
+    "electron",
+    "rust"
+  ],
   "license": "MIT",
   "engines": {
     "node": ">=22"

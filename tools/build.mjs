@@ -44,7 +44,7 @@ const USERSCRIPT_HEADER = `// ==UserScript==
 // @name         Capy 简体中文补丁
 // @namespace    ${HOME_URL}
 // @version      ${VERSION}
-// @description  让 capy.ai 界面显示简体中文（词典驱动、fail-open、不改 Capy 文件）
+// @description  Capy 简体中文补丁 / Capy 汉化：让 capy.ai 界面显示简体中文（词典驱动、fail-open、不改 Capy 文件）
 // @match        https://capy.ai/*
 // @run-at       document-start
 // @grant        none
@@ -71,7 +71,7 @@ const MANIFEST = {
   manifest_version: 3,
   name: "Capy 简体中文补丁",
   version: VERSION,
-  description: "让 capy.ai 界面显示简体中文（词典驱动、fail-open、不改 Capy 文件）",
+  description: "Capy 简体中文补丁 / Capy 汉化：让 capy.ai 界面显示简体中文（词典驱动、fail-open、不改 Capy 文件）",
   homepage_url: HOME_URL,
   content_scripts: [
     {

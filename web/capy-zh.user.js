@@ -2,7 +2,7 @@
 // @name         Capy 简体中文补丁
 // @namespace    https://github.com/renp666/capy-zh
 // @version      0.1.0
-// @description  让 capy.ai 界面显示简体中文（词典驱动、fail-open、不改 Capy 文件）
+// @description  Capy 简体中文补丁 / Capy 汉化：让 capy.ai 界面显示简体中文（词典驱动、fail-open、不改 Capy 文件）
 // @match        https://capy.ai/*
 // @run-at       document-start
 // @grant        none

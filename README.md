@@ -1,6 +1,6 @@
-# capy-zh — Capy 简体中文补丁
+# capy-zh — Capy 简体中文补丁 / Capy 汉化
 
-让 Capy（capy.ai Web 端与 Windows 桌面端）界面显示简体中文，并让 Agent 用简体中文回复。
+Capy 汉化 / Capy 中文补丁：让 Capy（capy.ai Web 端与 Windows 桌面端）界面显示简体中文，并让 Agent 用简体中文回复。包含 capy.ai 中文用户脚本、MV3 扩展、Capy Desktop 汉化启动器与 Capy 中文插件。
 
 - 不改 Capy 任何文件，按英文原文匹配，Capy 更新后依然可用
 - 词典驱动、fail-open：没有译文的文案保持英文，出错不影响页面
@@ -64,3 +64,5 @@ cd desktop && cargo build --release   # 构建 capy-zh.exe
 ## 许可
 
 MIT，详见 [LICENSE](LICENSE)。第三方词典与资源许可见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+
+关键词：Capy 汉化、Capy 中文、Capy 中文补丁、Capy 简体中文、Capy 简体中文补丁、Capy Desktop 汉化、capy.ai 中文、Capy 中文插件、Capy Chinese、Capy localization、Capy zh-CN
